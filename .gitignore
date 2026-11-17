@@ -6,7 +6,20 @@ desktop.ini
 .vscode/
 .idea/
 
+# Python (tools/)
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
 # Scratch files from local checks
 _*.html
 _*.py
 assets/js/_*.js
+
+# Large media: keep images small and use static hosting for video
+*.mp4
+*.mov
+*.avi
+*.tiff
