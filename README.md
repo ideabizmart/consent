@@ -10,11 +10,13 @@ product-site/
   robots.txt              crawler rules for the whole host
   sitemap.xml             the page and llms.txt
   llms.txt                plain-text summary for AI assistants (generated)
+  error/                  404, 400 and 5xx pages nginx serves for the whole host
   assets/css/site.css     styles
   assets/js/site.js       behaviour + CONFIG (links, contact form)
   assets/img/             screenshots and images (see "Images to add" below)
   tools/update_seo.py     regenerates JSON-LD, llms.txt and the sitemap date
   tools/og-share.html     source of the stand-in share image
+  tools/make_error_pages.py  regenerates error/*.html (texts are in the script)
 ```
 
 ## Images to add
@@ -54,12 +56,14 @@ The site root of `consent.ideamart.io` is `/var/www/msisdn-detect` (nginx `root`
 ```
 cp index.html robots.txt sitemap.xml llms.txt   /var/www/msisdn-detect/
 cp -r assets                                    /var/www/msisdn-detect/assets
+cp error/*.html                                 /var/www/msisdn-detect/error/
 ```
 
 `tools/` and `README.md` are not needed on the server.
 
-Do not delete `/var/www/msisdn-detect/error/`: nginx serves its error pages from there.
-No nginx change is needed.
+The three files in `error/` replace the current error pages in
+`/var/www/msisdn-detect/error/` (same names, so no nginx change). Keep a copy of the old
+ones if you want to switch back.
 
 ## Fits the host's security policy
 
@@ -71,6 +75,33 @@ So the page:
 - uses system fonts (no font CDN);
 - loads logos from `static.ideamart.io` and everything else from this site;
 - only posts the contact form to this site's own origin.
+
+## Error pages
+
+nginx already serves these files for every failing URL on `consent.ideamart.io`
+(`consent.ideamart.io.conf`), so they show to customers in a journey as well as to
+visitors of this page:
+
+| File | nginx uses it for | What it says |
+|---|---|---|
+| `error/404.html` | `@error404`: any path that does not exist | Page not found. Go back and open the link again, check the address, offer links can end. Home and Contact buttons. |
+| `error/400.html` | `@error400`: 400, 413 (upload too large), 414, 494, 495-497 | Request not accepted. Open the link again, try a smaller file. |
+| `error/50x.html` | `@error50x` and `@ext_down`: 500, 502, 503, 504 | Temporarily unavailable. Try again in a minute; if you were paying or subscribing, check with the app first so you are not charged twice. "Try again" reloads the page. |
+
+They are built to work wherever nginx serves them:
+
+- inline CSS and no script, so they look right under the strict CSP, at any URL depth,
+  and when the backend is down;
+- logos from `static.ideamart.io` (allowed by the CSP), every link absolute (`/`, `/#contact`);
+- `noindex, nofollow`, so search engines never list an error page;
+- the IdeaBiz support email and phone in the footer.
+
+To change a text, edit the `PAGES` dictionary in `tools/make_error_pages.py` and run
+`python tools/make_error_pages.py`. The three pages share one template, so they stay
+consistent.
+
+Not covered: a cancelled password prompt (401) on the temporary `/v2/` gate shows
+nginx's plain page, because `401` is not in any `error_page` line.
 
 ## SEO, social sharing and AI assistants
 
