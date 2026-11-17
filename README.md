@@ -6,10 +6,15 @@ server code.
 
 ```
 product-site/
-  index.html            the page
-  assets/css/site.css   styles
-  assets/js/site.js     behaviour + CONFIG (links, contact form)
-  assets/img/           screenshots and images (see "Images to add" below)
+  index.html              the page (with SEO meta tags and generated JSON-LD)
+  robots.txt              crawler rules for the whole host
+  sitemap.xml             the page and llms.txt
+  llms.txt                plain-text summary for AI assistants (generated)
+  assets/css/site.css     styles
+  assets/js/site.js       behaviour + CONFIG (links, contact form)
+  assets/img/             screenshots and images (see "Images to add" below)
+  tools/update_seo.py     regenerates JSON-LD, llms.txt and the sitemap date
+  tools/og-share.html     source of the stand-in share image
 ```
 
 ## Images to add
@@ -25,7 +30,7 @@ shows it by itself, with no HTML edit.
 | `portal-branding.png` | 1600 × 1000 (16:10) | Consent v2 section, second of three | The Branding page with a theme selected and the live phone preview visible on the right. |
 | `portal-reports.png` | 1600 × 1000 (16:10) | Consent v2 section, third of three | The transaction report with a few rows and the status filters. Hide or blur real phone numbers and names. |
 | `demo-full.png` | 1200 × 800 (3:2) | Demo section, right of "Full journey" | The full demo on a computer showing the QR code handoff to a phone, or a side-by-side of two or three journey steps. |
-| `og-share.png` | 1200 × 630 | Not on the page; the preview card when the link is shared on WhatsApp, Facebook, LinkedIn | A designed card: IdeaBiz and IdeaMart logos, the headline "Know the customer, get their yes, and get paid", on a light background. Keep text away from the edges. |
+| `og-share.png` | 1200 × 630 | Not on the page; the preview card when the link is shared on WhatsApp, Facebook, LinkedIn, X | **A stand-in is already there**, rendered from `tools/og-share.html`. Replace it with a designed card if you like: IdeaBiz and IdeaMart logos, the headline, light background, text at least 60 px from the edges. Keep it under 300 KB. |
 | `favicon.png` | 64 × 64 (square) | Browser tab icon | The IdeaBiz mark on a transparent background. |
 | `logos/*.png` *(optional)* | about 160 × 48, transparent | "Built on" strip under the hero | Partner or customer logos. Add an `<img>` tag for each in `index.html` (search for `PLACEHOLDER`). |
 
@@ -47,9 +52,11 @@ The site root of `consent.ideamart.io` is `/var/www/msisdn-detect` (nginx `root`
 `index.html` and add the `assets/` folder:
 
 ```
-cp index.html            /var/www/msisdn-detect/index.html
-cp -r assets             /var/www/msisdn-detect/assets
+cp index.html robots.txt sitemap.xml llms.txt   /var/www/msisdn-detect/
+cp -r assets                                    /var/www/msisdn-detect/assets
 ```
+
+`tools/` and `README.md` are not needed on the server.
 
 Do not delete `/var/www/msisdn-detect/error/`: nginx serves its error pages from there.
 No nginx change is needed.
@@ -64,6 +71,63 @@ So the page:
 - uses system fonts (no font CDN);
 - loads logos from `static.ideamart.io` and everything else from this site;
 - only posts the contact form to this site's own origin.
+
+## SEO, social sharing and AI assistants
+
+What is in place:
+
+- **Search engines:** a 57-character title, a 159-character description, a canonical URL,
+  `robots` meta, one `h1` with ordered headings, alt text on every image, and logo sizes
+  set so the header does not jump while loading. All text is in the HTML, not added by
+  script, so crawlers see everything.
+- **Structured data (JSON-LD):** the organisation and its support contact, the website,
+  Consent v2 and MSISDN Detect as software products with full feature lists, the five
+  CAMARA APIs, the six get-started steps and the FAQ. Google and AI tools read this.
+- **Social cards:** Open Graph and X (Twitter) tags with absolute URLs and a
+  1200 × 630 share image, so WhatsApp, Facebook, LinkedIn and X show a large preview.
+- **AI assistants:** `llms.txt` at the site root (the [llms.txt](https://llmstxt.org)
+  convention) gives the whole product in plain markdown: how it works, every feature,
+  TMF formats, CAMARA APIs, demo links, sign-up steps, FAQ and contact. The page links
+  to it in the `<head>` and the footer.
+- **Crawling:** `robots.txt` allows the page, its assets and `llms.txt`, and keeps
+  crawlers out of sign-in, API, callback and short-link paths and the `test-` demo
+  journeys. `sitemap.xml` lists the page and `llms.txt`.
+
+**After you change the page text, run** `python tools/update_seo.py`. It rebuilds the
+JSON-LD and `llms.txt` from `index.html` and updates the sitemap date, so the
+machine-readable copies never disagree with what visitors read.
+`python tools/update_seo.py --check` exits with 1 if they are out of date.
+
+To check after deploy:
+
+- Rich results: <https://search.google.com/test/rich-results?url=https://consent.ideamart.io/>
+- Facebook / WhatsApp card: <https://developers.facebook.com/tools/debug/> (press "Scrape again" after a new image)
+- LinkedIn card: <https://www.linkedin.com/post-inspector/>
+- Submit `https://consent.ideamart.io/sitemap.xml` in Google Search Console.
+
+Notes:
+
+- `robots.txt` is for the whole `consent.ideamart.io` host, not only this page. Journey
+  links (`/v2/offer/<slug>`) stay crawlable on purpose, because merchants set their own
+  SEO text and share image per journey. Add a `Disallow:` line if a journey must stay
+  out of search.
+- Today a missing file on this host answers **200** with the branded "not found" page
+  (`error_page 404 = @error404` resets the status). Search engines treat that as a
+  "soft 404". Once these files are deployed they are served normally; for other missing
+  URLs, `error_page 404 @error404;` (without `=`) would keep the 404 status. That is an
+  nginx change and is not part of this folder.
+- The share image is cached by each platform. After replacing `og-share.png`, re-scrape
+  with the debuggers above.
+
+### Share image
+
+`assets/img/og-share.png` is rendered from `tools/og-share.html`. To re-render after an
+edit (Edge or Chrome):
+
+```
+msedge --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=4000 ^
+  --screenshot=%CD%\assets\img\og-share.png file:///%CD:\=/%/tools/og-share.html
+```
 
 ## Settings (top of `assets/js/site.js`)
 

@@ -1,0 +1,25 @@
+# consent.ideamart.io
+# The product page and public journey links may be indexed. Sign-in, API, callback
+# and demo-journey paths may not.
+
+User-agent: *
+Allow: /$
+Allow: /index.html
+Allow: /assets/
+Allow: /llms.txt
+Allow: /v2/assets/
+Disallow: /web/
+Disallow: /manage
+Disallow: /consent-manager/
+Disallow: /consent-api/
+Disallow: /consent-assets/
+Disallow: /s/
+Disallow: /v2/token
+Disallow: /v2/userinfo
+Disallow: /v2/.well-known/
+Disallow: /v2/sso/
+Disallow: /v2/drive/
+Disallow: /v2/pay/
+Disallow: /v2/offer/test-
+
+Sitemap: https://consent.ideamart.io/sitemap.xml

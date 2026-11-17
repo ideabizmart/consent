@@ -1,0 +1,116 @@
+# IdeaBiz Consent v2 and MSISDN Detect
+
+> Mobile journey APIs on the Dialog Axiata network in Sri Lanka, from IdeaBiz. MSISDN Detect identifies a mobile subscriber's number over mobile data without typing or SMS. Consent v2 runs a whole configurable journey (number detection, OTP, forms, consent, subscription or charge, payment) and returns the customer to the merchant with a reference. Also listed: the CAMARA Open APIs on IdeaBiz. Both products offer TM Forum-aligned formats.
+
+Page: https://consent.ideamart.io/  
+Provider: IdeaBiz, IdeaBiz is the digital enablement API platform by Dialog Axiata PLC.  
+Contact: support@ideabiz.lk, +94-767-222-161, Monday to Friday 08:30-17:00 Sri Lanka time  
+Developer docs: https://docs.ideabiz.lk/
+
+## How it works
+
+1. Send one link: Point an ad, SMS, QR code or button at consent.ideamart.io/v2/offer/your-slug. Add your own reference to track the campaign.
+2. We run the journey: Number detection, OTP, forms, consent, subscription or charge, payment. Steps you do not need are skipped.
+3. Get the result: The customer returns to your site. We POST a notification, and your backend confirms the result with the lookup API.
+
+## Consent v2
+
+The whole mobile journey, configured, not coded. Build each journey in the portal with a setup wizard, then launch it when every check is green.
+
+Integration guide: https://docs.ideabiz.lk/APIs/Main/ConsentV2/
+
+- Number detection: The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it.
+- OTP when needed: A one-time PIN confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.
+- Forms and fields: Text, choices, dates, locations, photos, PDFs and QR / barcode scans, over one or more pages with show rules.
+- AI checks: Optional checks on uploaded photos and documents, with a budget per app.
+- Sign-in: Let customers sign in with Google, Microsoft or your own OpenID provider, as well as or instead of the number.
+- Consent you can prove: Agreement, subscription or one-time charge consent, with an explicit tick and trackable terms links.
+- Subscribe or charge: IdeaBiz and IdeaMart subscriptions, packs and add-ons, or a one-time charge through operator billing.
+- Payments: Operator billing (DCB), card / IPG and QR payment options, depending on your setup.
+- Results where you want them: Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, or an email.
+- Your theme, banners and logo
+- Sinhala, Tamil, English and more
+- Share preview and SEO text
+- Pre-filled and short links
+- Desktop → phone QR handoff
+- Captcha
+- Fraud-check vendor (e.g. Evina)
+- OAuth2 / OpenID for merchants
+- Several journeys per app
+- Analytics tags
+- Transaction and OTP reports
+- Live connection test
+- Launch and pause control
+- TMF notifications. Journey results pushed in a TMF681-aligned shape, consistent with MSISDN Detect.
+- TMF lookup API. Query by your reference or ours, in native or TMF format.
+- No invented fields. Extra journey data travels in characteristic arrays, and custom fields in attachment.
+- Payments mapped to TMF676. The mapping to the Payment resource is documented for payment status queries.
+
+## MSISDN Detect
+
+Recognise the subscriber without asking. On mobile data, the network identifies the customer. No typing, no SMS, no prompt, and the whole redirect usually takes under a second.
+
+Integration guide: https://docs.ideabiz.lk/APIs/Main/MSISDN_Detect/
+
+- Header enrichment: The network adds an encrypted subscriber header on mobile data. We decrypt it on our side and tie it to your session.
+- Private by default: You get a token for the number that is specific to your app. The raw number only by agreement.
+- More ways to recognise: Network resolution (AAA), IPv6 detection and return-visit methods for customers on Wi-Fi.
+- The format you need: ATEL, STEL, ETEL or plain, chosen when you onboard.
+- Push and pull: A redirect with a reference, an optional notification, and an authoritative status API through the IdeaBiz Gateway.
+- Fraud-aware: Referral allowlists, non-browser blocking and fraud-vendor checks before a number is returned.
+- TMF681-format status API. A separate tmf/v1 status and lookup endpoint returns an IndividualIdentification resource.
+- Verification result with a masked number, the operator and how the number was found.
+- Security outcome as verificationResult with a code and securityStatus.
+- ERR- error codes on the TMF endpoints, separate from native codes.
+
+## CAMARA Open APIs
+
+- [CAMARA Carrier Billing](https://docs.ideabiz.lk/APIs/Camara/Payment/): Charge digital content, subscriptions and recurring services to the subscriber's mobile account.
+- [CAMARA OTP Validation](https://docs.ideabiz.lk/APIs/Camara/OTPValidationAPInew/): One-time password flows for onboarding, login, transaction approval and account protection.
+- [CAMARA Location Verification](https://docs.ideabiz.lk/APIs/Camara/LocationVerifyNew/): Check that a subscriber's location matches a required area, for fraud and eligibility checks.
+- [CAMARA Number Verification](https://docs.ideabiz.lk/APIs/Camara/NumberverificationAPI/): Confirm that a mobile number belongs to the user in front of your service, with less friction.
+- [CAMARA Number Lifecycle](https://docs.ideabiz.lk/APIs/Camara/NumberLifecycleAPI/): See number status and lifecycle events, such as a recycled or changed number.
+- [All Open APIs](https://docs.ideabiz.lk/APIs/Camara/)
+
+## Demos
+
+Open on a Dialog phone with mobile data to see number detection. No charge is made.
+
+- Number detection and consent: Detect on mobile data, fall back to typing, then a simple agreement. Steps: Detect → Enter number → Consent → Done. https://consent.ideamart.io/v2/offer/test-simple
+- OTP, form and subscription: Verify a typed number, fill in custom fields and pick a subscription. Steps: Detect → OTP → Fields → Subscription consent. https://consent.ideamart.io/v2/offer/test-otp
+- Payment choice: Operator billing, card / IPG and QR options on one page. Steps: … → Charge consent → Payment → Receipt. https://consent.ideamart.io/v2/offer/test-full
+- In Sinhala: The same journey in Sinhala, with the customer's language remembered. Steps: ?lang=si. https://consent.ideamart.io/v2/offer/test-simple?ref=demo-site&lang=si
+- In Tamil: OTP, form and subscription in Tamil. Steps: ?lang=ta. https://consent.ideamart.io/v2/offer/test-otp?lang=ta
+- MSISDN Detect only: The detection hop on its own, returning DETECTED or NOT_DETECTED to a sample page. Steps: /web/v1/authorize → callback. Access on request.
+
+## Get started
+
+1. Sign up and create your app: Create an IdeaBiz account, then add an application with its name, callback URL and description. An admin approves it, usually within 24 hours. (https://docs.ideabiz.lk/Getting_Started/Creating_Applications/)
+2. Subscribe to the APIs: Choose MSISDN Detect, Consent v2 or the CAMARA APIs you need, plus the lookup API, and get them approved. (https://docs.ideabiz.lk/Getting_Started/API_config/)
+3. Generate your API keys: Find your Consumer Key and Consumer Secret in the IdeaBiz portal. (https://docs.ideabiz.lk/Getting_Started/Generate_Token/)
+4. Get an access token: Your backend gets an OAuth 2.0 Bearer token, and refreshes it, to call the lookup and status APIs. (https://docs.ideabiz.lk/Getting_Started/Token_Manegment/)
+5. Set up your journey: Sign in to the Consent portal with your IdeaBiz account. Pick your app, choose a link name, and use the setup wizard to add detection, OTP, forms, consent, subscription and where results go. (https://consent.ideamart.io/manage)
+6. Test, then launch: Run the live connection test, try the journey on mobile data and on a computer, then press Launch. You can pause it any time. (https://docs.ideabiz.lk/Go_Live/GoLive/)
+
+## FAQ
+
+**Does number detection work on Wi-Fi?**
+Network detection needs mobile data. On Wi-Fi the customer types their number and confirms it with an OTP, or is recognised by a return-visit method if your app has one switched on.
+
+**Do I get the customer's raw phone number?**
+Not by default. You get a token for the number that is specific to your app. The raw number is only returned where your agreement allows it.
+
+**Should I trust the redirect back to my site?**
+Use it to show the customer the right page, but confirm the result from your backend with the lookup or status API before you deliver anything. Notifications can arrive more than once, so handle repeats.
+
+**Can I run several campaigns on one app?**
+Yes. Each journey has its own link, look, fields, packs and return URL, under the same app.
+
+**Native or TMF format?**
+Native is flatter and carries everything. TMF suits stacks that already use TM Forum APIs. You can register both while you migrate.
+
+## Optional
+
+- [Terms and conditions](https://docs.ideabiz.lk/Terms_and_Condition/tac/)
+- [Privacy policy](https://docs.ideabiz.lk/Support/Privacy_Policy/)
+- [Request support](https://docs.ideabiz.lk/Support/Request_Support/)
