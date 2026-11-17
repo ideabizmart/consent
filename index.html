@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consent v2 &amp; MSISDN Detect · IdeaBiz</title>
+<meta name="description" content="Verify the customer's mobile number, collect consent, subscribe or charge, and get the result back, in one mobile journey on the Dialog network. Consent v2, MSISDN Detect and CAMARA Open APIs from IdeaBiz.">
+<meta property="og:title" content="Consent v2 & MSISDN Detect · IdeaBiz">
+<meta property="og:description" content="One mobile journey for number detection, OTP, forms, consent, subscription and payment. TM Forum-aligned APIs.">
+<meta property="og:image" content="assets/img/og-share.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="IdeaBiz home">
+      <img src="https://static.ideamart.io/static/ideabiz/ideabiz-transparent-1.png" alt="IdeaBiz" height="30">
+      <span class="brand-sep" aria-hidden="true"></span>
+      <img src="https://static.ideamart.io/static/ideamart/ideamart-transparent.png" alt="IdeaMart" height="26">
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="sr-only">Menu</span><span aria-hidden="true">☰</span>
+    </button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#consent">Consent v2</a>
+      <a href="#msisdn">MSISDN Detect</a>
+      <a href="#camara">CAMARA APIs</a>
+      <a href="#tmf">TMF</a>
+      <a href="#demo">Demo</a>
+      <a href="#start">Get started</a>
+      <a class="nav-quiet" href="/manage" data-cfg-href="portalUrl">Sign in</a>
+      <a class="btn btn-sm" href="#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────── -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">Mobile journey platform · Dialog network</p>
+      <h1 id="hero-title">Know the customer, get their yes, and get paid. In one tap.</h1>
+      <p class="lead">Consent v2 runs the whole mobile journey for you: it detects the customer's number on mobile
+        data, verifies it with an OTP when it has to, collects the details you need, records consent, and subscribes
+        or charges. Your site gets the customer back with a reference and the result.</p>
+      <div class="cta-row">
+        <a class="btn" href="#demo">Try the demo</a>
+        <a class="btn btn-ghost" href="#contact">Book a walkthrough</a>
+      </div>
+      <ul class="hero-points" aria-label="Highlights">
+        <li>No number typing on mobile data</li>
+        <li>Native and TM Forum formats</li>
+        <li>Set up in a self-service portal</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="journey-card">
+        <div class="jc-head"><span>Customer journey</span><span class="jc-badge">Live</span></div>
+        <ol class="jc-steps">
+          <li><b>Number detected</b><span>HE-Go · mobile data · 0.4 s</span></li>
+          <li><b>OTP verified</b><span>Only for a typed number</span></li>
+          <li><b>Details collected</b><span>Name, NIC photo, location</span></li>
+          <li><b>Consent accepted</b><span>Terms opened · tick recorded</span></li>
+          <li><b>Subscribed</b><span>Daily pack · operator billing</span></li>
+          <li><b>Back to your site</b><span>ref=HE-8F2A… · status=COMPLETED</span></li>
+        </ol>
+        <div class="jc-foot">Notification sent · native + TMF</div>
+      </div>
+      <p class="illus">Illustrative example</p>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Partners">
+  <div class="wrap strip-in">
+    <span class="strip-label">Built on</span>
+    <span class="strip-item">Dialog Axiata network</span>
+    <span class="strip-item">IdeaBiz API Gateway</span>
+    <span class="strip-item">IdeaMart</span>
+    <span class="strip-item">CAMARA Open APIs</span>
+    <span class="strip-item">TM Forum Open APIs</span>
+    <!-- PLACEHOLDER: customer / partner logos. Drop files into assets/img/logos/ and add <img> tags here. -->
+  </div>
+</section>
+
+<!-- ── How it works ─────────────────────────────────────────────────────── -->
+<section class="section" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 id="how-title">From one link to a confirmed result.</h2>
+    <p class="sub">You send the customer to one URL. We run the steps your journey is set up for and hand them back.</p>
+    <ol class="steps3">
+      <li><span class="num">01 · SEND</span><h3>Send one link</h3>
+        <p>Point an ad, SMS, QR code or button at <code>consent.ideamart.io/v2/offer/your-slug</code>. Add your own reference to track the campaign.</p></li>
+      <li><span class="num">02 · RUN</span><h3>We run the journey</h3>
+        <p>Number detection, OTP, forms, consent, subscription or charge, payment. Steps you do not need are skipped.</p></li>
+      <li><span class="num">03 · CONFIRM</span><h3>Get the result</h3>
+        <p>The customer returns to your site. We POST a notification, and your backend confirms the result with the lookup API.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ── Consent v2 ───────────────────────────────────────────────────────── -->
+<section class="section alt" id="consent" aria-labelledby="consent-title">
+  <div class="wrap">
+    <div class="prod-head">
+      <div>
+        <p class="eyebrow">Product · Consent v2</p>
+        <h2 id="consent-title">The whole mobile journey, configured, not coded.</h2>
+        <p class="sub">Build each journey in the portal with a setup wizard, then launch it when every check is green.</p>
+      </div>
+      <a class="btn btn-ghost" href="https://docs.ideabiz.lk/APIs/Main/ConsentV2/" target="_blank" rel="noopener">Integration guide ↗</a>
+    </div>
+
+    <div class="showcase">
+      <div class="shot shot-tall" data-img="assets/img/consent-phone.png" role="img" aria-label="Consent journey on a phone">
+        <span>Screenshot · Consent journey on a phone<br><code>assets/img/consent-phone.png · 720×1440</code></span>
+      </div>
+      <div class="feature-grid">
+        <article class="feat"><h3>Number detection</h3><p>The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it.</p></article>
+        <article class="feat"><h3>OTP when needed</h3><p>A one-time PIN confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.</p></article>
+        <article class="feat"><h3>Forms and fields</h3><p>Text, choices, dates, locations, photos, PDFs and QR / barcode scans, over one or more pages with show rules.</p></article>
+        <article class="feat"><h3>AI checks</h3><p>Optional checks on uploaded photos and documents, with a budget per app.</p></article>
+        <article class="feat"><h3>Sign-in</h3><p>Let customers sign in with Google, Microsoft or your own OpenID provider, as well as or instead of the number.</p></article>
+        <article class="feat"><h3>Consent you can prove</h3><p>Agreement, subscription or one-time charge consent, with an explicit tick and trackable terms links.</p></article>
+        <article class="feat"><h3>Subscribe or charge</h3><p>IdeaBiz and IdeaMart subscriptions, packs and add-ons, or a one-time charge through operator billing.</p></article>
+        <article class="feat"><h3>Payments</h3><p>Operator billing (DCB), card / IPG and QR payment options, depending on your setup.</p></article>
+        <article class="feat"><h3>Results where you want them</h3><p>Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, or an email.</p></article>
+      </div>
+    </div>
+
+    <h3 class="minor">Also in the box</h3>
+    <ul class="chips">
+      <li>Your theme, banners and logo</li><li>Sinhala, Tamil, English and more</li><li>Share preview and SEO text</li>
+      <li>Pre-filled and short links</li><li>Desktop → phone QR handoff</li><li>Captcha</li><li>Fraud-check vendor (e.g. Evina)</li>
+      <li>OAuth2 / OpenID for merchants</li><li>Several journeys per app</li><li>Analytics tags</li>
+      <li>Transaction and OTP reports</li><li>Live connection test</li><li>Launch and pause control</li>
+    </ul>
+
+    <div class="shot-row">
+      <div class="shot" data-img="assets/img/portal-wizard.png" role="img" aria-label="Setup wizard in the portal">
+        <span>Screenshot · Setup wizard<br><code>assets/img/portal-wizard.png · 1600×1000</code></span></div>
+      <div class="shot" data-img="assets/img/portal-branding.png" role="img" aria-label="Branding editor with live preview">
+        <span>Screenshot · Branding with live preview<br><code>assets/img/portal-branding.png · 1600×1000</code></span></div>
+      <div class="shot" data-img="assets/img/portal-reports.png" role="img" aria-label="Transaction report">
+        <span>Screenshot · Transaction report<br><code>assets/img/portal-reports.png · 1600×1000</code></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MSISDN Detect ────────────────────────────────────────────────────── -->
+<section class="section" id="msisdn" aria-labelledby="msisdn-title">
+  <div class="wrap">
+    <div class="prod-head">
+      <div>
+        <p class="eyebrow">Product · MSISDN Detect</p>
+        <h2 id="msisdn-title">Recognise the subscriber without asking.</h2>
+        <p class="sub">On mobile data, the network identifies the customer. No typing, no SMS, no prompt, and the whole redirect usually takes under a second.</p>
+      </div>
+      <a class="btn btn-ghost" href="https://docs.ideabiz.lk/APIs/Main/MSISDN_Detect/" target="_blank" rel="noopener">Integration guide ↗</a>
+    </div>
+
+    <div class="split">
+      <div>
+        <div class="feature-grid two">
+          <article class="feat"><h3>Header enrichment</h3><p>The network adds an encrypted subscriber header on mobile data. We decrypt it on our side and tie it to your session.</p></article>
+          <article class="feat"><h3>Private by default</h3><p>You get a token for the number that is specific to your app. The raw number only by agreement.</p></article>
+          <article class="feat"><h3>More ways to recognise</h3><p>Network resolution (AAA), IPv6 detection and return-visit methods for customers on Wi-Fi.</p></article>
+          <article class="feat"><h3>The format you need</h3><p>ATEL, STEL, ETEL or plain, chosen when you onboard.</p></article>
+          <article class="feat"><h3>Push and pull</h3><p>A redirect with a reference, an optional notification, and an authoritative status API through the IdeaBiz Gateway.</p></article>
+          <article class="feat"><h3>Fraud-aware</h3><p>Referral allowlists, non-browser blocking and fraud-vendor checks before a number is returned.</p></article>
+        </div>
+      </div>
+      <figure class="flow" aria-label="MSISDN Detect flow">
+        <pre><code>your page
+   │ redirect
+   ▼
+consent.ideamart.io/web/v1/authorize
+   │ session · detection · fallbacks
+   ▼
+your callback?ref=…&amp;unique_ref=HE-…
+   │        &amp;status=DETECTED | NOT_DETECTED
+   ├─ notification to your endpoint   (push)
+   └─ status API from your backend    (pull, authoritative)</code></pre>
+        <figcaption>The redirect is a hint. The status API is the truth.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ── CAMARA ───────────────────────────────────────────────────────────── -->
+<section class="section alt" id="camara" aria-labelledby="camara-title">
+  <div class="wrap">
+    <p class="eyebrow">CAMARA Open APIs</p>
+    <h2 id="camara-title">Standard operator APIs, ready to call.</h2>
+    <p class="sub">Telecom capabilities through standards-aligned interfaces, for payments, verification and number intelligence.</p>
+    <div class="api-grid">
+      <a class="api" href="https://docs.ideabiz.lk/APIs/Camara/Payment/" target="_blank" rel="noopener">
+        <span class="api-ico" aria-hidden="true">💳</span><h3>Carrier Billing</h3>
+        <p>Charge digital content, subscriptions and recurring services to the subscriber's mobile account.</p><span class="more">API docs ↗</span></a>
+      <a class="api" href="https://docs.ideabiz.lk/APIs/Camara/OTPValidationAPInew/" target="_blank" rel="noopener">
+        <span class="api-ico" aria-hidden="true">🔐</span><h3>OTP Validation</h3>
+        <p>One-time password flows for onboarding, login, transaction approval and account protection.</p><span class="more">API docs ↗</span></a>
+      <a class="api" href="https://docs.ideabiz.lk/APIs/Camara/LocationVerifyNew/" target="_blank" rel="noopener">
+        <span class="api-ico" aria-hidden="true">📍</span><h3>Location Verification</h3>
+        <p>Check that a subscriber's location matches a required area, for fraud and eligibility checks.</p><span class="more">API docs ↗</span></a>
+      <a class="api" href="https://docs.ideabiz.lk/APIs/Camara/NumberverificationAPI/" target="_blank" rel="noopener">
+        <span class="api-ico" aria-hidden="true">✅</span><h3>Number Verification</h3>
+        <p>Confirm that a mobile number belongs to the user in front of your service, with less friction.</p><span class="more">API docs ↗</span></a>
+      <a class="api" href="https://docs.ideabiz.lk/APIs/Camara/NumberLifecycleAPI/" target="_blank" rel="noopener">
+        <span class="api-ico" aria-hidden="true">🔄</span><h3>Number Lifecycle</h3>
+        <p>See number status and lifecycle events, such as a recycled or changed number.</p><span class="more">API docs ↗</span></a>
+      <a class="api api-all" href="https://docs.ideabiz.lk/APIs/Camara/" target="_blank" rel="noopener">
+        <h3>All Open APIs</h3><p>Overview, business value and how to get access.</p><span class="more">docs.ideabiz.lk ↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ── TMF ──────────────────────────────────────────────────────────────── -->
+<section class="section" id="tmf" aria-labelledby="tmf-title">
+  <div class="wrap">
+    <p class="eyebrow">TM Forum alignment</p>
+    <h2 id="tmf-title">Speak TMF where your stack does.</h2>
+    <p class="sub">Both products offer a TM Forum Open API format next to the IdeaBiz native format. Choose either, or both while you migrate.</p>
+    <div class="tmf-grid">
+      <article class="tmf">
+        <h3>MSISDN Detect</h3>
+        <ul class="ticks">
+          <li><b>TMF681-format status API.</b> A separate <code>tmf/v1</code> status and lookup endpoint returns an <code>IndividualIdentification</code> resource.</li>
+          <li><b>Verification result</b> with a masked number, the operator and how the number was found.</li>
+          <li><b>Security outcome</b> as <code>verificationResult</code> with a code and <code>securityStatus</code>.</li>
+          <li><b>ERR- error codes</b> on the TMF endpoints, separate from native codes.</li>
+        </ul>
+      </article>
+      <article class="tmf">
+        <h3>Consent v2</h3>
+        <ul class="ticks">
+          <li><b>TMF notifications.</b> Journey results pushed in a TMF681-aligned shape, consistent with MSISDN Detect.</li>
+          <li><b>TMF lookup API.</b> Query by your reference or ours, in native or TMF format.</li>
+          <li><b>No invented fields.</b> Extra journey data travels in <code>characteristic</code> arrays, and custom fields in <code>attachment</code>.</li>
+          <li><b>Payments mapped to TMF676.</b> The mapping to the Payment resource is documented for payment status queries.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">TMF681 and TMF676 are TM Forum Open API specifications. The formats above follow them; they are not a TM Forum certification.</p>
+  </div>
+</section>
+
+<!-- ── Demo ─────────────────────────────────────────────────────────────── -->
+<section class="section alt" id="demo" aria-labelledby="demo-title">
+  <div class="wrap">
+    <p class="eyebrow">Demo</p>
+    <h2 id="demo-title">See it on your phone.</h2>
+    <p class="sub">Open a demo on a Dialog phone with mobile data to see number detection. On Wi-Fi or a computer you get the manual entry and phone handoff instead. No charge is made in the demos.</p>
+
+    <div class="demo-main">
+      <div>
+        <h3>Full journey</h3>
+        <p>Every step in one go: security check, number detection, desktop-to-phone handoff, OTP, form, consent, charge and payment choice.</p>
+        <div class="cta-row">
+          <a class="btn" data-demo="test-full" href="/v2/offer/test-full" target="_blank" rel="noopener">Open the full demo ↗</a>
+          <button class="btn btn-ghost" type="button" data-copy-demo="test-full">Copy link</button>
+        </div>
+        <p class="hint">Open it on a computer to try the QR code handoff to your phone.</p>
+      </div>
+      <div class="shot" data-img="assets/img/demo-full.png" role="img" aria-label="Full journey demo">
+        <span>Screenshot · Full journey demo<br><code>assets/img/demo-full.png · 1200×800</code></span></div>
+    </div>
+
+    <h3 class="minor">Key functions, one at a time</h3>
+    <div class="demo-grid">
+      <article class="demo">
+        <h4>Number detection and consent</h4>
+        <p>Detect on mobile data, fall back to typing, then a simple agreement.</p>
+        <p class="steps-line">Detect → Enter number → Consent → Done</p>
+        <div class="demo-actions"><a class="btn btn-sm" data-demo="test-simple" href="/v2/offer/test-simple" target="_blank" rel="noopener">Open ↗</a>
+          <button class="link" type="button" data-copy-demo="test-simple">Copy link</button></div>
+      </article>
+      <article class="demo">
+        <h4>OTP, form and subscription</h4>
+        <p>Verify a typed number, fill in custom fields and pick a subscription.</p>
+        <p class="steps-line">Detect → OTP → Fields → Subscription consent</p>
+        <div class="demo-actions"><a class="btn btn-sm" data-demo="test-otp" href="/v2/offer/test-otp" target="_blank" rel="noopener">Open ↗</a>
+          <button class="link" type="button" data-copy-demo="test-otp">Copy link</button></div>
+      </article>
+      <article class="demo">
+        <h4>Payment choice</h4>
+        <p>Operator billing, card / IPG and QR options on one page.</p>
+        <p class="steps-line">… → Charge consent → Payment → Receipt</p>
+        <div class="demo-actions"><a class="btn btn-sm" data-demo="test-full" href="/v2/offer/test-full" target="_blank" rel="noopener">Open ↗</a>
+          <button class="link" type="button" data-copy-demo="test-full">Copy link</button></div>
+      </article>
+      <article class="demo">
+        <h4>In Sinhala</h4>
+        <p>The same journey in Sinhala, with the customer's language remembered.</p>
+        <p class="steps-line">?lang=si</p>
+        <div class="demo-actions"><a class="btn btn-sm" data-demo="test-simple" data-demo-query="ref=demo-site&amp;lang=si" href="/v2/offer/test-simple?ref=demo-site&amp;lang=si" target="_blank" rel="noopener">Open ↗</a>
+          <button class="link" type="button" data-copy-demo="test-simple" data-demo-query="ref=demo-site&amp;lang=si">Copy link</button></div>
+      </article>
+      <article class="demo">
+        <h4>In Tamil</h4>
+        <p>OTP, form and subscription in Tamil.</p>
+        <p class="steps-line">?lang=ta</p>
+        <div class="demo-actions"><a class="btn btn-sm" data-demo="test-otp" data-demo-query="lang=ta" href="/v2/offer/test-otp?lang=ta" target="_blank" rel="noopener">Open ↗</a>
+          <button class="link" type="button" data-copy-demo="test-otp" data-demo-query="lang=ta">Copy link</button></div>
+      </article>
+      <article class="demo">
+        <h4>MSISDN Detect only</h4>
+        <p>The detection hop on its own, returning DETECTED or NOT_DETECTED to a sample page.</p>
+        <p class="steps-line">/web/v1/authorize → callback</p>
+        <div class="demo-actions"><a class="btn btn-sm" data-cfg-href="msisdnDemoUrl" data-cfg-fallback="#contact" href="#contact">Ask for access</a></div>
+      </article>
+    </div>
+    <p class="note" id="demo-note">Demos may ask for a sign-in while the service is in pre-live testing. <a href="#contact">Ask us for access</a>.</p>
+  </div>
+</section>
+
+<!-- ── Get started ──────────────────────────────────────────────────────── -->
+<section class="section" id="start" aria-labelledby="start-title">
+  <div class="wrap">
+    <p class="eyebrow">Get started</p>
+    <h2 id="start-title">From sign-up to live.</h2>
+    <p class="sub">The same steps as the <a href="https://docs.ideabiz.lk/" target="_blank" rel="noopener">IdeaBiz quick start</a>, plus your journey setup.</p>
+
+    <ol class="reg">
+      <li><span class="reg-n">1</span><div><h3>Sign up and create your app</h3>
+        <p>Create an IdeaBiz account, then add an application with its name, callback URL and description. An admin approves it, usually within 24 hours.</p>
+        <a href="https://docs.ideabiz.lk/Getting_Started/Creating_Applications/" target="_blank" rel="noopener">Creating applications ↗</a></div></li>
+      <li><span class="reg-n">2</span><div><h3>Subscribe to the APIs</h3>
+        <p>Choose MSISDN Detect, Consent v2 or the CAMARA APIs you need, plus the lookup API, and get them approved.</p>
+        <a href="https://docs.ideabiz.lk/Getting_Started/API_config/" target="_blank" rel="noopener">API configuration ↗</a></div></li>
+      <li><span class="reg-n">3</span><div><h3>Generate your API keys</h3>
+        <p>Find your Consumer Key and Consumer Secret in the IdeaBiz portal.</p>
+        <a href="https://docs.ideabiz.lk/Getting_Started/Generate_Token/" target="_blank" rel="noopener">Generating API keys ↗</a></div></li>
+      <li><span class="reg-n">4</span><div><h3>Get an access token</h3>
+        <p>Your backend gets an OAuth 2.0 Bearer token, and refreshes it, to call the lookup and status APIs.</p>
+        <a href="https://docs.ideabiz.lk/Getting_Started/Token_Manegment/" target="_blank" rel="noopener">Token management ↗</a></div></li>
+      <li><span class="reg-n">5</span><div><h3>Set up your journey</h3>
+        <p>Sign in to the Consent portal with your IdeaBiz account. Pick your app, choose a link name, and use the setup wizard to add detection, OTP, forms, consent, subscription and where results go.</p>
+        <a href="/manage" data-cfg-href="portalUrl">Open the portal →</a></div></li>
+      <li><span class="reg-n">6</span><div><h3>Test, then launch</h3>
+        <p>Run the live connection test, try the journey on mobile data and on a computer, then press Launch. You can pause it any time.</p>
+        <a href="https://docs.ideabiz.lk/Go_Live/GoLive/" target="_blank" rel="noopener">Go live ↗</a></div></li>
+    </ol>
+    <div class="cta-row center">
+      <a class="btn" href="https://ideabiz.lk/" data-cfg-href="signupUrl" target="_blank" rel="noopener">Create an IdeaBiz account ↗</a>
+      <a class="btn btn-ghost" href="#contact">Need help? Talk to us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ──────────────────────────────────────────────────────────────── -->
+<section class="section alt" id="faq" aria-labelledby="faq-title">
+  <div class="wrap narrow">
+    <p class="eyebrow">FAQ</p>
+    <h2 id="faq-title">Questions we hear.</h2>
+    <details><summary>Does number detection work on Wi-Fi?</summary>
+      <p>Network detection needs mobile data. On Wi-Fi the customer types their number and confirms it with an OTP, or is recognised by a return-visit method if your app has one switched on.</p></details>
+    <details><summary>Do I get the customer's raw phone number?</summary>
+      <p>Not by default. You get a token for the number that is specific to your app. The raw number is only returned where your agreement allows it.</p></details>
+    <details><summary>Should I trust the redirect back to my site?</summary>
+      <p>Use it to show the customer the right page, but confirm the result from your backend with the lookup or status API before you deliver anything. Notifications can arrive more than once, so handle repeats.</p></details>
+    <details><summary>Can I run several campaigns on one app?</summary>
+      <p>Yes. Each journey has its own link, look, fields, packs and return URL, under the same app.</p></details>
+    <details><summary>Native or TMF format?</summary>
+      <p>Native is flatter and carries everything. TMF suits stacks that already use TM Forum APIs. You can register both while you migrate.</p></details>
+  </div>
+</section>
+
+<!-- ── Contact ──────────────────────────────────────────────────────────── -->
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">Contact us</p>
+      <h2 id="contact-title">Let's talk about your journey.</h2>
+      <p class="sub">Tell us what you want to build. We will reply within one working day.</p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:support@ideabiz.lk" data-cfg-mail="contactEmail">support@ideabiz.lk</a></li>
+        <li><span>Phone</span><a href="tel:+94767222161">+94 767 222 161</a></li>
+        <li><span>Hours</span>Mon–Fri, 8:30 AM – 5:00 PM (Sri Lanka)</li>
+        <li><span>Docs</span><a href="https://docs.ideabiz.lk/" target="_blank" rel="noopener">docs.ideabiz.lk ↗</a></li>
+      </ul>
+    </div>
+
+    <form class="form" id="contact-form" novalidate>
+      <div class="row2">
+        <div class="field"><label for="cf-name">Name <span aria-hidden="true">*</span></label>
+          <input id="cf-name" name="name" autocomplete="name" required maxlength="120"></div>
+        <div class="field"><label for="cf-email">Work email <span aria-hidden="true">*</span></label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="cf-company">Company</label>
+          <input id="cf-company" name="company" autocomplete="organization" maxlength="160"></div>
+        <div class="field"><label for="cf-phone">Phone</label>
+          <input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="20"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="cf-product">Interested in</label>
+          <select id="cf-product" name="product">
+            <option value="Consent v2">Consent v2</option>
+            <option value="MSISDN Detect">MSISDN Detect</option>
+            <option value="CAMARA Open APIs">CAMARA Open APIs</option>
+            <option value="Something else">Something else</option>
+          </select></div>
+        <div class="field"><label for="cf-topic">Topic</label>
+          <select id="cf-topic" name="topic">
+            <option value="Book a demo">Book a demo</option>
+            <option value="Pricing">Pricing</option>
+            <option value="Onboarding help">Onboarding help</option>
+            <option value="Technical question">Technical question</option>
+            <option value="Other">Other</option>
+          </select></div>
+      </div>
+      <div class="field"><label for="cf-message">Message <span aria-hidden="true">*</span></label>
+        <textarea id="cf-message" name="message" rows="5" required minlength="10" maxlength="4000"
+          placeholder="What do you want the journey to do?"></textarea></div>
+      <!-- Honeypot: hidden from people, bots fill it in. -->
+      <div class="hp" aria-hidden="true"><label for="cf-website">Website</label>
+        <input id="cf-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="form-note">Fields marked * are required.</p>
+      <button class="btn" type="submit">Send message</button>
+      <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ── Closing CTA ──────────────────────────────────────────────────────── -->
+<section class="closing" aria-label="Get started">
+  <div class="wrap closing-in">
+    <h2>Your next customer is one tap away.</h2>
+    <p>Try the demo, or tell us what you want to build.</p>
+    <div class="cta-row center">
+      <a class="btn btn-light" href="#demo">Try the demo</a>
+      <a class="btn btn-outline-light" href="#contact">Contact us</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <img src="https://static.ideamart.io/static/ideabiz/ideabiz-transparent-1.png" alt="IdeaBiz" height="26">
+      <p>IdeaBiz is the digital enablement API platform by Dialog Axiata PLC.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#consent">Consent v2</a><a href="#msisdn">MSISDN Detect</a><a href="#camara">CAMARA APIs</a>
+      <a href="https://docs.ideabiz.lk/" target="_blank" rel="noopener">Docs</a>
+      <a href="https://docs.ideabiz.lk/Terms_and_Condition/tac/" target="_blank" rel="noopener">Terms</a>
+      <a href="https://docs.ideabiz.lk/Support/Privacy_Policy/" target="_blank" rel="noopener">Privacy</a>
+    </nav>
+  </div>
+  <div class="wrap foot-small">© <span id="year">2026</span> Dialog Axiata PLC. All rights reserved.</div>
+</footer>
+</body>
+</html>
