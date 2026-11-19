@@ -42,7 +42,7 @@ Integration guide: https://docs.ideabiz.lk/APIs/Main/ConsentV2/
 - Live connection test
 - Launch and pause control
 - TMF notifications. Journey results pushed in a TMF681-aligned shape, consistent with MSISDN Detect.
-- TMF lookup API. Query by your reference or ours, in native or TMF format.
+- TMF lookup API. Query by your reference or ours, in native or TMF681 format.
 - No invented fields. Extra journey data travels in characteristic arrays, and custom fields in attachment.
 - Payments mapped to TMF676. The mapping to the Payment resource is documented for payment status queries.
 
@@ -58,10 +58,19 @@ Integration guide: https://docs.ideabiz.lk/APIs/Main/MSISDN_Detect/
 - The format you need: ATEL, STEL, ETEL or plain, chosen when you onboard.
 - Push and pull: A redirect with a reference, an optional notification, and an authoritative status API through the IdeaBiz Gateway.
 - Fraud-aware: Referral allowlists, non-browser blocking and fraud-vendor checks before a number is returned.
-- TMF681-format status API. A separate tmf/v1 status and lookup endpoint returns an IndividualIdentification resource.
+- TMF681-format status API. A separate tmf/v1 status and lookup endpoint returns an IndividualIdentification resource (TMF632).
 - Verification result with a masked number, the operator and how the number was found.
 - Security outcome as verificationResult with a code and securityStatus.
 - ERR- error codes on the TMF endpoints, separate from native codes.
+
+## TMF-ready APIs
+- MSISDN Detect status and lookup (msisdndetect-tmf/v1): TMF-ready. TMF681 format, TMF632 IndividualIdentification.
+- MSISDN Resolver (tmf/v1/individualIdentification): TMF-ready. TMF632 IndividualIdentification.
+- Consent v2 lookup API (consent-ext-tmf/v1): TMF-ready. TMF681 format, TMF632 IndividualIdentification.
+- Consent v2 notifications, TMF format: TMF-ready. TMF681 format, TMF632 IndividualIdentification.
+- Consent v2 payment status: mapped to TMF676 Payment.
+- Native APIs and OAuth2 sign-in: native format, not TMF.
+- TMF632, TMF676 and TMF681 are TM Forum Open API specifications. Our TMF formats follow their resource shapes; they are not a TM Forum certification.
 
 ## CAMARA Open APIs
 

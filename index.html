@@ -153,7 +153,7 @@
     "Live connection test",
     "Launch and pause control",
     "TMF notifications. Journey results pushed in a TMF681-aligned shape, consistent with MSISDN Detect.",
-    "TMF lookup API. Query by your reference or ours, in native or TMF format.",
+    "TMF lookup API. Query by your reference or ours, in native or TMF681 format.",
     "No invented fields. Extra journey data travels in characteristic arrays, and custom fields in attachment.",
     "Payments mapped to TMF676. The mapping to the Payment resource is documented for payment status queries."
    ],
@@ -181,7 +181,7 @@
     "The format you need: ATEL, STEL, ETEL or plain, chosen when you onboard.",
     "Push and pull: A redirect with a reference, an optional notification, and an authoritative status API through the IdeaBiz Gateway.",
     "Fraud-aware: Referral allowlists, non-browser blocking and fraud-vendor checks before a number is returned.",
-    "TMF681-format status API. A separate tmf/v1 status and lookup endpoint returns an IndividualIdentification resource.",
+    "TMF681-format status API. A separate tmf/v1 status and lookup endpoint returns an IndividualIdentification resource (TMF632).",
     "Verification result with a masked number, the operator and how the number was found.",
     "Security outcome as verificationResult with a code and securityStatus.",
     "ERR- error codes on the TMF endpoints, separate from native codes."
@@ -587,7 +587,7 @@ your callback?ref=…&amp;unique_ref=HE-…
       <article class="tmf">
         <h3>MSISDN Detect</h3>
         <ul class="ticks">
-          <li><b>TMF681-format status API.</b> A separate <code>tmf/v1</code> status and lookup endpoint returns an <code>IndividualIdentification</code> resource.</li>
+          <li><b>TMF681-format status API.</b> A separate <code>tmf/v1</code> status and lookup endpoint returns an <code>IndividualIdentification</code> resource (TMF632).</li>
           <li><b>Verification result</b> with a masked number, the operator and how the number was found.</li>
           <li><b>Security outcome</b> as <code>verificationResult</code> with a code and <code>securityStatus</code>.</li>
           <li><b>ERR- error codes</b> on the TMF endpoints, separate from native codes.</li>
@@ -597,13 +597,27 @@ your callback?ref=…&amp;unique_ref=HE-…
         <h3>Consent v2</h3>
         <ul class="ticks">
           <li><b>TMF notifications.</b> Journey results pushed in a TMF681-aligned shape, consistent with MSISDN Detect.</li>
-          <li><b>TMF lookup API.</b> Query by your reference or ours, in native or TMF format.</li>
+          <li><b>TMF lookup API.</b> Query by your reference or ours, in native or TMF681 format.</li>
           <li><b>No invented fields.</b> Extra journey data travels in <code>characteristic</code> arrays, and custom fields in <code>attachment</code>.</li>
           <li><b>Payments mapped to TMF676.</b> The mapping to the Payment resource is documented for payment status queries.</li>
         </ul>
       </article>
     </div>
-    <p class="note">TMF681 and TMF676 are TM Forum Open API specifications. The formats above follow them; they are not a TM Forum certification.</p>
+    <div class="tmf-table" role="region" aria-label="TMF-ready APIs" tabindex="0">
+      <table>
+        <caption>TMF-ready APIs and the TM Forum specification each follows</caption>
+        <thead><tr><th scope="col">API</th><th scope="col">TMF-ready</th><th scope="col">TM Forum specification</th></tr></thead>
+        <tbody>
+          <tr><td>MSISDN Detect status and lookup (<code>msisdndetect-tmf/v1</code>)</td><td><span class="flag yes">TMF-ready</span></td><td>TMF681 format · TMF632 <code>IndividualIdentification</code></td></tr>
+          <tr><td>MSISDN Resolver (<code>tmf/v1/individualIdentification</code>)</td><td><span class="flag yes">TMF-ready</span></td><td>TMF632 <code>IndividualIdentification</code></td></tr>
+          <tr><td>Consent v2 lookup API (<code>consent-ext-tmf/v1</code>)</td><td><span class="flag yes">TMF-ready</span></td><td>TMF681 format · TMF632 <code>IndividualIdentification</code></td></tr>
+          <tr><td>Consent v2 notifications (TMF format)</td><td><span class="flag yes">TMF-ready</span></td><td>TMF681 format · TMF632 <code>IndividualIdentification</code></td></tr>
+          <tr><td>Consent v2 payment status</td><td><span class="flag mapped">Mapped</span></td><td>TMF676 <code>Payment</code></td></tr>
+          <tr><td>Native APIs and OAuth2 sign-in</td><td><span class="flag no">Native</span></td><td>IdeaBiz format · OAuth 2.0 / OpenID Connect</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">TMF632, TMF676 and TMF681 are TM Forum Open API specifications. Our TMF formats follow their resource shapes; they are not a TM Forum certification.</p>
   </div>
 </section>
 
