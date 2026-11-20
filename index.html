@@ -131,14 +131,16 @@
    "description": "Build each journey in the portal with a setup wizard, then launch it when every check is green.",
    "featureList": [
     "Number detection: The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it.",
-    "OTP when needed: A one-time PIN confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.",
+    "OTP when needed: A one-time PIN by SMS or WhatsApp confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.",
     "Forms and fields: Text, choices, dates, locations, photos, PDFs and QR / barcode scans, over one or more pages with show rules.",
     "AI checks: Optional checks on uploaded photos and documents, with a budget per app.",
     "Sign-in: Let customers sign in with Google, Microsoft or your own OpenID provider, as well as or instead of the number.",
     "Consent you can prove: Agreement, subscription or one-time charge consent, with an explicit tick and trackable terms links.",
     "Subscribe or charge: IdeaBiz and IdeaMart subscriptions, packs and add-ons, or a one-time charge through operator billing.",
     "Payments: Operator billing (DCB), card / IPG and QR payment options, depending on your setup.",
-    "Results where you want them: Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, or an email.",
+    "Results where you want them: Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer.",
+    "Form-only journeys: A form on a poster or a QR, with open and close times. MSISDN Detect fills in the number, the customer gets a thank-you email or SMS, and a captcha protects the form.",
+    "Bots and borders: Cloudflare Turnstile with shared platform keys or your own per journey, and optional country and region limits.",
     "Your theme, banners and logo",
     "Sinhala, Tamil, English and more",
     "Share preview and SEO text",
@@ -479,14 +481,16 @@
       </div>
       <div class="feature-grid">
         <article class="feat"><h3>Number detection</h3><p>The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it.</p></article>
-        <article class="feat"><h3>OTP when needed</h3><p>A one-time PIN confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.</p></article>
+        <article class="feat"><h3>OTP when needed</h3><p>A one-time PIN by SMS or WhatsApp confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.</p></article>
         <article class="feat"><h3>Forms and fields</h3><p>Text, choices, dates, locations, photos, PDFs and QR / barcode scans, over one or more pages with show rules.</p></article>
         <article class="feat"><h3>AI checks</h3><p>Optional checks on uploaded photos and documents, with a budget per app.</p></article>
         <article class="feat"><h3>Sign-in</h3><p>Let customers sign in with Google, Microsoft or your own OpenID provider, as well as or instead of the number.</p></article>
         <article class="feat"><h3>Consent you can prove</h3><p>Agreement, subscription or one-time charge consent, with an explicit tick and trackable terms links.</p></article>
         <article class="feat"><h3>Subscribe or charge</h3><p>IdeaBiz and IdeaMart subscriptions, packs and add-ons, or a one-time charge through operator billing.</p></article>
         <article class="feat"><h3>Payments</h3><p>Operator billing (DCB), card / IPG and QR payment options, depending on your setup.</p></article>
-        <article class="feat"><h3>Results where you want them</h3><p>Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, or an email.</p></article>
+        <article class="feat"><h3>Results where you want them</h3><p>Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer.</p></article>
+        <article class="feat"><h3>Form-only journeys</h3><p>A form on a poster or a QR, with open and close times. MSISDN Detect fills in the number, the customer gets a thank-you email or SMS, and a captcha protects the form.</p></article>
+        <article class="feat"><h3>Bots and borders</h3><p>Cloudflare Turnstile with shared platform keys or your own per journey, and optional country and region limits.</p></article>
       </div>
     </div>
 
