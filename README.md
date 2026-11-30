@@ -18,6 +18,7 @@ product-site/
   tools/og-share.html     source of the stand-in share image
   tools/make_error_pages.py  regenerates error/*.html (texts are in the script)
   print/leaflet-b5-prompt.md  brief, copy and screenshot list for the printed B5 leaflet
+  print/booklet-custom-fields-prompt.md  brief and copy for the 2-page custom fields booklet
 ```
 
 ## Images to add
