@@ -141,6 +141,8 @@
     "Results where you want them: Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer.",
     "Form-only journeys: A form on a poster or a QR, with open and close times. MSISDN Detect fills in the number, the customer gets a thank-you email or SMS, and a captcha protects the form.",
     "Bots and borders: Cloudflare Turnstile with shared platform keys or your own per journey, and optional country and region limits.",
+    "Several forms, one link each: Forms run one after another like a wizard. Give a form a code to open the journey there with ?form=CODE, or keep a form apart for its own campaign.",
+    "Live results: Answers, charts and a live presenter screen with the journey QR, for a stage, a stand or a meeting room. Personal details stay hidden unless you show them.",
     "Your theme, banners and logo",
     "Sinhala, Tamil, English and more",
     "Share preview and SEO text",
@@ -154,6 +156,7 @@
     "Transaction and OTP reports",
     "Live connection test",
     "Launch and pause control",
+    "Teams: share an app with your business",
     "TMF notifications. Journey results pushed in a TMF681-aligned shape, consistent with MSISDN Detect.",
     "TMF lookup API. Query by your reference or ours, in native or TMF681 format.",
     "No invented fields. Extra journey data travels in characteristic arrays, and custom fields in attachment.",
@@ -360,6 +363,22 @@
       "@type": "Answer",
       "text": "Native is flatter and carries everything. TMF suits stacks that already use TM Forum APIs. You can register both while you migrate."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "I use the Web Widget today. What changes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Consent v2 is the new version of the Web Widget. It covers subscribe, verify and charge, and adds forms, payments, your branding, results where you want them and a self-service portal. Talk to us about moving your journeys."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I show the answers live at an event?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Results & live view in the portal shows the response count, a chart per question and the journey QR, and updates every few seconds. Present it full screen on a TV or projector. Names, emails and phone numbers stay hidden unless you choose to show them."
+     }
     }
    ]
   }
@@ -383,6 +402,7 @@
     </button>
     <nav id="nav" class="nav" aria-label="Main">
       <a href="#consent">Consent v2</a>
+      <a href="#uses">Use cases</a>
       <a href="#msisdn">MSISDN Detect</a>
       <a href="#camara">CAMARA APIs</a>
       <a href="#tmf">TMF</a>
@@ -410,6 +430,7 @@
         <a class="btn btn-ghost" href="#contact">Book a walkthrough</a>
       </div>
       <ul class="hero-points" aria-label="Highlights">
+        <li>The new version of the Web Widget</li>
         <li>No number typing on mobile data</li>
         <li>Native and TM Forum formats</li>
         <li>Set up in a self-service portal</li>
@@ -443,6 +464,29 @@
     <span class="strip-item">CAMARA Open APIs</span>
     <span class="strip-item">TM Forum Open APIs</span>
     <!-- PLACEHOLDER: customer / partner logos. Drop files into assets/img/logos/ and add <img> tags here. -->
+  </div>
+</section>
+
+<!-- ── Why Consent v2 ───────────────────────────────────────────────────── -->
+<section class="section alt" id="why" aria-labelledby="why-title">
+  <div class="wrap">
+    <p class="eyebrow">Why Consent v2</p>
+    <h2 id="why-title">The new Web Widget, built on IdeaBiz and IdeaMart.</h2>
+    <p class="sub">IdeaBiz and IdeaMart are Dialog's partner and developer platforms. Consent v2 is the new version of the Web Widget: it does what the Web Widget does, and runs the rest of the customer journey too.</p>
+    <ul class="stats" aria-label="The platforms in numbers">
+      <li class="stat"><strong>~500 TPS</strong><span>IdeaBiz</span><p>Transactions per second, continuously, from JustPay, Meta and other vendors that reach Dialog's telco APIs through IdeaBiz.</p></li>
+      <li class="stat"><strong>30,000+</strong><span>IdeaMart</span><p>Developers building apps on IdeaMart.</p></li>
+      <li class="stat"><strong>&lt; 1 s</strong><span>MSISDN Detect</span><p>Usually all it takes to recognise a customer on mobile data, with no typing and no SMS.</p></li>
+    </ul>
+    <ol class="evolve" aria-label="From the Web Widget to Consent v2">
+      <li class="now"><span class="tag">Today</span><h3>Web Widget</h3>
+        <p>Subscribe, verify and charge, in a simple set of screens, on header enrichment.</p></li>
+      <li class="now"><span class="tag">Today</span><h3>MSISDN Detect API</h3>
+        <p>Number detection only. The Web Widget uses it to find the number too.</p></li>
+      <li class="next"><span class="tag">New</span><h3>Consent v2</h3>
+        <p>The new Web Widget. Everything above, plus forms, payments, your own branding and languages, results wherever you want them, live results and a self-service portal.</p></li>
+    </ol>
+    <p class="note">Using the Web Widget today? Consent v2 covers everything it does. <a href="#contact">Talk to us about moving</a>.</p>
   </div>
 </section>
 
@@ -491,6 +535,8 @@
         <article class="feat"><h3>Results where you want them</h3><p>Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer.</p></article>
         <article class="feat"><h3>Form-only journeys</h3><p>A form on a poster or a QR, with open and close times. MSISDN Detect fills in the number, the customer gets a thank-you email or SMS, and a captcha protects the form.</p></article>
         <article class="feat"><h3>Bots and borders</h3><p>Cloudflare Turnstile with shared platform keys or your own per journey, and optional country and region limits.</p></article>
+        <article class="feat"><h3>Several forms, one link each</h3><p>Forms run one after another like a wizard. Give a form a code to open the journey there with <code>?form=CODE</code>, or keep a form apart for its own campaign.</p></article>
+        <article class="feat"><h3>Live results</h3><p>Answers, charts and a live presenter screen with the journey QR, for a stage, a stand or a meeting room. Personal details stay hidden unless you show them.</p></article>
       </div>
     </div>
 
@@ -499,9 +545,177 @@
       <li>Your theme, banners and logo</li><li>Sinhala, Tamil, English and more</li><li>Share preview and SEO text</li>
       <li>Pre-filled and short links</li><li>Desktop → phone QR handoff</li><li>Captcha</li><li>Fraud-check vendor (e.g. Evina)</li>
       <li>OAuth2 / OpenID for merchants</li><li>Several journeys per app</li><li>Analytics tags</li>
-      <li>Transaction and OTP reports</li><li>Live connection test</li><li>Launch and pause control</li>
+      <li>Transaction and OTP reports</li><li>Live connection test</li><li>Launch and pause control</li><li>Teams: share an app with your business</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ── Forms and pre-filled links ───────────────────────────────────────── -->
+<section class="section" id="forms" aria-labelledby="forms-title">
+  <div class="wrap">
+    <p class="eyebrow">Forms and pre-filled links</p>
+    <h2 id="forms-title">Ask for anything. Fill in what you already know.</h2>
+    <p class="sub">Build forms in the portal from 17 field types, over one page or several. Send pre-filled links so customers only check and confirm.</p>
+    <div class="types">
+      <article class="type-group"><h3>Text and numbers</h3>
+        <p class="type-list">Text · Long text · Email · Phone number · Number · Date · Website</p>
+        <p>With pattern checks and length and number limits.</p></article>
+      <article class="type-group"><h3>Choices</h3>
+        <p class="type-list">Dropdown · Single choice · Checkboxes · Multi-select</p>
+        <p>Options you type in, or loaded from your own API.</p></article>
+      <article class="type-group"><h3>Photos, PDFs and camera</h3>
+        <p class="type-list">Photo upload · PDF upload · Live camera</p>
+        <p>Checked on our servers and stored encrypted. Capture guides frame the shot, and an optional AI check compares it with your rule and reads details into other fields.</p></article>
+      <article class="type-group"><h3>QR codes and barcodes</h3>
+        <p class="type-list">QR · Data Matrix · PDF417 · Aztec · EAN · UPC · Code 128 and more</p>
+        <p>Scanned with the phone camera.</p></article>
+      <article class="type-group"><h3>Location</h3>
+        <p class="type-list">Map and address search</p>
+        <p>Or only the device's own position.</p></article>
+      <article class="type-group"><h3>Open a link</h3>
+        <p class="type-list">Terms and conditions</p>
+        <p>Make it required and the customer must open it before they can go on.</p></article>
+    </div>
+    <p class="callout"><b>Every field</b> can be required or optional, with help text, a default value and labels in each language. It can sit on a form page or on the consent, number or payment step; photos, PDFs and camera shots go on a form page or the consent step.</p>
+    <ul class="ticks cols2" aria-label="Forms">
+      <li><b>Several pages, like a wizard.</b> Customers move with Continue and Back.</li>
+      <li><b>Show rules.</b> Show a page only when earlier answers match, for example only to business customers.</li>
+      <li><b>Form codes.</b> Start the journey at any form with <code>?form=CODE</code>, or keep a form apart for its own campaign.</li>
+      <li><b>Try it first.</b> Run a sample file through the same checks a customer's upload gets.</li>
     </ul>
 
+    <h3 class="minor">Pre-filled links</h3>
+    <div class="split">
+      <div class="shot shot-wide" data-img="assets/img/prefill-share.png" role="img" aria-label="Sharing a pre-filled link">
+        <span>Screenshot · Sharing a pre-filled link<br><code>assets/img/prefill-share.png · 1600×1000</code></span></div>
+      <ul class="ticks" aria-label="Pre-filled links">
+        <li><b>One or thousands.</b> One link, a typed list, an Excel or CSV upload, or up to 1,000 per API call.</li>
+        <li><b>Short and safe.</b> A short code and address (<code>consent.ideamart.io/s/CODE</code>), an 8-digit access code and a QR. The answers stay on our side, and customers can also type the code.</li>
+        <li><b>Your rules.</b> Lock answers, limit uses, set an expiry, tie the 8-digit code to one number, or preselect a subscription, add-ons or a pack.</li>
+        <li><b>The customer confirms.</b> They check and tick "I have checked these details". Photos, documents and links are always left to them.</li>
+        <li><b>Share it your way.</b> WhatsApp, SMS, email, a list with QR images, or a full-screen QR.</li>
+        <li><b>Track every link.</b> New, opened, completed, used up, expired or disabled.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Use cases ────────────────────────────────────────────────────────── -->
+<section class="section alt" id="uses" aria-labelledby="uses-title">
+  <div class="wrap">
+    <p class="eyebrow">Use cases</p>
+    <h2 id="uses-title">Made for real campaigns.</h2>
+    <p class="sub">One journey per campaign, each with its own link, QR, look and questions.</p>
+    <div class="uses">
+      <article class="use"><span class="use-ico" aria-hidden="true">📣</span><h3>Subscribe from an ad</h3>
+        <p class="steps-line">Ad → number detected → consent → subscribed</p>
+        <p>The customer taps your ad on mobile data, sees your offer in your colours, ticks to agree and is subscribed. No number to type, no PIN.</p></article>
+      <article class="use"><span class="use-ico" aria-hidden="true">🎟️</span><h3>Register at an event</h3>
+        <p class="steps-line">Poster QR → form → thank-you SMS → live screen</p>
+        <p>Put the journey QR on a poster or stand. It opens and closes at the times you set, MSISDN Detect fills in the number, and the answers show up on the big screen.</p></article>
+      <article class="use"><span class="use-ico" aria-hidden="true">🛒</span><h3>Pay for a purchase</h3>
+        <p class="steps-line">Offer → consent → mobile bill, bank or LankaQR → receipt</p>
+        <p>One-time charges stay within the amounts you set for the app, and every bank payment is confirmed server to server.</p></article>
+      <article class="use"><span class="use-ico" aria-hidden="true">📄</span><h3>Onboard with documents</h3>
+        <p class="steps-line">Number → photos and documents → AI check → result</p>
+        <p>Collect an ID photo, a PDF or a scanned code over several form pages, with an optional AI check of each file.</p></article>
+      <article class="use"><span class="use-ico" aria-hidden="true">📊</span><h3>Polls and feedback</h3>
+        <p class="steps-line">QR → a few questions → live charts</p>
+        <p>Ask a room, a store or a webinar. Results update every few seconds, as bars, a pie or a word cloud.</p></article>
+      <article class="use"><span class="use-ico" aria-hidden="true">🔗</span><h3>One app, many links</h3>
+        <p class="steps-line">?form=CODE · pre-filled links · several journeys</p>
+        <p>Start the journey at the right form for each audience, send pre-filled links with their own QR, or run several journeys on one app.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ── Results & live view ──────────────────────────────────────────────── -->
+<section class="section" id="results" aria-labelledby="results-title">
+  <div class="wrap">
+    <p class="eyebrow">Results &amp; live view</p>
+    <h2 id="results-title">Every response, the moment it arrives.</h2>
+    <p class="sub">Each journey has its own results in the portal, for one form or all of them, on a phone, a laptop, a TV or a projector.</p>
+    <div class="split">
+      <div class="shot shot-wide" data-img="assets/img/results-summary.png" role="img" aria-label="Results summary in the portal">
+        <span>Screenshot · Results summary<br><code>assets/img/results-summary.png · 1600×1000</code></span></div>
+      <div>
+        <div class="modes">
+          <article class="mode"><h3>Individual</h3><p>Every response, newest first. Cards on a phone, a table on a computer; open one for all its answers and the full journey report.</p></article>
+          <article class="mode"><h3>Summary</h3><p>A card per question with its answer count and a chart you can switch.</p></article>
+          <article class="mode"><h3>Live</h3><p>A presenter screen with the response count, the charts and the QR to answer.</p></article>
+        </div>
+        <ul class="ticks">
+          <li><b>At a glance.</b> Responses, finished journeys, completion and the last answer, at the top.</li>
+          <li><b>Filters.</b> One form or all of them, the questions you choose, finished journeys only.</li>
+          <li><b>Private by default.</b> Names, emails and phone numbers stay hidden unless you choose to show them, and showing them is logged.</li>
+          <li><b>Saved views</b> for each form or the whole journey, with the live screen settings.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="minor" id="live">Live on the big screen</h3>
+    <p class="sub">Put the journey's QR on a poster, a slide or a stand. As people answer on their phones, the counter and the charts move on the screen.</p>
+    <div class="split rev">
+      <div>
+        <ul class="ticks">
+          <li><b>All questions, or one at a time.</b> Move with the arrow keys, or let it advance every 5 to 60 seconds.</li>
+          <li><b>Made for the room.</b> A dark or light background, type that scales to the screen, and controls that fade away.</li>
+          <li><b>Always current.</b> It updates every 2 to 60 seconds and shows how many new answers came in.</li>
+          <li><b>The right QR.</b> Pick a form that has a code and the QR on screen opens that form. If the journey is switched off, it says "Not open yet".</li>
+        </ul>
+        <div class="data-table" role="region" aria-label="How each field type is shown" tabindex="0">
+          <table>
+            <caption>How each field type is shown</caption>
+            <thead><tr><th scope="col">Field type</th><th scope="col">Shown as</th></tr></thead>
+            <tbody>
+              <tr><td>Dropdown, single choice, checkboxes, multi-select</td><td>Bars or a pie</td></tr>
+              <tr><td>Number</td><td>Bars or a pie, with the average</td></tr>
+              <tr><td>Text, long text, website, date, QR or barcode</td><td>The latest answers or a word cloud</td></tr>
+              <tr><td>Photo, PDF, camera, opened link</td><td>A count</td></tr>
+              <tr><td>Names, emails, phone numbers, IDs, addresses, locations</td><td>Hidden unless you show them</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="shot shot-wide" data-img="assets/img/results-live.png" role="img" aria-label="Live results, full screen">
+        <span>Screenshot · Live results, full screen<br><code>assets/img/results-live.png · 1600×1000</code></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Management portal ────────────────────────────────────────────────── -->
+<section class="section alt" id="portal" aria-labelledby="portal-title">
+  <div class="wrap">
+    <div class="prod-head">
+      <div>
+        <p class="eyebrow">Management portal</p>
+        <h2 id="portal-title">Build, launch and run every journey yourself.</h2>
+        <p class="sub">Sign in with your IdeaBiz account. Each journey has its own page with its link, QR and status, and the setup wizard checks everything before it goes live.</p>
+      </div>
+      <a class="btn btn-ghost" href="/manage" data-cfg-href="portalUrl">Open the portal →</a>
+    </div>
+    <div class="groups">
+      <article class="group"><h3>Build</h3><ul class="ticks">
+        <li>A setup wizard with go-live checks and a map of what the customer sees</li>
+        <li>Forms, field types, show rules and form codes</li>
+        <li>Branding and themes with a live preview</li>
+        <li>Wording, languages and the share preview</li></ul></article>
+      <article class="group"><h3>Share</h3><ul class="ticks">
+        <li>The journey link and QR, ready to copy or download</li>
+        <li>An Integrations page with every link, the return URL and the API format, native or TMF</li>
+        <li>Pre-filled links in bulk, with QR codes</li>
+        <li>Several journeys on one app</li></ul></article>
+      <article class="group"><h3>Run</h3><ul class="ticks">
+        <li>Launch and pause, with open and close times</li>
+        <li>A live connection test</li>
+        <li>Results and live view</li>
+        <li>Reports: every journey with its full report, PIN attempts, subscriptions and payments</li></ul></article>
+      <article class="group"><h3>Team and control</h3><ul class="ticks">
+        <li>Share an app with your team</li>
+        <li>Admins approve payments, sign-in providers, branding and message senders before customers see them</li>
+        <li>Opening a journey report, or showing personal details in results, is logged</li>
+        <li>A printable summary of every setting, and a built-in guide</li></ul></article>
+    </div>
     <div class="shot-row">
       <div class="shot" data-img="assets/img/portal-wizard.png" role="img" aria-label="Setup wizard in the portal">
         <span>Screenshot · Setup wizard<br><code>assets/img/portal-wizard.png · 1600×1000</code></span></div>
@@ -743,6 +957,10 @@ your callback?ref=…&amp;unique_ref=HE-…
       <p>Yes. Each journey has its own link, look, fields, packs and return URL, under the same app.</p></details>
     <details><summary>Native or TMF format?</summary>
       <p>Native is flatter and carries everything. TMF suits stacks that already use TM Forum APIs. You can register both while you migrate.</p></details>
+    <details><summary>I use the Web Widget today. What changes?</summary>
+      <p>Consent v2 is the new version of the Web Widget. It covers subscribe, verify and charge, and adds forms, payments, your branding, results where you want them and a self-service portal. Talk to us about moving your journeys.</p></details>
+    <details><summary>Can I show the answers live at an event?</summary>
+      <p>Yes. Results &amp; live view in the portal shows the response count, a chart per question and the journey QR, and updates every few seconds. Present it full screen on a TV or projector. Names, emails and phone numbers stay hidden unless you choose to show them.</p></details>
   </div>
 </section>
 
@@ -825,7 +1043,7 @@ your callback?ref=…&amp;unique_ref=HE-…
       <p>IdeaBiz is the digital enablement API platform by Dialog Axiata PLC.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="#consent">Consent v2</a><a href="#msisdn">MSISDN Detect</a><a href="#camara">CAMARA APIs</a>
+      <a href="#consent">Consent v2</a><a href="#forms">Forms</a><a href="#uses">Use cases</a><a href="#results">Results</a><a href="#portal">Portal</a><a href="#msisdn">MSISDN Detect</a><a href="#camara">CAMARA APIs</a>
       <a href="https://docs.ideabiz.lk/" target="_blank" rel="noopener">Docs</a>
       <a href="https://docs.ideabiz.lk/Terms_and_Condition/tac/" target="_blank" rel="noopener">Terms</a>
       <a href="https://docs.ideabiz.lk/Support/Privacy_Policy/" target="_blank" rel="noopener">Privacy</a>

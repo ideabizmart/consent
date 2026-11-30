@@ -1,11 +1,25 @@
 # IdeaBiz Consent v2 and MSISDN Detect
 
-> Mobile journey APIs on the Dialog Axiata network in Sri Lanka, from IdeaBiz. MSISDN Detect identifies a mobile subscriber's number over mobile data without typing or SMS. Consent v2 runs a whole configurable journey (number detection, OTP, forms, consent, subscription or charge, payment) and returns the customer to the merchant with a reference. Also listed: the CAMARA Open APIs on IdeaBiz. Both products offer TM Forum-aligned formats.
+> Mobile journey APIs on the Dialog Axiata network in Sri Lanka, from IdeaBiz. MSISDN Detect identifies a mobile subscriber's number over mobile data without typing or SMS. Consent v2, the new version of the IdeaBiz Web Widget, runs a whole configurable journey (number detection, OTP, forms, consent, subscription or charge, payment) and returns the customer to the merchant with a reference. Also listed: the CAMARA Open APIs on IdeaBiz. Both products offer TM Forum-aligned formats.
 
 Page: https://consent.ideamart.io/  
 Provider: IdeaBiz, IdeaBiz is the digital enablement API platform by Dialog Axiata PLC.  
 Contact: support@ideabiz.lk, +94-767-222-161, Monday to Friday 08:30-17:00 Sri Lanka time  
 Developer docs: https://docs.ideabiz.lk/
+
+## Why Consent v2
+
+IdeaBiz and IdeaMart are Dialog's partner and developer platforms. Consent v2 is the new version of the Web Widget: it does what the Web Widget does, and runs the rest of the customer journey too.
+
+- ~500 TPS, IdeaBiz: Transactions per second, continuously, from JustPay, Meta and other vendors that reach Dialog's telco APIs through IdeaBiz.
+- 30,000+, IdeaMart: Developers building apps on IdeaMart.
+- < 1 s, MSISDN Detect: Usually all it takes to recognise a customer on mobile data, with no typing and no SMS.
+
+- Web Widget (today): Subscribe, verify and charge, in a simple set of screens, on header enrichment.
+- MSISDN Detect API (today): Number detection only. The Web Widget uses it to find the number too.
+- Consent v2 (new): The new Web Widget. Everything above, plus forms, payments, your own branding and languages, results wherever you want them, live results and a self-service portal.
+
+Using the Web Widget today? Consent v2 covers everything it does. Talk to us about moving.
 
 ## How it works
 
@@ -30,6 +44,8 @@ Integration guide: https://docs.ideabiz.lk/APIs/Main/ConsentV2/
 - Results where you want them: Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer.
 - Form-only journeys: A form on a poster or a QR, with open and close times. MSISDN Detect fills in the number, the customer gets a thank-you email or SMS, and a captcha protects the form.
 - Bots and borders: Cloudflare Turnstile with shared platform keys or your own per journey, and optional country and region limits.
+- Several forms, one link each: Forms run one after another like a wizard. Give a form a code to open the journey there with ?form=CODE, or keep a form apart for its own campaign.
+- Live results: Answers, charts and a live presenter screen with the journey QR, for a stage, a stand or a meeting room. Personal details stay hidden unless you show them.
 - Your theme, banners and logo
 - Sinhala, Tamil, English and more
 - Share preview and SEO text
@@ -43,10 +59,85 @@ Integration guide: https://docs.ideabiz.lk/APIs/Main/ConsentV2/
 - Transaction and OTP reports
 - Live connection test
 - Launch and pause control
+- Teams: share an app with your business
 - TMF notifications. Journey results pushed in a TMF681-aligned shape, consistent with MSISDN Detect.
 - TMF lookup API. Query by your reference or ours, in native or TMF681 format.
 - No invented fields. Extra journey data travels in characteristic arrays, and custom fields in attachment.
 - Payments mapped to TMF676. The mapping to the Payment resource is documented for payment status queries.
+
+## Forms and pre-filled links
+
+Build forms in the portal from 17 field types, over one page or several. Send pre-filled links so customers only check and confirm.
+
+- Text and numbers: Text · Long text · Email · Phone number · Number · Date · Website. With pattern checks and length and number limits.
+- Choices: Dropdown · Single choice · Checkboxes · Multi-select. Options you type in, or loaded from your own API.
+- Photos, PDFs and camera: Photo upload · PDF upload · Live camera. Checked on our servers and stored encrypted. Capture guides frame the shot, and an optional AI check compares it with your rule and reads details into other fields.
+- QR codes and barcodes: QR · Data Matrix · PDF417 · Aztec · EAN · UPC · Code 128 and more. Scanned with the phone camera.
+- Location: Map and address search. Or only the device's own position.
+- Open a link: Terms and conditions. Make it required and the customer must open it before they can go on.
+- Every field can be required or optional, with help text, a default value and labels in each language. It can sit on a form page or on the consent, number or payment step; photos, PDFs and camera shots go on a form page or the consent step.
+- Several pages, like a wizard. Customers move with Continue and Back.
+- Show rules. Show a page only when earlier answers match, for example only to business customers.
+- Form codes. Start the journey at any form with ?form=CODE, or keep a form apart for its own campaign.
+- Try it first. Run a sample file through the same checks a customer's upload gets.
+
+### Pre-filled links
+
+- One or thousands. One link, a typed list, an Excel or CSV upload, or up to 1,000 per API call.
+- Short and safe. A short code and address (consent.ideamart.io/s/CODE), an 8-digit access code and a QR. The answers stay on our side, and customers can also type the code.
+- Your rules. Lock answers, limit uses, set an expiry, tie the 8-digit code to one number, or preselect a subscription, add-ons or a pack.
+- The customer confirms. They check and tick "I have checked these details". Photos, documents and links are always left to them.
+- Share it your way. WhatsApp, SMS, email, a list with QR images, or a full-screen QR.
+- Track every link. New, opened, completed, used up, expired or disabled.
+
+## Use cases
+
+One journey per campaign, each with its own link, QR, look and questions.
+
+- Subscribe from an ad (Ad → number detected → consent → subscribed): The customer taps your ad on mobile data, sees your offer in your colours, ticks to agree and is subscribed. No number to type, no PIN.
+- Register at an event (Poster QR → form → thank-you SMS → live screen): Put the journey QR on a poster or stand. It opens and closes at the times you set, MSISDN Detect fills in the number, and the answers show up on the big screen.
+- Pay for a purchase (Offer → consent → mobile bill, bank or LankaQR → receipt): One-time charges stay within the amounts you set for the app, and every bank payment is confirmed server to server.
+- Onboard with documents (Number → photos and documents → AI check → result): Collect an ID photo, a PDF or a scanned code over several form pages, with an optional AI check of each file.
+- Polls and feedback (QR → a few questions → live charts): Ask a room, a store or a webinar. Results update every few seconds, as bars, a pie or a word cloud.
+- One app, many links (?form=CODE · pre-filled links · several journeys): Start the journey at the right form for each audience, send pre-filled links with their own QR, or run several journeys on one app.
+
+## Results and live view
+
+Each journey has its own results in the portal, for one form or all of them, on a phone, a laptop, a TV or a projector.
+
+- Individual: Every response, newest first. Cards on a phone, a table on a computer; open one for all its answers and the full journey report.
+- Summary: A card per question with its answer count and a chart you can switch.
+- Live: A presenter screen with the response count, the charts and the QR to answer.
+- At a glance. Responses, finished journeys, completion and the last answer, at the top.
+- Filters. One form or all of them, the questions you choose, finished journeys only.
+- Private by default. Names, emails and phone numbers stay hidden unless you choose to show them, and showing them is logged.
+- Saved views for each form or the whole journey, with the live screen settings.
+
+### Live on the big screen
+
+Put the journey's QR on a poster, a slide or a stand. As people answer on their phones, the counter and the charts move on the screen.
+
+- All questions, or one at a time. Move with the arrow keys, or let it advance every 5 to 60 seconds.
+- Made for the room. A dark or light background, type that scales to the screen, and controls that fade away.
+- Always current. It updates every 2 to 60 seconds and shows how many new answers came in.
+- The right QR. Pick a form that has a code and the QR on screen opens that form. If the journey is switched off, it says "Not open yet".
+
+How each field type is shown:
+
+- Dropdown, single choice, checkboxes, multi-select: Bars or a pie
+- Number: Bars or a pie, with the average
+- Text, long text, website, date, QR or barcode: The latest answers or a word cloud
+- Photo, PDF, camera, opened link: A count
+- Names, emails, phone numbers, IDs, addresses, locations: Hidden unless you show them
+
+## Management portal
+
+Sign in with your IdeaBiz account. Each journey has its own page with its link, QR and status, and the setup wizard checks everything before it goes live.
+
+- Build: A setup wizard with go-live checks and a map of what the customer sees; Forms, field types, show rules and form codes; Branding and themes with a live preview; Wording, languages and the share preview.
+- Share: The journey link and QR, ready to copy or download; An Integrations page with every link, the return URL and the API format, native or TMF; Pre-filled links in bulk, with QR codes; Several journeys on one app.
+- Run: Launch and pause, with open and close times; A live connection test; Results and live view; Reports: every journey with its full report, PIN attempts, subscriptions and payments.
+- Team and control: Share an app with your team; Admins approve payments, sign-in providers, branding and message senders before customers see them; Opening a journey report, or showing personal details in results, is logged; A printable summary of every setting, and a built-in guide.
 
 ## MSISDN Detect
 
@@ -64,15 +155,6 @@ Integration guide: https://docs.ideabiz.lk/APIs/Main/MSISDN_Detect/
 - Verification result with a masked number, the operator and how the number was found.
 - Security outcome as verificationResult with a code and securityStatus.
 - ERR- error codes on the TMF endpoints, separate from native codes.
-
-## TMF-ready APIs
-- MSISDN Detect status and lookup (msisdndetect-tmf/v1): TMF-ready. TMF681 format, TMF632 IndividualIdentification.
-- MSISDN Resolver (tmf/v1/individualIdentification): TMF-ready. TMF632 IndividualIdentification.
-- Consent v2 lookup API (consent-ext-tmf/v1): TMF-ready. TMF681 format, TMF632 IndividualIdentification.
-- Consent v2 notifications, TMF format: TMF-ready. TMF681 format, TMF632 IndividualIdentification.
-- Consent v2 payment status: mapped to TMF676 Payment.
-- Native APIs and OAuth2 sign-in: native format, not TMF.
-- TMF632, TMF676 and TMF681 are TM Forum Open API specifications. Our TMF formats follow their resource shapes; they are not a TM Forum certification.
 
 ## CAMARA Open APIs
 
@@ -119,6 +201,12 @@ Yes. Each journey has its own link, look, fields, packs and return URL, under th
 
 **Native or TMF format?**
 Native is flatter and carries everything. TMF suits stacks that already use TM Forum APIs. You can register both while you migrate.
+
+**I use the Web Widget today. What changes?**
+Consent v2 is the new version of the Web Widget. It covers subscribe, verify and charge, and adds forms, payments, your branding, results where you want them and a self-service portal. Talk to us about moving your journeys.
+
+**Can I show the answers live at an event?**
+Yes. Results & live view in the portal shows the response count, a chart per question and the journey QR, and updates every few seconds. Present it full screen on a TV or projector. Names, emails and phone numbers stay hidden unless you choose to show them.
 
 ## Optional
 

@@ -123,6 +123,88 @@ def demos(src: str) -> list[dict]:
     return out
 
 
+def optional_section(src: str, sid: str) -> str:
+    m = re.search(rf'<section[^>]*\bid="{sid}"[^>]*>(.*?)</section>', src, re.S)
+    return m.group(1) if m else ""
+
+
+def sub_of(block: str) -> str:
+    m = re.search(r'<p class="sub">(.*?)</p>', block, re.S)
+    return text(m.group(1)) if m else ""
+
+
+def why_lines(src: str) -> list[str]:
+    block = optional_section(src, "why")
+    if not block:
+        return []
+    L = ["## Why Consent v2", "", sub_of(block), ""]
+    L += [f"- {text(v)}, {text(k)}: {text(p)}" for v, k, p in
+          re.findall(r'<li class="stat"><strong>(.*?)</strong><span>(.*?)</span><p>(.*?)</p></li>', block, re.S)]
+    L += [""] + [f"- {text(h)} ({text(t).lower()}): {text(p)}" for t, h, p in
+                 re.findall(r'<li class="(?:now|next)"><span class="tag">(.*?)</span><h3>(.*?)</h3>\s*<p>(.*?)</p>', block, re.S)]
+    note = re.search(r'<p class="note">(.*?)</p>', block, re.S)
+    return L + (["", text(note.group(1))] if note else []) + [""]
+
+
+def uses_lines(src: str) -> list[str]:
+    block = optional_section(src, "uses")
+    if not block:
+        return []
+    L = ["## Use cases", "", sub_of(block), ""]
+    L += [f"- {text(h)} ({text(st)}): {text(p)}" for h, st, p in re.findall(
+        r'<article class="use">.*?<h3>(.*?)</h3>\s*<p class="steps-line">(.*?)</p>\s*<p>(.*?)</p></article>', block, re.S)]
+    return L + [""]
+
+
+def tick_lines(fragment: str) -> list[str]:
+    return [f"- {text(li)}" for ul in re.findall(r'<ul class="ticks[^"]*"[^>]*>(.*?)</ul>', fragment, re.S)
+            for li in re.findall(r"<li>(.*?)</li>", ul, re.S)]
+
+
+def forms_lines(src: str) -> list[str]:
+    block = optional_section(src, "forms")
+    if not block:
+        return []
+    L = ["## Forms and pre-filled links", "", sub_of(block), ""]
+    L += [f"- {text(h)}: {text(t)}. {text(p)}" for h, t, p in re.findall(
+        r'<article class="type-group"><h3>(.*?)</h3>\s*<p class="type-list">(.*?)</p>\s*<p>(.*?)</p></article>', block, re.S)]
+    call = re.search(r'<p class="callout">(.*?)</p>', block, re.S)
+    if call:
+        L.append(f"- {text(call.group(1))}")
+    head, _, rest = block.partition('<h3 class="minor">')
+    L += tick_lines(head)
+    if rest:
+        L += ["", f"### {text(rest.split('</h3>')[0])}", ""] + tick_lines(rest)
+    return L + [""]
+
+
+def results_lines(src: str) -> list[str]:
+    block = optional_section(src, "results")
+    if not block:
+        return []
+    L = ["## Results and live view", "", sub_of(block), ""]
+    L += [f"- {text(h)}: {text(p)}" for h, p in
+          re.findall(r'<article class="mode"><h3>(.*?)</h3><p>(.*?)</p></article>', block, re.S)]
+    head, _, rest = block.partition('id="live"')
+    L += tick_lines(head)
+    if rest:
+        L += ["", f"### {text(rest.split('</h3>')[0].lstrip('>'))}", "", sub_of(rest), ""] + tick_lines(rest)
+        rows = re.findall(r"<tr><td>(.*?)</td><td>(.*?)</td></tr>", rest, re.S)
+        if rows:
+            L += ["", "How each field type is shown:", ""] + [f"- {text(f)}: {text(v)}" for f, v in rows]
+    return L + [""]
+
+
+def portal_lines(src: str) -> list[str]:
+    block = optional_section(src, "portal")
+    if not block:
+        return []
+    L = ["## Management portal", "", sub_of(block), ""]
+    for h, ul in re.findall(r'<article class="group"><h3>(.*?)</h3><ul class="ticks">(.*?)</ul></article>', block, re.S):
+        L.append(f"- {text(h)}: " + "; ".join(text(li) for li in re.findall(r"<li>(.*?)</li>", ul, re.S)) + ".")
+    return L + [""]
+
+
 def render_llms(src: str) -> str:
     g = {x["@type"] + ":" + x.get("name", ""): x for x in build(src)["@graph"]}
     org = g["Organization:IdeaBiz"]
@@ -138,19 +220,23 @@ def render_llms(src: str) -> str:
     L = ["# IdeaBiz Consent v2 and MSISDN Detect", "",
          "> Mobile journey APIs on the Dialog Axiata network in Sri Lanka, from IdeaBiz. "
          "MSISDN Detect identifies a mobile subscriber's number over mobile data without typing or SMS. "
-         "Consent v2 runs a whole configurable journey (number detection, OTP, forms, consent, "
+         "Consent v2, the new version of the IdeaBiz Web Widget, runs a whole configurable journey "
+         "(number detection, OTP, forms, consent, "
          "subscription or charge, payment) and returns the customer to the merchant with a reference. "
          "Also listed: the CAMARA Open APIs on IdeaBiz. Both products offer TM Forum-aligned formats.", "",
          f"Page: {SITE}  ",
          f"Provider: {org['name']}, {org['description']}  ",
          f"Contact: {cp['email']}, {cp['telephone']}, Monday to Friday 08:30-17:00 Sri Lanka time  ",
-         "Developer docs: https://docs.ideabiz.lk/", "",
-         "## How it works", ""]
+         "Developer docs: https://docs.ideabiz.lk/", ""]
+    L += why_lines(src)
+    L += ["## How it works", ""]
     L += [f"{i + 1}. {s_}" for i, s_ in enumerate(how_steps)] + [""]
     for app in (consent, msisdn):
         L += [f"## {app['name']}", "", f"{app['headline']} {app['description']}", "",
               f"Integration guide: {app['softwareHelp']}", ""]
         L += [f"- {f}" for f in app["featureList"]] + [""]
+        if app is consent:
+            L += forms_lines(src) + uses_lines(src) + results_lines(src) + portal_lines(src)
     L += ["## CAMARA Open APIs", ""]
     L += [f"- [{a['item']['name']}]({a['item']['documentation']}): {a['item']['description']}" for a in apis]
     L += ["- [All Open APIs](https://docs.ideabiz.lk/APIs/Camara/)", "", "## Demos", "",

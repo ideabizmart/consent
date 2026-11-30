@@ -17,6 +17,7 @@ product-site/
   tools/update_seo.py     regenerates JSON-LD, llms.txt and the sitemap date
   tools/og-share.html     source of the stand-in share image
   tools/make_error_pages.py  regenerates error/*.html (texts are in the script)
+  print/leaflet-b5-prompt.md  brief, copy and screenshot list for the printed B5 leaflet
 ```
 
 ## Images to add
@@ -28,13 +29,18 @@ shows it by itself, with no HTML edit.
 | File | Size (px) | Where it shows | What to capture |
 |---|---|---|---|
 | `consent-phone.png` | 720 × 1440 (1:2, portrait) | Consent v2 section, tall image left of the feature cards | A phone screenshot of one journey page, ideally the consent step of `test-full` with the banner, logo, terms tick and Confirm button. Crop to the screen only, no phone frame. |
-| `portal-wizard.png` | 1600 × 1000 (16:10) | Consent v2 section, first of three screenshots under "Also in the box" | Wizard v2 editing a journey: the "What the customer sees" strip at the top, the step rail on the left with green and amber states, and one step open in the middle. |
-| `portal-branding.png` | 1600 × 1000 (16:10) | Consent v2 section, second of three | The Branding page with a theme selected and the live phone preview visible on the right. |
-| `portal-reports.png` | 1600 × 1000 (16:10) | Consent v2 section, third of three | The transaction report with a few rows and the status filters. Hide or blur real phone numbers and names. |
+| `portal-wizard.png` | 1600 × 1000 (16:10) | Management portal section, first of three screenshots | Wizard v2 editing a journey: the "What the customer sees" strip at the top, the step rail on the left with green and amber states, and one step open in the middle. |
+| `portal-branding.png` | 1600 × 1000 (16:10) | Management portal section, second of three | The Branding page with a theme selected and the live phone preview visible on the right. |
+| `portal-reports.png` | 1600 × 1000 (16:10) | Management portal section, third of three | The transaction report with a few rows and the status filters. Hide or blur real phone numbers and names. |
 | `demo-full.png` | 1200 × 800 (3:2) | Demo section, right of "Full journey" | The full demo on a computer showing the QR code handoff to a phone, or a side-by-side of two or three journey steps. |
+| `results-live.png` | 1600 × 1000 (16:10) | Results section, "Live on the big screen", right of the presenter points | The portal's Results page presenting full screen (dark): the response count, the QR and two to four charts. Use a test journey with sample answers and keep personal details hidden. |
+| `results-summary.png` | 1600 × 1000 (16:10) | Results section, left of the three modes | The portal's Results › Summary tab: the four totals at the top and three to six question cards (bars, pie, word cloud). Test data only. |
+| `prefill-share.png` | 1600 × 1000 (16:10) | Forms section, "Pre-filled links", left of the points | The Share screen of a pre-filled link in the portal: the card with its QR, the link code and the 8-digit code, and the WhatsApp, SMS and Email buttons. Use a test link. |
 | `og-share.png` | 1200 × 630 | Not on the page; the preview card when the link is shared on WhatsApp, Facebook, LinkedIn, X | **A stand-in is already there**, rendered from `tools/og-share.html`. Replace it with a designed card if you like: IdeaBiz and IdeaMart logos, the headline, light background, text at least 60 px from the edges. Keep it under 300 KB. |
 | `favicon.png` | 64 × 64 (square) | Browser tab icon | The IdeaBiz mark on a transparent background. |
 | `logos/*.png` *(optional)* | about 160 × 48, transparent | "Built on" strip under the hero | Partner or customer logos. Add an `<img>` tag for each in `index.html` (search for `PLACEHOLDER`). |
+
+The printed leaflet uses the same file names at a larger size; see `print/leaflet-b5-prompt.md`.
 
 Tips:
 
