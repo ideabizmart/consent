@@ -220,7 +220,7 @@ Layout: a laptop top left showing the app page, with the journey line drawn as a
 
 - Eyebrow: **MANAGEMENT PORTAL**
 - Headline: **Build, launch and run every journey yourself.**
-- Intro: Sign in with your IdeaBiz account. Each journey has its own page with its link, QR and status, and the setup wizard checks everything before it goes live.
+- Intro: Each journey has its own page with its link, QR and status, and the setup wizard checks everything before it goes live.
 - **[SCREENSHOT 12]** `portal-app.png` on the laptop · **[SCREENSHOT 13]** `portal-wizard.png` and **[SCREENSHOT 14]** `portal-branding.png` on the smaller screens
 - **Build**
   - A setup wizard with go-live checks and a map of what the customer sees
@@ -248,12 +248,12 @@ Layout: a laptop top left showing the app page, with the journey line drawn as a
 Layout: the six steps drawn as six stations on the line, running across the top half and ending at the ✓ station "You're live". Below, a gradient contact panel with the logos and the QR.
 
 - Eyebrow: **GET STARTED**
-- Headline: **From sign-up to live.**
+- Headline: **From IdeaBiz to live.**
 - Steps:
-  1. Sign up at IdeaBiz and create your app.
+  1. Access the APIs via IdeaBiz (follow the IdeaBiz guide).
   2. Subscribe to Consent v2 and the lookup API.
-  3. Generate your API keys.
-  4. Get an access token.
+  3. Get an access token.
+  4. Connect your backend to the lookup API.
   5. Set up your journey in the portal.
   6. Test it, then launch.
 - Contact panel:

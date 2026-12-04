@@ -128,6 +128,9 @@ p { margin: 0 0 1em; }
 .showcase { display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: start; }
 .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .feature-grid.two { grid-template-columns: repeat(2, 1fr); }
+.feature-grid.key { margin: 0 0 36px; }
+.feature-grid.key .feat { border-top: 3px solid var(--brand); }
+.feature-grid.key .feat a { overflow-wrap: anywhere; }
 .feat { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
 .feat h3 { font-size: 1rem; margin-bottom: .35em; }
 .feat p { font-size: .93rem; color: var(--ink-2); margin: 0; }

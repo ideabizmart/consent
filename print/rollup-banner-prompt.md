@@ -189,7 +189,7 @@ Layout: full-width gradient. The journey line enters from the top left and runs 
 the "Get started" line to the ✓ station "You're live". Below it, the URL large and the
 contact details.
 
-- **Get started:** Sign up at IdeaBiz → Subscribe to Consent v2 → Set up your journey → Launch ✓ **You're live**
+- **Get started:** Access the APIs via IdeaBiz → Subscribe to Consent v2 → Set up your journey → Launch ✓ **You're live**
 - URL (white, large): **consent.ideamart.io**
 - support@ideabiz.lk · +94 767 222 161 · docs.ideabiz.lk
 - Monday to Friday, 8:30 AM – 5:00 PM (Sri Lanka)

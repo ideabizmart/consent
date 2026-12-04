@@ -173,7 +173,7 @@ msedge --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-bu
 |---|---|---|
 | `demoBase` | `''` (this site) | Where the demo journeys are. Opened from disk, the page falls back to `https://consent.ideamart.io`. |
 | `portalUrl` | `/manage` | "Sign in" and "Open the portal" links. |
-| `signupUrl` | `https://ideabiz.lk/` | "Create an IdeaBiz account". Confirm the exact sign-up URL. |
+| `signupUrl` | `https://ideabiz.lk/` | Not used by the page any more; the Get started button links to the IdeaBiz guide. |
 | `msisdnDemoUrl` | `''` | A ready `/web/v1/authorize?client_id=…` link. Blank shows "Ask for access". |
 | `contactEndpoint` | `''` | Blank: the form opens the visitor's mail app with the message filled in. Set a same-origin URL to send directly (see below). |
 | `contactEmail` | `support@ideabiz.lk` | Address the form and page use. |

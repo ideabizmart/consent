@@ -33,16 +33,23 @@ The whole mobile journey, configured, not coded. Build each journey in the porta
 
 Integration guide: https://docs.ideabiz.lk/APIs/Main/ConsentV2/
 
+- Journey types: Consent and subscription, one-time charge and payment, registration, lead capture, document collection (KYC), form-only and QR forms. Start from a template and pick the link word that fits: /v2/offer, /v2/join, /v2/register, /v2/qrform and more. A form-only journey can open and close at the times you set.
+- 19 custom field types: Text, long text, email, phone, number, date, website, dropdown, single choice, checkboxes, multi-select, photo, PDF, live camera, QR or barcode scan, location, link, signature and voice. Each one can be required, checked, translated and shown by rules.
+- Link pages: One link and QR at /v2/page/your-page that offers one or more of your journeys, in your theme and banner. A shop QR can offer a newsletter sign-up and a payment side by side. Opening the page records nothing; a journey starts only when the customer picks one.
+- A QR for everything: Every journey, form code, pre-filled link and link page has its own QR, ready to download, show full screen or print on a poster. Inside a form, customers can also scan QR codes and barcodes.
+- Pre-filled forms: Send a form with the answers already filled in, one link at a time or thousands from Excel or the API. Lock answers, limit uses and set an expiry. The customer checks, ticks and confirms.
+- Bring your own AI model: Connect your business's own AI account on AWS, Azure, Google, Tencent or a self-hosted model, and choose it per app. Keys are stored encrypted and tested before they are saved, and the portal shows the model and region each app uses.
+- Results on your own server: Run our Callback Receiver, a small Docker service, where the data should live. It takes journey results and files over HTTPS, checks the source IP and your key, and stores them in SQLite, MySQL, MariaDB or PostgreSQL. Get it at bitbucket.org/ideabizdev/consent-reciever-public ↗
+- Signature and voice: Customers sign with a finger or a mouse, or on their phone by scanning a QR. They can record their voice, and the browser or the AI writes the text for them to check.
+- AI reads the document: Start from a Sri Lankan NIC, passport, driving licence, utility bill or business registration, or read up to 30 fields from a photo of a paper form. The customer confirms what the AI read.
 - Number detection: The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it. You choose to go straight on, show the number, or let them change it.
 - OTP when needed: A one-time PIN by SMS or WhatsApp confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.
-- Forms and fields: Text, choices, dates, locations, photos, PDFs and QR / barcode scans, over one or more pages with show rules.
 - AI checks: Optional checks on uploaded photos and documents, with a budget per app.
 - Sign-in: Let customers sign in with Google, Microsoft or your own OpenID provider, as well as or instead of the number.
 - Consent you can prove: Agreement, subscription or one-time charge consent, with an explicit tick and trackable terms links.
 - Subscribe or charge: IdeaBiz and IdeaMart subscriptions, packs and add-ons, or a one-time charge through operator billing.
 - Payments: Operator billing (DCB), card / IPG and QR payment options, depending on your setup.
 - Results where you want them: Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer. Results and customer files can also go to Amazon S3, Tencent COS, Huawei OBS, an SFTP server or an HTTPS push.
-- Form-only journeys: A form on a poster or a QR, with open and close times. MSISDN Detect fills in the number, the customer gets a thank-you email or SMS, and a captcha protects the form.
 - Bots and borders: Cloudflare Turnstile with shared platform keys or your own per journey, and optional country and region limits.
 - Several forms, one link each: Forms run one after another like a wizard. Give a form a code to open the journey there with ?form=CODE, or keep a form apart for its own campaign.
 - Live results: Answers, charts and a live presenter screen with the journey QR, for a stage, a stand or a meeting room. Personal details stay hidden unless you show them.
@@ -50,7 +57,6 @@ Integration guide: https://docs.ideabiz.lk/APIs/Main/ConsentV2/
 - Keep only what you need: For each answer, keep it as typed, mask it, encode it, hash it, keep it only if sending fails, or do not keep it. Your destinations still get the real answer. Customer files have their own setting.
 - One token, one journey: With an eligibility token, your system asks us for a one-time token and adds it to the link. The token starts one journey and is then used up.
 - Consent that stays current: Every consent and subscription keeps its state, from active to withdrawn. Your backend can check or withdraw it with the consent API, and customers can see and withdraw theirs on the self-care page.
-- Link pages: One link and QR at /v2/page/your-page that offers one or more of your journeys, in your theme and banner. Opening the page records nothing; a journey starts only when the customer picks one.
 - Your theme, banners and logo
 - Sinhala, Tamil, English and more
 - Share preview and SEO text
@@ -65,8 +71,6 @@ Integration guide: https://docs.ideabiz.lk/APIs/Main/ConsentV2/
 - Live connection test
 - Launch and pause control
 - Businesses with roles and company sign-in
-- Signature and voice fields
-- AI reads IDs and paper forms
 - Earlier answers shown as a table
 - Where each location came from
 - Your own link word, e.g. /v2/join/…
@@ -150,7 +154,7 @@ How each field type is shown:
 
 ## Management portal
 
-Sign in with your IdeaBiz account. Each journey has its own page with its link, QR and status, and the setup wizard checks everything before it goes live.
+Each journey has its own page with its link, QR and status, and the setup wizard checks everything before it goes live.
 
 - Build: A setup wizard with go-live checks, and a journey map of each step and what happens behind it; Journey templates: simple consent, lead capture, event registration and document collection (KYC); A settings review, with AI suggestions you check before you act; Forms, field types, show rules and form codes, with field samples to pick the right type; Branding and themes with a live preview, and image cropping on upload; Wording, languages and the share preview, with SEO tags written by AI for you to review.
 - Share: The journey link and QR, ready to copy or download; An Integrations page with every link, the return URL and the API format, native or TMF; Pre-filled links in bulk, with QR codes; Several journeys on one app; Link pages: one link and QR for one or more journeys of your business; Your own word in the link, for example /v2/join/your-app.
@@ -196,11 +200,11 @@ Open on a Dialog phone with mobile data to see number detection. No charge is ma
 
 ## Get started
 
-1. Sign up and create your app: Create an IdeaBiz account, then add an application with its name, callback URL and description. An admin approves it, usually within 24 hours. (https://docs.ideabiz.lk/Getting_Started/Creating_Applications/)
+1. Access the APIs via IdeaBiz: Follow the IdeaBiz guide to add your application and its callback URL. (https://docs.ideabiz.lk/Getting_Started/Creating_Applications/)
 2. Subscribe to the APIs: Choose MSISDN Detect, Consent v2 or the CAMARA APIs you need, plus the lookup API, and get them approved. (https://docs.ideabiz.lk/Getting_Started/API_config/)
-3. Generate your API keys: Find your Consumer Key and Consumer Secret in the IdeaBiz portal. (https://docs.ideabiz.lk/Getting_Started/Generate_Token/)
-4. Get an access token: Your backend gets an OAuth 2.0 Bearer token, and refreshes it, to call the lookup and status APIs. (https://docs.ideabiz.lk/Getting_Started/Token_Manegment/)
-5. Set up your journey: Sign in to the Consent portal with your IdeaBiz account. Pick your app, choose a link name, and use the setup wizard to add detection, OTP, forms, consent, subscription and where results go. (https://consent.ideamart.io/manage)
+3. Get an access token: Your backend gets an OAuth 2.0 token through IdeaBiz, and refreshes it, as the guide shows. (https://docs.ideabiz.lk/Getting_Started/Token_Manegment/)
+4. Connect your backend: We POST a notification when a journey ends, and your backend confirms the result with the lookup and status APIs. (https://docs.ideabiz.lk/APIs/Main/ConsentV2/)
+5. Set up your journey: Sign in to the Consent portal. Pick your app, choose a link name, and use the setup wizard to add detection, OTP, forms, consent, subscription and where results go. (https://consent.ideamart.io/manage)
 6. Test, then launch: Run the live connection test, try the journey on mobile data and on a computer, then press Launch. You can pause it any time. (https://docs.ideabiz.lk/Go_Live/GoLive/)
 
 ## FAQ
