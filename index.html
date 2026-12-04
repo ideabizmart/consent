@@ -130,7 +130,7 @@
    "headline": "The whole mobile journey, configured, not coded.",
    "description": "Build each journey in the portal with a setup wizard, then launch it when every check is green.",
    "featureList": [
-    "Number detection: The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it.",
+    "Number detection: The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it. You choose to go straight on, show the number, or let them change it.",
     "OTP when needed: A one-time PIN by SMS or WhatsApp confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.",
     "Forms and fields: Text, choices, dates, locations, photos, PDFs and QR / barcode scans, over one or more pages with show rules.",
     "AI checks: Optional checks on uploaded photos and documents, with a budget per app.",
@@ -138,11 +138,16 @@
     "Consent you can prove: Agreement, subscription or one-time charge consent, with an explicit tick and trackable terms links.",
     "Subscribe or charge: IdeaBiz and IdeaMart subscriptions, packs and add-ons, or a one-time charge through operator billing.",
     "Payments: Operator billing (DCB), card / IPG and QR payment options, depending on your setup.",
-    "Results where you want them: Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer.",
+    "Results where you want them: Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer. Results and customer files can also go to Amazon S3, Tencent COS, Huawei OBS, an SFTP server or an HTTPS push.",
     "Form-only journeys: A form on a poster or a QR, with open and close times. MSISDN Detect fills in the number, the customer gets a thank-you email or SMS, and a captcha protects the form.",
     "Bots and borders: Cloudflare Turnstile with shared platform keys or your own per journey, and optional country and region limits.",
     "Several forms, one link each: Forms run one after another like a wizard. Give a form a code to open the journey there with ?form=CODE, or keep a form apart for its own campaign.",
     "Live results: Answers, charts and a live presenter screen with the journey QR, for a stage, a stand or a meeting room. Personal details stay hidden unless you show them.",
+    "Intro screen: Open the journey with an image, a YouTube video, a video file or a Google Drive video. Set a timer, wait for the video to end, or start it by itself, muted.",
+    "Keep only what you need: For each answer, keep it as typed, mask it, encode it, hash it, keep it only if sending fails, or do not keep it. Your destinations still get the real answer. Customer files have their own setting.",
+    "One token, one journey: With an eligibility token, your system asks us for a one-time token and adds it to the link. The token starts one journey and is then used up.",
+    "Consent that stays current: Every consent and subscription keeps its state, from active to withdrawn. Your backend can check or withdraw it with the consent API, and customers can see and withdraw theirs on the self-care page.",
+    "Link pages: One link and QR at /v2/page/your-page that offers one or more of your journeys, in your theme and banner. Opening the page records nothing; a journey starts only when the customer picks one.",
     "Your theme, banners and logo",
     "Sinhala, Tamil, English and more",
     "Share preview and SEO text",
@@ -156,7 +161,12 @@
     "Transaction and OTP reports",
     "Live connection test",
     "Launch and pause control",
-    "Teams: share an app with your business",
+    "Businesses with roles and company sign-in",
+    "Signature and voice fields",
+    "AI reads IDs and paper forms",
+    "Earlier answers shown as a table",
+    "Where each location came from",
+    "Your own link word, e.g. /v2/join/…",
     "TMF notifications. Journey results pushed in a TMF681-aligned shape, consistent with MSISDN Detect.",
     "TMF lookup API. Query by your reference or ours, in native or TMF681 format.",
     "No invented fields. Extra journey data travels in characteristic arrays, and custom fields in attachment.",
@@ -379,6 +389,46 @@
       "@type": "Answer",
       "text": "Yes. Results & live view in the portal shows the response count, a chart per question and the journey QR, and updates every few seconds. Present it full screen on a TV or projector. Names, emails and phone numbers stay hidden unless you choose to show them."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Can one QR code offer several journeys?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, with a link page. A business can have many pages, each at /v2/page/your-page with its own link and QR, in the same theme and banner as your journeys. A page lists one or more journeys, for example a shop QR with a newsletter sign-up and a payment. Opening the page saves no transaction; the journey the customer picks does."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can customers withdraw their consent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Customers sign in to the self-care page with an SMS code to see their consents and history and withdraw one. Withdrawing a subscription also unsubscribes it on IdeaBiz. Your backend can check, withdraw or update a consent with the consent API."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you have to keep every answer and file?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. For each answer you choose to keep it, mask it, encode it, hash it, keep it only if sending fails, or not keep it. Files can be kept, kept only if sending fails, or deleted once a cloud storage, SFTP or HTTPS destination has them. Your destinations always get the real answer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a customer on a computer sign or take a photo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. They can sign with the mouse, or scan a QR code to sign, take photos or share their location on their phone. You can set a signature to the computer only or the phone only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is Consent v2 billed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each app is on a pack: pay as you go for every completed journey, or a fixed monthly rental that covers some journeys. A pack can give free journeys a day or a month, or free setup days, and an admin can set a trial or free period. Each business gets one invoice a month, and AI credits are a separate line."
+     }
     }
    ]
   }
@@ -524,7 +574,7 @@
         <span>Screenshot · Consent journey on a phone<br><code>assets/img/consent-phone.png · 720×1440</code></span>
       </div>
       <div class="feature-grid">
-        <article class="feat"><h3>Number detection</h3><p>The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it.</p></article>
+        <article class="feat"><h3>Number detection</h3><p>The customer's number is detected over mobile data by MSISDN Detect. If that is not possible, they type it. You choose to go straight on, show the number, or let them change it.</p></article>
         <article class="feat"><h3>OTP when needed</h3><p>A one-time PIN by SMS or WhatsApp confirms a typed number. Detected numbers skip it. Resend limits and cooldowns are built in.</p></article>
         <article class="feat"><h3>Forms and fields</h3><p>Text, choices, dates, locations, photos, PDFs and QR / barcode scans, over one or more pages with show rules.</p></article>
         <article class="feat"><h3>AI checks</h3><p>Optional checks on uploaded photos and documents, with a budget per app.</p></article>
@@ -532,11 +582,16 @@
         <article class="feat"><h3>Consent you can prove</h3><p>Agreement, subscription or one-time charge consent, with an explicit tick and trackable terms links.</p></article>
         <article class="feat"><h3>Subscribe or charge</h3><p>IdeaBiz and IdeaMart subscriptions, packs and add-ons, or a one-time charge through operator billing.</p></article>
         <article class="feat"><h3>Payments</h3><p>Operator billing (DCB), card / IPG and QR payment options, depending on your setup.</p></article>
-        <article class="feat"><h3>Results where you want them</h3><p>Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer.</p></article>
+        <article class="feat"><h3>Results where you want them</h3><p>Callback to your API, a row in Google Sheets, Excel on OneDrive or a Dropbox CSV, an email or an SMS, plus a thank-you email or SMS to the customer. Results and customer files can also go to Amazon S3, Tencent COS, Huawei OBS, an SFTP server or an HTTPS push.</p></article>
         <article class="feat"><h3>Form-only journeys</h3><p>A form on a poster or a QR, with open and close times. MSISDN Detect fills in the number, the customer gets a thank-you email or SMS, and a captcha protects the form.</p></article>
         <article class="feat"><h3>Bots and borders</h3><p>Cloudflare Turnstile with shared platform keys or your own per journey, and optional country and region limits.</p></article>
         <article class="feat"><h3>Several forms, one link each</h3><p>Forms run one after another like a wizard. Give a form a code to open the journey there with <code>?form=CODE</code>, or keep a form apart for its own campaign.</p></article>
         <article class="feat"><h3>Live results</h3><p>Answers, charts and a live presenter screen with the journey QR, for a stage, a stand or a meeting room. Personal details stay hidden unless you show them.</p></article>
+        <article class="feat"><h3>Intro screen</h3><p>Open the journey with an image, a YouTube video, a video file or a Google Drive video. Set a timer, wait for the video to end, or start it by itself, muted.</p></article>
+        <article class="feat"><h3>Keep only what you need</h3><p>For each answer, keep it as typed, mask it, encode it, hash it, keep it only if sending fails, or do not keep it. Your destinations still get the real answer. Customer files have their own setting.</p></article>
+        <article class="feat"><h3>One token, one journey</h3><p>With an eligibility token, your system asks us for a one-time token and adds it to the link. The token starts one journey and is then used up.</p></article>
+        <article class="feat"><h3>Consent that stays current</h3><p>Every consent and subscription keeps its state, from active to withdrawn. Your backend can check or withdraw it with the consent API, and customers can see and withdraw theirs on the self-care page.</p></article>
+        <article class="feat"><h3>Link pages</h3><p>One link and QR at <code>/v2/page/your-page</code> that offers one or more of your journeys, in your theme and banner. Opening the page records nothing; a journey starts only when the customer picks one.</p></article>
       </div>
     </div>
 
@@ -545,7 +600,9 @@
       <li>Your theme, banners and logo</li><li>Sinhala, Tamil, English and more</li><li>Share preview and SEO text</li>
       <li>Pre-filled and short links</li><li>Desktop → phone QR handoff</li><li>Captcha</li><li>Fraud-check vendor (e.g. Evina)</li>
       <li>OAuth2 / OpenID for merchants</li><li>Several journeys per app</li><li>Analytics tags</li>
-      <li>Transaction and OTP reports</li><li>Live connection test</li><li>Launch and pause control</li><li>Teams: share an app with your business</li>
+      <li>Transaction and OTP reports</li><li>Live connection test</li><li>Launch and pause control</li><li>Businesses with roles and company sign-in</li>
+      <li>Signature and voice fields</li><li>AI reads IDs and paper forms</li><li>Earlier answers shown as a table</li>
+      <li>Where each location came from</li><li>Your own link word, e.g. /v2/join/…</li>
     </ul>
   </div>
 </section>
@@ -555,7 +612,7 @@
   <div class="wrap">
     <p class="eyebrow">Forms and pre-filled links</p>
     <h2 id="forms-title">Ask for anything. Fill in what you already know.</h2>
-    <p class="sub">Build forms in the portal from 17 field types, over one page or several. Send pre-filled links so customers only check and confirm.</p>
+    <p class="sub">Build forms in the portal from 19 field types, over one page or several. Send pre-filled links so customers only check and confirm.</p>
     <div class="types">
       <article class="type-group"><h3>Text and numbers</h3>
         <p class="type-list">Text · Long text · Email · Phone number · Number · Date · Website</p>
@@ -575,6 +632,12 @@
       <article class="type-group"><h3>Open a link</h3>
         <p class="type-list">Terms and conditions</p>
         <p>Make it required and the customer must open it before they can go on.</p></article>
+      <article class="type-group"><h3>Signature</h3>
+        <p class="type-list">Signature pad</p>
+        <p>Signed with a finger or a mouse and stored encrypted. Let the customer sign on a computer or a phone, on the computer only, or on the phone only.</p></article>
+      <article class="type-group"><h3>Voice</h3>
+        <p class="type-list">Voice recording</p>
+        <p>Recorded in the browser, up to 5 minutes. Keep only the recording, or let the browser or the AI write the text for the customer to check.</p></article>
     </div>
     <p class="callout"><b>Every field</b> can be required or optional, with help text, a default value and labels in each language. It can sit on a form page or on the consent, number or payment step; photos, PDFs and camera shots go on a form page or the consent step.</p>
     <ul class="ticks cols2" aria-label="Forms">
@@ -582,6 +645,12 @@
       <li><b>Show rules.</b> Show a page only when earlier answers match, for example only to business customers.</li>
       <li><b>Form codes.</b> Start the journey at any form with <code>?form=CODE</code>, or keep a form apart for its own campaign.</li>
       <li><b>Try it first.</b> Run a sample file through the same checks a customer's upload gets.</li>
+      <li><b>Use your phone.</b> On a computer, a QR code moves the photos, documents, signature or location to the phone. The computer carries on when the phone is done.</li>
+      <li><b>Fill or lock a field from the link.</b> A link such as <code>?ref_code=AB12</code> fills a field when the journey starts. Lock it so the customer can't change it.</li>
+      <li><b>AI reads the document.</b> Start from a Sri Lankan NIC, passport, driving licence, utility bill or business registration, or read every other field of a paper form, up to 30. The customer checks the details, and can be asked to tick that they are correct.</li>
+      <li><b>Show what they gave.</b> Show the customer's number (masked) and email at the top of a form, and earlier answers as a table, for example above a signature.</li>
+      <li><b>Where the location came from.</b> Each location answer says whether the device found it, the customer set it, or it came from the link.</li>
+      <li><b>What we keep of an answer.</b> Keep it, mask it (<code>0777****77</code>), encode it, hash it, keep it only if sending fails, or do not keep it.</li>
     </ul>
 
     <h3 class="minor">Pre-filled links</h3>
@@ -696,22 +765,30 @@
     </div>
     <div class="groups">
       <article class="group"><h3>Build</h3><ul class="ticks">
-        <li>A setup wizard with go-live checks and a map of what the customer sees</li>
-        <li>Forms, field types, show rules and form codes</li>
-        <li>Branding and themes with a live preview</li>
-        <li>Wording, languages and the share preview</li></ul></article>
+        <li>A setup wizard with go-live checks, and a journey map of each step and what happens behind it</li>
+        <li>Journey templates: simple consent, lead capture, event registration and document collection (KYC)</li>
+        <li>A settings review, with AI suggestions you check before you act</li>
+        <li>Forms, field types, show rules and form codes, with field samples to pick the right type</li>
+        <li>Branding and themes with a live preview, and image cropping on upload</li>
+        <li>Wording, languages and the share preview, with SEO tags written by AI for you to review</li></ul></article>
       <article class="group"><h3>Share</h3><ul class="ticks">
         <li>The journey link and QR, ready to copy or download</li>
         <li>An Integrations page with every link, the return URL and the API format, native or TMF</li>
         <li>Pre-filled links in bulk, with QR codes</li>
-        <li>Several journeys on one app</li></ul></article>
+        <li>Several journeys on one app</li>
+        <li>Link pages: one link and QR for one or more journeys of your business</li>
+        <li>Your own word in the link, for example <code>/v2/join/your-app</code></li></ul></article>
       <article class="group"><h3>Run</h3><ul class="ticks">
         <li>Launch and pause, with open and close times</li>
         <li>A live connection test</li>
         <li>Results and live view</li>
-        <li>Reports: every journey with its full report, PIN attempts, subscriptions and payments</li></ul></article>
+        <li>Reports: every journey with its full report, PIN attempts, subscriptions and payments</li>
+        <li>Billing: pay-as-you-go or fixed packs, free journeys, trial and free periods, monthly invoices and an SAP export</li>
+        <li>AI credits, with daily and monthly token limits and email alerts</li>
+        <li>Sidebar search (Ctrl K) for any page or setting, and an app bar to switch journeys</li></ul></article>
       <article class="group"><h3>Team and control</h3><ul class="ticks">
-        <li>Share an app with your team</li>
+        <li>Businesses with roles: Owner, Manager, Form filler and Finance</li>
+        <li>Company sign-in with Microsoft Entra ID or Google Workspace, with roles from your groups</li>
         <li>Admins approve payments, sign-in providers, branding and message senders before customers see them</li>
         <li>Opening a journey report, or showing personal details in results, is logged</li>
         <li>A printable summary of every setting, and a built-in guide</li></ul></article>
@@ -961,6 +1038,16 @@ your callback?ref=…&amp;unique_ref=HE-…
       <p>Consent v2 is the new version of the Web Widget. It covers subscribe, verify and charge, and adds forms, payments, your branding, results where you want them and a self-service portal. Talk to us about moving your journeys.</p></details>
     <details><summary>Can I show the answers live at an event?</summary>
       <p>Yes. Results &amp; live view in the portal shows the response count, a chart per question and the journey QR, and updates every few seconds. Present it full screen on a TV or projector. Names, emails and phone numbers stay hidden unless you choose to show them.</p></details>
+    <details><summary>Can one QR code offer several journeys?</summary>
+      <p>Yes, with a link page. A business can have many pages, each at <code>/v2/page/your-page</code> with its own link and QR, in the same theme and banner as your journeys. A page lists one or more journeys, for example a shop QR with a newsletter sign-up and a payment. Opening the page saves no transaction; the journey the customer picks does.</p></details>
+    <details><summary>Can customers withdraw their consent?</summary>
+      <p>Yes. Customers sign in to the self-care page with an SMS code to see their consents and history and withdraw one. Withdrawing a subscription also unsubscribes it on IdeaBiz. Your backend can check, withdraw or update a consent with the consent API.</p></details>
+    <details><summary>Do you have to keep every answer and file?</summary>
+      <p>No. For each answer you choose to keep it, mask it, encode it, hash it, keep it only if sending fails, or not keep it. Files can be kept, kept only if sending fails, or deleted once a cloud storage, SFTP or HTTPS destination has them. Your destinations always get the real answer.</p></details>
+    <details><summary>Can a customer on a computer sign or take a photo?</summary>
+      <p>Yes. They can sign with the mouse, or scan a QR code to sign, take photos or share their location on their phone. You can set a signature to the computer only or the phone only.</p></details>
+    <details><summary>How is Consent v2 billed?</summary>
+      <p>Each app is on a pack: pay as you go for every completed journey, or a fixed monthly rental that covers some journeys. A pack can give free journeys a day or a month, or free setup days, and an admin can set a trial or free period. Each business gets one invoice a month, and AI credits are a separate line.</p></details>
   </div>
 </section>
 

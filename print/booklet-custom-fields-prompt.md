@@ -19,7 +19,7 @@ AI Config & Usage) and HE-Extended. Section 6 lists what to confirm before print
 > Lanka) and uses the same look: an indigo journey line with white stations ringed in
 > teal, deep indigo-to-teal gradients (#312E81, #4338CA, #0F766E), ink #0B1733 text,
 > soft indigo #EEF2FF panels, rounded cards and the Inter typeface. Page 1, "Build the
-> form": a grid of 17 field-type icons in six groups, a phone showing a map field and a
+> form": a grid of 19 field-type icons in six groups, a phone showing a map field and a
 > QR scan, and a wizard diagram of three forms joined by the line, where one branch
 > appears only when an answer matches. Page 2, "Photos, IDs and AI checks": a phone
 > showing the live camera with an ID-card frame, the five frame shapes as small line
@@ -68,13 +68,13 @@ Layout, top to bottom:
 - Headline: **Build any form. No code.**
 - Intro: Add fields in the portal, put them on one page or several, and decide when each page shows. Customers fill it on their phone; every answer is checked again on our servers.
 
-**Field types (17, in six groups)**
+**Field types (19, in six groups)**
 - **Text and numbers:** Text · Long text · Email · Phone number · Number · Date · Website
 - **Choices:** Dropdown · Single choice · Checkboxes · Multi-select. Options you type in, or loaded from your own API.
-- **Photos and documents:** Photo upload · PDF upload · Live camera
+- **Photos, documents and voice:** Photo upload · PDF upload · Live camera · Voice recording, with the text written by the browser or the AI
 - **Codes:** Scan a QR code or barcode
 - **Place:** Location on a map
-- **Agree:** Open a link, such as your terms
+- **Agree:** Open a link, such as your terms · Signature, on the computer or the phone
 
 **Every field**
 - Required or optional, with help text, a placeholder and a default value.
@@ -216,7 +216,7 @@ Use a test journey and a **specimen** ID card (a sample, or one with the details
 
 ## 6. Check before printing
 
-- **Database updates:** live camera, photos and capture guides (HE-Extended 041), AI checks (043), device-only location (044), QR and barcode scans (048), several forms and show rules (049) and form codes (070) each need their update in production. Print a line only once its feature is live there, or leave it out.
+- **Database updates:** live camera, photos and capture guides (HE-Extended 041), AI checks (043), device-only location (044), QR and barcode scans (048), several forms and show rules (049), form codes (070), Signature (072) and Voice recording (082) each need their update in production. Print a line only once its feature is live there, or leave it out.
 - **AI checks** need an admin to set a budget per app, and the AI service to be reachable from the servers.
 - **Use your phone** needs HE-Extended migration 042.
 - **Ready-made templates:** the seven listed are the ones installed by migration 041. If any were changed or removed in production, update the list.

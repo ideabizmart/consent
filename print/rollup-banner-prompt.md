@@ -138,7 +138,7 @@ TV beside Result.
 - **NEW** Eligibility token: one token, one customer, one journey
 
 **Collect** · *Ask for anything.*
-- 18 field types over several pages, with show rules
+- 19 field types over several pages, with show rules
 - Photos, PDFs, live camera, QR scans and location
 - AI checks of IDs · pre-filled links with a QR code
 - **NEW** Signatures · **NEW** Fields filled and locked from the link
@@ -231,12 +231,12 @@ charts have shape, and keep "Show personal details" off.
   | Answers masked, encoded, hashed or not kept | HE-Extended 076 |
   | Usage, billing and AI credits, with alerts | HE-Extended 077, Portal 022 and 023 |
   | Journey templates | Portal `020_journey_templates` for admin-made templates; the built-in ones work without it |
-  | Show rules (in "18 field types…") | HE-Extended 049 |
+  | Show rules (in "19 field types…") | HE-Extended 049 |
 
-- **Still in development on 2 December 2026** (not yet committed in the repos): the subscription state (HE-Extended 078) and the customer self-care portal at `/v2/selfcare` that uses it, and team roles with company sign-in (Portal `020_vendor_roles_sso`). The lines "Customers can see and withdraw their consents", "Every subscription's state, kept up to date" and "Team roles and company sign-in" depend on them. Leave them out unless they are live when the banner goes to print.
+- **Now in the repos, still need their database update:** the subscription state (HE-Extended 078) and the customer self-care portal at `/v2/selfcare` that uses it, and team roles with company sign-in (Portal `020_vendor_roles_sso`). The lines "Customers can see and withdraw their consents", "Every subscription's state, kept up to date" and "Team roles and company sign-in" depend on them. Print them only once they are live. Confirm the self-care withdraw (the platform unsubscribe call) with the subscription service before go-live.
 - **Settings review with AI suggestions:** the AI button shows only when the AI proxy is set up on the server. The rule-based review works without it.
-- **Field types:** 18 is the leaflet's 17 plus Signature. Without migration 072, print "17 field types" and drop "Signatures".
+- **Field types:** 19 is the leaflet's 17 plus Signature (HE-Extended 072) and Voice recording (HE-Extended 082). Without 082, print "18 field types"; without 072 as well, print "17 field types" and drop "Signatures".
 - **Payments:** bank payment gateways and LankaQR need each merchant's set-up. Card providers are not offered yet, so the copy does not mention cards.
 - **Demo QR:** `/v2/` journeys ask for a sign-in during pre-live testing, so the QR opens the demo section of the landing page.
-- **Landing page:** consent.ideamart.io does not describe the NEW items yet (`index.html` was last updated on 30 November 2026). Add them there, and to the leaflet, before the banner is used, so the QR leads to the same story.
+- **Landing page:** consent.ideamart.io now describes the NEW items (`#consent`, `#forms`, `#portal` and the FAQ in `index.html`). The leaflet does not have all of them yet; add them there before the banner is used, so every piece tells the same story.
 - **Proof:** print a full-size strip of zone 3 and read it from 1.5 m, and scan the QR code from the printed proof.

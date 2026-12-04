@@ -129,11 +129,11 @@ Layout: the line runs down the left edge. Each station has its features beside i
 
 ### Page 4: Forms and pre-filled links (graphic + detail)
 
-Layout: the top half is a 3 × 2 grid of field-type tiles, each with an icon drawn in the line style (text cursor, list, camera, QR, map pin, link), then a soft-indigo band with the "every field" line and four short ticks. The bottom half is a laptop showing the share screen of a pre-filled link, overlapping a phone that shows the form "filled in for you", with the six pre-filled points beside them. A dashed line runs from the QR on the laptop screen to the phone.
+Layout: the top half is a 4 × 2 grid of field-type tiles, each with an icon drawn in the line style (text cursor, list, camera, QR, map pin, link, pen, microphone), then a soft-indigo band with the "every field" line and four short ticks. The bottom half is a laptop showing the share screen of a pre-filled link, overlapping a phone that shows the form "filled in for you", with the six pre-filled points beside them. A dashed line runs from the QR on the laptop screen to the phone.
 
 - Eyebrow: **FORMS AND PRE-FILLED LINKS**
 - Headline: **Ask for anything. Fill in what you already know.**
-- Intro: Build forms in the portal from 17 field types, over one page or several. Send pre-filled links so customers only check and confirm.
+- Intro: Build forms in the portal from 19 field types, over one page or several. Send pre-filled links so customers only check and confirm.
 - Field-type tiles:
   - **Text and numbers:** Text · Long text · Email · Phone number · Number · Date · Website. With pattern checks and length and number limits.
   - **Choices:** Dropdown · Single choice · Checkboxes · Multi-select. Options you type in, or loaded from your own API.
@@ -141,6 +141,8 @@ Layout: the top half is a 3 × 2 grid of field-type tiles, each with an icon dra
   - **QR codes and barcodes:** QR · Data Matrix · PDF417 · Aztec · EAN · UPC · Code 128 and more. Scanned with the phone camera.
   - **Location:** Map and address search. Or only the device's own position.
   - **Open a link:** Terms and conditions. Make it required and the customer must open it before they can go on.
+  - **Signature:** Signature pad. Signed with a finger or a mouse and stored encrypted. Let the customer sign on a computer or a phone, on the computer only, or on the phone only.
+  - **Voice:** Voice recording. Recorded in the browser, up to 5 minutes. Keep only the recording, or let the browser or the AI write the text for the customer to check.
 - Band: **Every field** can be required or optional, with help text, a default value and labels in each language. It can sit on a form page or on the consent, number or payment step; photos, PDFs and camera shots go on a form page or the consent step.
 - Ticks:
   - **Several pages, like a wizard.** Customers move with Continue and Back.
@@ -314,4 +316,6 @@ Use a test journey and test data. No real customer numbers, names, NIC photos or
 - **Payments:** bank payment gateways and LankaQR need each merchant's set-up. Card providers (PayPal, Stripe, Sampath) are not offered yet, so the copy does not mention cards.
 - **Typed codes:** the 8-digit code box only shows when the journey has captcha on and the customer's number is verified.
 - **Demo QR:** `/v2/` journeys ask for a sign-in during pre-live testing, so the page 9 QR opens the demo section of the landing page instead.
+- **Signature and Voice tiles** (page 4) need HE-Extended migrations 072 and 082 in production. Without them, drop the tile and lower the field-type count (17 without both).
+- **Landing page has more:** index.html now also describes the NEW items of the roll-up banner (signatures, voice, link pages, what we keep of an answer, cloud storage destinations, eligibility token, consent state and self-care, templates, roles, billing) and five more FAQ entries. This leaflet does not carry them yet; add them on pages 3, 4, 8 and 10 if this edition should match the page.
 - **Booklet:** stapling needs 12 pages: add the FAQ page and the back cover.
