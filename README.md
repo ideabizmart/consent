@@ -7,8 +7,10 @@ server code.
 ```
 product-site/
   index.html              the page (with SEO meta tags and generated JSON-LD)
+  terms.html              Terms and Conditions (IdeaBiz Terms of Service + IdeaMart T&C)
+  privacy.html            Privacy Policy (this site, journeys, IdeaBiz + IdeaMart policies)
   robots.txt              crawler rules for the whole host
-  sitemap.xml             the page and llms.txt
+  sitemap.xml             the page, the two legal pages and llms.txt
   llms.txt                plain-text summary for AI assistants (generated)
   error/                  404, 400 and 5xx pages nginx serves for the whole host
   assets/css/site.css     styles
@@ -61,7 +63,7 @@ The site root of `consent.ideamart.io` is `/var/www/msisdn-detect` (nginx `root`
 `index.html` and add the `assets/` folder:
 
 ```
-cp index.html robots.txt sitemap.xml llms.txt   /var/www/msisdn-detect/
+cp index.html terms.html privacy.html robots.txt sitemap.xml llms.txt   /var/www/msisdn-detect/
 cp -r assets                                    /var/www/msisdn-detect/assets
 cp error/*.html                                 /var/www/msisdn-detect/error/
 ```
@@ -129,7 +131,7 @@ What is in place:
   to it in the `<head>` and the footer.
 - **Crawling:** `robots.txt` allows the page, its assets and `llms.txt`, and keeps
   crawlers out of sign-in, API, callback and short-link paths and the `test-` demo
-  journeys. `sitemap.xml` lists the page and `llms.txt`.
+  journeys. `sitemap.xml` lists the page, `terms.html`, `privacy.html` and `llms.txt`.
 
 **After you change the page text, run** `python tools/update_seo.py`. It rebuilds the
 JSON-LD and `llms.txt` from `index.html` and updates the sitemap date, so the
@@ -166,6 +168,33 @@ edit (Edge or Chrome):
 msedge --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=4000 ^
   --screenshot=%CD%\assets\img\og-share.png file:///%CD:\=/%/tools/og-share.html
 ```
+
+## Terms and privacy pages
+
+`terms.html` and `privacy.html` are linked from the footer of every page. Both are
+plain HTML (no generator) and use the `.legal` styles at the end of `site.css`.
+
+- `terms.html`: who each set of terms applies to, then the full text of the
+  [IdeaBiz Terms of Service](https://docs.ideabiz.lk/Terms_and_Condition/tac/) (Part A)
+  and the [IdeaMart Terms & Conditions](https://ideamart.lk/terms) (Part B, marketing and
+  general terms). A note says the official versions win if the copy differs.
+- `privacy.html`: what this site and the journeys do with personal data, the
+  self-care page for withdrawing consent, the
+  [IdeaBiz Privacy Policy](https://docs.ideabiz.lk/Support/Privacy_Policy/) and the IdeaMart
+  privacy policy, and links to the data protection clauses in the IdeaBiz terms.
+
+Keep them true when the site changes:
+
+- The privacy page says these pages set **no cookies and no analytics**, and that the
+  contact form only opens the visitor's mail app. If you add analytics or set
+  `contactEndpoint`, update the "This website" section.
+- The "Google user data" section (`#google-user-data`) is what Google's OAuth
+  verification reads. It lists every Google scope the platform asks for: journey
+  sign-in (`HE-Extended/app/sso.py`), company sign-in (`Consent-Portal/backend/app/vendor_sso.py`)
+  and Google Sheets results (`HE-Extended/app/integrations/gdrive.py`). If a scope or
+  what is stored changes, update the table, or the verification can be rejected again.
+- When IdeaBiz or IdeaMart change their terms, copy the new text in and change the
+  "Last updated" date at the top of the page and the `<lastmod>` in `sitemap.xml`.
 
 ## Settings (top of `assets/js/site.js`)
 

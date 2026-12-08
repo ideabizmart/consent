@@ -411,3 +411,33 @@ details { border: 0; box-shadow: var(--ring); padding: 6px 22px; }
   .section { padding: 72px 0; }
   .hero { padding: 56px 0 48px; }
 }
+/* Legal pages (terms.html, privacy.html): one readable column, clause numbers hang left. */
+.legal-hero { background: radial-gradient(900px 360px at 50% -20%, #dbeafe 0%, rgba(219, 234, 254, 0) 70%); padding: 72px 0 24px; }
+.legal-hero h1 { font-size: clamp(2rem, 4.4vw, 3rem); }
+.legal-hero .lead { margin-inline: 0; }
+.legal-meta { font-size: .92rem; color: var(--muted); }
+.legal { padding: 16px 0 96px; }
+.legal h2 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); margin-top: 2.4em; }
+.legal h3 { font-size: 1.12rem; margin-top: 1.8em; }
+.legal ul, .legal ol { padding-left: 1.4em; margin: 0 0 1em; }
+.legal li { margin-bottom: .45em; }
+.legal .part { margin-top: 3.2em; padding-top: 2em; border-top: 1px solid var(--line); }
+.legal .part > .eyebrow { margin-bottom: .4em; }
+.legal .part > h2:first-child, .legal .part > .eyebrow + h2 { margin-top: 0; }
+.legal .source { font-size: .92rem; color: var(--muted); }
+.clauses p, .clauses li { padding-left: 3em; position: relative; }
+.clauses .cl { position: absolute; left: 0; font-weight: 650; color: var(--ink); }
+.clauses ul { list-style: none; padding-left: 0; }
+.clauses .sub-cl { padding-left: 2.2em; }
+.clauses .sub-cl .cl { font-weight: 500; }
+.toc { background: var(--bg-alt); border-radius: var(--radius); padding: 18px 24px; margin: 24px 0 8px; }
+.toc h2 { font-size: 1rem; margin: 0 0 .6em; }
+.toc ol { margin: 0; }
+.toc li { margin-bottom: .25em; }
+.legal-note { background: var(--brand-soft); border-radius: var(--radius); padding: 16px 20px; margin: 20px 0; font-size: .96rem; }
+.legal-note p:last-child { margin-bottom: 0; }
+.legal table { border-collapse: collapse; width: 100%; margin: 0 0 1.2em; font-size: .95rem; }
+.legal th, .legal td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; vertical-align: top; }
+.legal th { background: var(--bg-alt); color: var(--ink); }
+.legal .table-wrap { overflow-x: auto; }
+.legal a { overflow-wrap: anywhere; }

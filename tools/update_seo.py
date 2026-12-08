@@ -249,8 +249,8 @@ def render_llms(src: str) -> str:
     for q in faq["mainEntity"]:
         L += [f"**{q['name']}**", q["acceptedAnswer"]["text"], ""]
     L += ["## Optional", "",
-          "- [Terms and conditions](https://docs.ideabiz.lk/Terms_and_Condition/tac/)",
-          "- [Privacy policy](https://docs.ideabiz.lk/Support/Privacy_Policy/)",
+          "- [Terms and conditions](https://consent.ideamart.io/terms.html): IdeaBiz Terms of Service and IdeaMart Terms & Conditions",
+          "- [Privacy policy](https://consent.ideamart.io/privacy.html): this site, journeys, IdeaBiz and IdeaMart privacy policies",
           "- [Request support](https://docs.ideabiz.lk/Support/Request_Support/)", ""]
     return "\n".join(L)
 

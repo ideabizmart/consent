@@ -247,6 +247,6 @@ Each app is on a pack: pay as you go for every completed journey, or a fixed mon
 
 ## Optional
 
-- [Terms and conditions](https://docs.ideabiz.lk/Terms_and_Condition/tac/)
-- [Privacy policy](https://docs.ideabiz.lk/Support/Privacy_Policy/)
+- [Terms and conditions](https://consent.ideamart.io/terms.html): IdeaBiz Terms of Service and IdeaMart Terms & Conditions
+- [Privacy policy](https://consent.ideamart.io/privacy.html): this site, journeys, IdeaBiz and IdeaMart privacy policies
 - [Request support](https://docs.ideabiz.lk/Support/Request_Support/)
