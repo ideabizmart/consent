@@ -1,0 +1,13 @@
+
+clone:
+  depth: full
+
+pipelines:
+  branches:
+    "**":
+      - step:
+          name: Sync Bitbucket to GitHub
+          script:
+            - git remote add github https://x-access-token:${GITHUB_TOKEN}@github.com/ideabizmart/consent.git
+            - git push github "HEAD:${BITBUCKET_BRANCH}"
+            - git push github --tags
