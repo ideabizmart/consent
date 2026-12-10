@@ -93,9 +93,17 @@ sitemap. docs.ideabiz.lk keeps a short Consent V2 and MSISDN Detect page each
 
 The files in `error/` replace the current error pages in
 `/var/www/msisdn-detect/error/`. Keep a copy of the old ones if you want to switch back.
-`401.html` and `403.html` are new: copy them before you deploy the nginx change that uses
-them (`@error401` / `@error403` in `consent.ideamart.io.conf`). Until then a 401 or 403
-would show nginx's plain page.
+
+nginx runs as its own user, so every file must be readable by others, with the web content
+SELinux label. A copy made with a strict umask (for example from root's home) is not, and
+nginx then logs `open() ".../error/401.html" failed (13: Permission denied)` and shows its
+plain page. After every copy:
+
+```
+chmod -R a+rX /var/www/msisdn-detect/error /var/www/msisdn-detect/docs
+restorecon -R /var/www/msisdn-detect
+ls -lZ /var/www/msisdn-detect/error      # -rw-r--r-- ... httpd_sys_content_t
+```
 
 ## Fits the host's security policy
 
@@ -114,13 +122,20 @@ nginx already serves these files for every failing URL on `consent.ideamart.io`
 (`consent.ideamart.io.conf`), so they show to customers in a journey as well as to
 visitors of this page:
 
-| File | nginx uses it for | What it says |
+| File | nginx uses it for | Shows |
 |---|---|---|
-| `error/404.html` | `@error404`: any path that does not exist | Page not found. Go back and open the link again, check the address, offer links can end. Home and Contact buttons. |
-| `error/400.html` | `@error400`: 400, 413 (upload too large), 414, 494, 495-497 | Request not accepted. Open the link again, try a smaller file. |
-| `error/50x.html` | `@error50x` and `@ext_down`: 500, 502, 503, 504 | Temporarily unavailable. Try again in a minute; if you were paying or subscribing, check with the app first so you are not charged twice. "Try again" reloads the page. |
-| `error/401.html` | `@error401`: the temporary password prompt on `/v2/`, `/s/`, `/v2/manage/`, `/v2/selfcare/` was cancelled or failed | Sign-in required. "Try again" reloads the page and the prompt opens again. The status stays 401. |
-| `error/403.html` | `@error403`: the temporary Sri Lanka-only gate refused the visitor | Not available in your location. Turn off a VPN or proxy, try mobile data. The status stays 403. |
+| `error/404.html` | `@error404`: any path that does not exist | **404 Page Not Found**: check the link, or open it again from where you started. |
+| `error/400.html` | `@error400`: 400, 413 (upload too large), 414, 494, 495-497 | **400 Bad Request**: close the tab and open the link again; contact the application provider if it continues. |
+| `error/50x.html` | `@error50x` and `@ext_down`: 500, 502, 503, 504 | **503 Service Unavailable**: try again in a few minutes; if paying or subscribing, check with the provider first so you are not charged twice. |
+| `error/401.html` | `@error401`: the temporary password prompt on `/v2/`, `/s/`, `/v2/manage/`, `/v2/selfcare/` was cancelled or failed | **401 Sign-in Required**: reload and sign in. The status stays 401. |
+| `error/403.html` | `@error403`: the temporary Sri Lanka-only gate refused the visitor | **403 Not Available in Your Location**: Sri Lanka only; turn off a VPN or proxy. The status stays 403. |
+
+All share one layout: a ring icon, the code in large blue, the title, one sentence, and
+the IdeaMart and IdeaBiz logos with "MSISDN Detection Service" in the footer.
+
+A journey that doesn't exist (an unknown offer or short link) is not one of these: HE-Extended
+answers with its own themed page ("Not available", with a reference code such as `E1001`).
+The `/v2/` and `/s/` locations don't intercept 404, so that page reaches the customer as it is.
 
 The 401 and 403 pages go only to a browser opening a page (its `Accept` header has
 `text/html`). The JSON APIs (`/v2/manage/api/`, `/v2/selfcare/api/`) and other clients
@@ -132,9 +147,8 @@ They are built to work wherever nginx serves them:
 
 - inline CSS and no script, so they look right under the strict CSP, at any URL depth,
   and when the backend is down;
-- logos from `static.ideamart.io` (allowed by the CSP), every link absolute (`/`, `/#contact`);
-- `noindex, nofollow`, so search engines never list an error page;
-- the IdeaBiz support email and phone in the footer.
+- logos from `static.ideamart.io` (allowed by the CSP), and no links, so nothing depends on the URL;
+- `noindex, nofollow`, so search engines never list an error page.
 
 To change a text, edit the `PAGES` dictionary in `tools/make_error_pages.py` and run
 `python tools/make_error_pages.py`. All the pages share one template, so they stay
