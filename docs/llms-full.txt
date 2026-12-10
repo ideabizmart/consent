@@ -4707,6 +4707,18 @@ Open **Approvals** (Activity & approvals):
 
 An approval applies once: an approved image can be reused freely afterwards. If something is turned down, fix it as the reason says and save again.
 
+## Requests to and from the IdeaBiz team
+
+Open **Requests** (Activity & approvals). Only the **owners** of a business see its requests and answer them.
+
+- **Ask the team:** press **New request**, choose the business or one of its journeys, write a title and the message, and press **Send**.
+- **When the team asks you:** the request shows on your home page under **Requests for you**, and every message from the team comes by email to the business's owners.
+- **Answer:** open the request, write your answer and press **Send**. Then it waits on the team again.
+- **Documents:** when the team asks for documents (for example business registration, trademark or diplomatic clearance), each one shows under **Documents** with an **Upload** button. Send a PDF, PNG, JPEG or WebP file of up to 10 MB. **Add another document** appears only when the team allows extra documents.
+- **Reply by:** the team may give a date to answer by. Answer before then.
+- **Sensitive documents:** some documents are kept only by the IdeaBiz team once they have looked at them. After that you see the document's name and size, marked **Kept by the IdeaBiz team**, but you can no longer open it.
+- A closed request can't be answered. Send a new one if you need anything else.
+
 
 ---
 
