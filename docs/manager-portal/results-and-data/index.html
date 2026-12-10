@@ -1810,6 +1810,28 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#what-to-send" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to send
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#google-drive-onedrive-and-dropbox-folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Google Drive, OneDrive and Dropbox folders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#callback-url" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2329,6 +2351,28 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#what-to-send" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to send
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#google-drive-onedrive-and-dropbox-folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Google Drive, OneDrive and Dropbox folders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#callback-url" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2474,7 +2518,13 @@
 <h1 id="results-and-where-the-data-goes">Results and where the data goes<a class="headerlink" href="#results-and-where-the-data-goes" title="Permanent link">&para;</a></h1>
 <p>When a customer finishes a journey, the result can be sent to the places you choose, and you can watch the answers come in on a results screen.</p>
 <h2 id="where-the-data-goes-destinations">Where the data goes (destinations)<a class="headerlink" href="#where-the-data-goes-destinations" title="Permanent link">&para;</a></h2>
-<p>Open <strong>Where the data goes</strong> (Delivery stage). Add one or more <strong>destinations</strong>. Each journey's result is sent once to each destination, and sending is retried a few times if the other side is down. Phone numbers are masked.</p>
+<p>Open <strong>Where the data goes</strong> (Delivery stage). The page has two sections, each with its own <strong>Add</strong> button:</p>
+<ul>
+<li><strong>Data push</strong>: the journey's answers and result.</li>
+<li><strong>File push</strong>: the photos, PDFs, camera shots, signatures and recordings customers send.</li>
+</ul>
+<p>Each journey is sent once to each destination, and sending is retried a few times if the other side is down. Phone numbers are masked.</p>
+<p><strong>Data push</strong></p>
 <table>
 <thead>
 <tr>
@@ -2505,26 +2555,80 @@
 </tr>
 <tr>
 <td><strong>Email</strong></td>
-<td>A summary to an address, or a confirmation to the customer</td>
+<td>A summary to an address, or a confirmation to the customer. It can attach the files</td>
 </tr>
 <tr>
 <td><strong>SMS</strong></td>
 <td>A text to a number you choose, or a confirmation to the customer</td>
 </tr>
 <tr>
-<td><strong>Cloud storage</strong> (Amazon S3, Tencent COS, Huawei OBS, other S3-compatible)</td>
-<td>The result file and the customer's files</td>
-</tr>
-<tr>
-<td><strong>SFTP server</strong></td>
-<td>The result file and the customer's files</td>
-</tr>
-<tr>
-<td><strong>HTTPS file push</strong></td>
-<td>The result file and the customer's files, posted to your address</td>
+<td><strong>Cloud storage</strong>, <strong>SFTP server</strong>, <strong>HTTPS push</strong> set to <em>Data only</em></td>
+<td>The data as a file: <code>result.json</code> or <code>result.csv</code></td>
 </tr>
 </tbody>
 </table>
+<p><strong>File push</strong></p>
+<table>
+<thead>
+<tr>
+<th>Destination</th>
+<th>What arrives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google Drive folder</strong>, <strong>OneDrive folder</strong>, <strong>Dropbox folder</strong></td>
+<td>The customer's files, and the data file if you want it, in a folder in your own account</td>
+</tr>
+<tr>
+<td><strong>Cloud storage</strong> (Amazon S3, Tencent COS, Huawei OBS, other S3-compatible)</td>
+<td>The same, in your bucket</td>
+</tr>
+<tr>
+<td><strong>SFTP server</strong></td>
+<td>The same, in a folder on your server</td>
+</tr>
+<tr>
+<td><strong>HTTPS push</strong></td>
+<td>The same, posted to your address</td>
+</tr>
+</tbody>
+</table>
+<p>A sheet, an Excel table or a CSV holds the data only. When the form takes files, the page tells you so and offers to add a folder for them. Until a file push destination sends them, the files stay here.</p>
+<h3 id="what-to-send">What to send<a class="headerlink" href="#what-to-send" title="Permanent link">&para;</a></h3>
+<p>Folder, cloud storage, SFTP and HTTPS push destinations ask <strong>What to send</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What arrives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Data only</strong></td>
+<td>The data file</td>
+</tr>
+<tr>
+<td><strong>Files and data</strong></td>
+<td>The files and the data file</td>
+</tr>
+<tr>
+<td><strong>Files only</strong></td>
+<td>The files</td>
+</tr>
+</tbody>
+</table>
+<p>The data file is <strong>JSON</strong> (<code>result.json</code>, every detail) or <strong>CSV</strong> (<code>result.csv</code>: a header row and one row with the main columns and each form answer). For files, tick the file fields to send; none ticked sends all. Each journey gets its own folder: <code>journey/yyyy/mm/dd/reference/</code>.</p>
+<h3 id="google-drive-onedrive-and-dropbox-folders">Google Drive, OneDrive and Dropbox folders<a class="headerlink" href="#google-drive-onedrive-and-dropbox-folders" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Press <strong>Add file push</strong> and choose <strong>Google Drive folder</strong>, <strong>OneDrive folder</strong> or <strong>Dropbox folder</strong>.</li>
+<li>Choose the connected account, or press <strong>Connect</strong> to sign in.</li>
+<li>Press <strong>Browse</strong> to pick the folder in the provider's own window, or <strong>Make a new folder</strong>. For Google Drive you can also paste a folder link that this app made or was given before. For Dropbox you can type a path, for example <code>/HE/uploads</code>.</li>
+<li>Choose <strong>What to send</strong>.</li>
+<li>Press <strong>Send test</strong>: we write a small test file into the folder and remove it again.</li>
+<li>Press <strong>Save</strong>. These are your own accounts, so no admin approval is needed.</li>
+</ol>
 <h3 id="callback-url">Callback URL<a class="headerlink" href="#callback-url" title="Permanent link">&para;</a></h3>
 <ol>
 <li>Add a destination of type <strong>Callback URL</strong> (or <strong>Callback URL (TMF format)</strong>).</li>
@@ -2541,6 +2645,7 @@
 <li>Add a destination of type <strong>Google Sheet</strong> and choose the account.</li>
 </ol>
 <p>Each journey adds one row: reference, your reference, status, action status, status code, amount, currency, payment method, masked number, time.</p>
+<p>Press <strong>Send test</strong> to add a sample row and check that the account, spreadsheet and tab work. The row stays in the sheet, so delete it afterwards. <strong>Send test</strong> does the same for Excel on OneDrive and Dropbox CSV.</p>
 <h3 id="excel-on-onedrive">Excel on OneDrive<a class="headerlink" href="#excel-on-onedrive" title="Permanent link">&para;</a></h3>
 <p>The same steps, with <strong>Connect Microsoft</strong> and the item ID of the workbook.</p>
 <h3 id="dropbox-csv">Dropbox CSV<a class="headerlink" href="#dropbox-csv" title="Permanent link">&para;</a></h3>
@@ -2578,11 +2683,11 @@
 </ul>
 <p>If the number was not verified, the page warns that SMS is not recommended: it may belong to someone else.</p>
 <h3 id="cloud-storage-sftp-and-https-file-push">Cloud storage, SFTP and HTTPS file push<a class="headerlink" href="#cloud-storage-sftp-and-https-file-push" title="Permanent link">&para;</a></h3>
-<p>These send the <strong>journey result</strong> (<code>result.json</code>) and the <strong>files</strong> customers uploaded or captured to a place you control.</p>
+<p>These send the <strong>data file</strong> (<code>result.json</code> or <code>result.csv</code>), the <strong>files</strong> customers uploaded or captured, or both, to a place you control. They are offered under both <strong>Data push</strong> and <strong>File push</strong>.</p>
 <ol>
-<li>Add a destination of type <strong>Cloud storage</strong>, <strong>SFTP server</strong> or <strong>HTTPS file push</strong>.</li>
+<li>Add a destination of type <strong>Cloud storage</strong>, <strong>SFTP server</strong> or <strong>HTTPS push</strong>.</li>
 <li>Fill in the address and the keys, password or private key. Keys are write-only: after saving they show as <em>saved</em>.</li>
-<li>Under <strong>What is sent</strong>, choose the result, the files, or both. For files, tick the file fields to send (none ticked sends all).</li>
+<li>Under <strong>What to send</strong>, choose <strong>Data only</strong>, <strong>Files and data</strong> or <strong>Files only</strong>, and the data format. For files, tick the file fields to send (none ticked sends all).</li>
 <li>Press <strong>Check connection</strong>, which tests that our servers can reach the address. Then press <strong>Validate sign-in</strong>, which signs in, writes a small test file and removes it. For SFTP this also remembers the server's key, so a changed key stops sending until an admin clears it.</li>
 <li>If a check fails you see the reason. When our servers time out or are refused, a firewall opening may be needed: contact IdeaBiz support.</li>
 <li>Press <strong>Save</strong>. A new destination, or a change to its address, bucket, folder or keys, <strong>waits for an admin's approval</strong>. Nothing is sent until it is approved.</li>
@@ -2612,7 +2717,7 @@
 </tr>
 </tbody>
 </table>
-<p>The second and third need a cloud storage, SFTP or HTTPS push destination that sends files. While the customer is in the journey, the file is held here encrypted, and for up to 24 hours more while sending is retried. If a journey has no such destination, nothing is deleted. The record of each file's delivery is always kept.</p>
+<p>The second and third need a file push destination that sends files (a Drive, OneDrive or Dropbox folder, cloud storage, SFTP or HTTPS push). While the customer is in the journey, the file is held here encrypted, and for up to 24 hours more while sending is retried. If a journey has no such destination, nothing is deleted. The record of each file's delivery is always kept.</p>
 <p>For answers to questions, see <a href="../forms-and-fields/#what-we-keep-of-an-answer">What we keep of an answer</a>.</p>
 <h3 id="good-to-know">Good to know<a class="headerlink" href="#good-to-know" title="Permanent link">&para;</a></h3>
 <ul>

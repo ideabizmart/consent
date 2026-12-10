@@ -3990,7 +3990,7 @@ The codes behind these (`E6010` to `E6021`) are in [Error codes](https://consent
 
 - Files are stored **encrypted**, in a folder for your journey only, under random names. The customer's own file name is kept only as a label.
 - Files are **never** sent inside a notification or callback. A notification says how many files a field has, for example `2 files`.
-- To send the files themselves somewhere, add a **Cloud storage**, **SFTP server** or **HTTPS file push** destination, and tick the file fields to send. A new one waits for an admin's approval. See [Cloud storage, SFTP and HTTPS file push](https://consent.ideamart.io/docs/manager-portal/results-and-data/#cloud-storage-sftp-and-https-file-push).
+- To send the files themselves somewhere, add a **File push** destination: a **Google Drive**, **OneDrive** or **Dropbox folder**, **Cloud storage**, an **SFTP server** or **HTTPS push**. Tick the file fields to send. A new cloud storage, SFTP or HTTPS push destination waits for an admin's approval. A Google Sheet, Excel table or CSV gets the data only. See [Google Drive, OneDrive and Dropbox folders](https://consent.ideamart.io/docs/manager-portal/results-and-data/#google-drive-onedrive-and-dropbox-folders) and [Cloud storage, SFTP and HTTPS file push](https://consent.ideamart.io/docs/manager-portal/results-and-data/#cloud-storage-sftp-and-https-file-push).
 - Choose whether we keep a copy after sending: **Keep them here** (default), **Keep them only if sending fails**, or **Do not keep them (strict)**. See [Keeping the files here or not](https://consent.ideamart.io/docs/manager-portal/results-and-data/#keeping-the-files-here-or-not).
 
 ## 8. Finding the files afterwards
@@ -4194,7 +4194,14 @@ When a customer finishes a journey, the result can be sent to the places you cho
 
 ## Where the data goes (destinations)
 
-Open **Where the data goes** (Delivery stage). Add one or more **destinations**. Each journey's result is sent once to each destination, and sending is retried a few times if the other side is down. Phone numbers are masked.
+Open **Where the data goes** (Delivery stage). The page has two sections, each with its own **Add** button:
+
+- **Data push**: the journey's answers and result.
+- **File push**: the photos, PDFs, camera shots, signatures and recordings customers send.
+
+Each journey is sent once to each destination, and sending is retried a few times if the other side is down. Phone numbers are masked.
+
+**Data push**
 
 | Destination | What arrives |
 |---|---|
@@ -4203,11 +4210,41 @@ Open **Where the data goes** (Delivery stage). Add one or more **destinations**.
 | **Google Sheet** | One row per journey |
 | **Excel on OneDrive** | One row per journey |
 | **Dropbox CSV** | One line per journey |
-| **Email** | A summary to an address, or a confirmation to the customer |
+| **Email** | A summary to an address, or a confirmation to the customer. It can attach the files |
 | **SMS** | A text to a number you choose, or a confirmation to the customer |
-| **Cloud storage** (Amazon S3, Tencent COS, Huawei OBS, other S3-compatible) | The result file and the customer's files |
-| **SFTP server** | The result file and the customer's files |
-| **HTTPS file push** | The result file and the customer's files, posted to your address |
+| **Cloud storage**, **SFTP server**, **HTTPS push** set to *Data only* | The data as a file: `result.json` or `result.csv` |
+
+**File push**
+
+| Destination | What arrives |
+|---|---|
+| **Google Drive folder**, **OneDrive folder**, **Dropbox folder** | The customer's files, and the data file if you want it, in a folder in your own account |
+| **Cloud storage** (Amazon S3, Tencent COS, Huawei OBS, other S3-compatible) | The same, in your bucket |
+| **SFTP server** | The same, in a folder on your server |
+| **HTTPS push** | The same, posted to your address |
+
+A sheet, an Excel table or a CSV holds the data only. When the form takes files, the page tells you so and offers to add a folder for them. Until a file push destination sends them, the files stay here.
+
+### What to send
+
+Folder, cloud storage, SFTP and HTTPS push destinations ask **What to send**:
+
+| Choice | What arrives |
+|---|---|
+| **Data only** | The data file |
+| **Files and data** | The files and the data file |
+| **Files only** | The files |
+
+The data file is **JSON** (`result.json`, every detail) or **CSV** (`result.csv`: a header row and one row with the main columns and each form answer). For files, tick the file fields to send; none ticked sends all. Each journey gets its own folder: `journey/yyyy/mm/dd/reference/`.
+
+### Google Drive, OneDrive and Dropbox folders
+
+1. Press **Add file push** and choose **Google Drive folder**, **OneDrive folder** or **Dropbox folder**.
+2. Choose the connected account, or press **Connect** to sign in.
+3. Press **Browse** to pick the folder in the provider's own window, or **Make a new folder**. For Google Drive you can also paste a folder link that this app made or was given before. For Dropbox you can type a path, for example `/HE/uploads`.
+4. Choose **What to send**.
+5. Press **Send test**: we write a small test file into the folder and remove it again.
+6. Press **Save**. These are your own accounts, so no admin approval is needed.
 
 ### Callback URL
 
@@ -4227,6 +4264,8 @@ The message format: [Notifications](https://consent.ideamart.io/docs/consent-v2/
 3. Add a destination of type **Google Sheet** and choose the account.
 
 Each journey adds one row: reference, your reference, status, action status, status code, amount, currency, payment method, masked number, time.
+
+Press **Send test** to add a sample row and check that the account, spreadsheet and tab work. The row stays in the sheet, so delete it afterwards. **Send test** does the same for Excel on OneDrive and Dropbox CSV.
 
 ### Excel on OneDrive
 
@@ -4274,11 +4313,11 @@ If the number was not verified, the page warns that SMS is not recommended: it m
 
 ### Cloud storage, SFTP and HTTPS file push
 
-These send the **journey result** (`result.json`) and the **files** customers uploaded or captured to a place you control.
+These send the **data file** (`result.json` or `result.csv`), the **files** customers uploaded or captured, or both, to a place you control. They are offered under both **Data push** and **File push**.
 
-1. Add a destination of type **Cloud storage**, **SFTP server** or **HTTPS file push**.
+1. Add a destination of type **Cloud storage**, **SFTP server** or **HTTPS push**.
 2. Fill in the address and the keys, password or private key. Keys are write-only: after saving they show as *saved*.
-3. Under **What is sent**, choose the result, the files, or both. For files, tick the file fields to send (none ticked sends all).
+3. Under **What to send**, choose **Data only**, **Files and data** or **Files only**, and the data format. For files, tick the file fields to send (none ticked sends all).
 4. Press **Check connection**, which tests that our servers can reach the address. Then press **Validate sign-in**, which signs in, writes a small test file and removes it. For SFTP this also remembers the server's key, so a changed key stops sending until an admin clears it.
 5. If a check fails you see the reason. When our servers time out or are refused, a firewall opening may be needed: contact IdeaBiz support.
 6. Press **Save**. A new destination, or a change to its address, bucket, folder or keys, **waits for an admin's approval**. Nothing is sent until it is approved.
@@ -4295,7 +4334,7 @@ In **Advanced config → Journey settings → Customer files after they are sent
 | **Keep them only if sending fails** | A file every destination received is deleted here. A file that did not arrive is kept |
 | **Do not keep them (strict)** | A file is deleted once it is sent, or when sending has stopped. A file that never arrived is lost |
 
-The second and third need a cloud storage, SFTP or HTTPS push destination that sends files. While the customer is in the journey, the file is held here encrypted, and for up to 24 hours more while sending is retried. If a journey has no such destination, nothing is deleted. The record of each file's delivery is always kept.
+The second and third need a file push destination that sends files (a Drive, OneDrive or Dropbox folder, cloud storage, SFTP or HTTPS push). While the customer is in the journey, the file is held here encrypted, and for up to 24 hours more while sending is retried. If a journey has no such destination, nothing is deleted. The record of each file's delivery is always kept.
 
 For answers to questions, see [What we keep of an answer](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#what-we-keep-of-an-answer).
 
