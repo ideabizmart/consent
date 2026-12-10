@@ -12,7 +12,8 @@ product-site/
   robots.txt              crawler rules for the whole host
   sitemap.xml             the page, the two legal pages and llms.txt
   llms.txt                plain-text summary for AI assistants (generated)
-  error/                  404, 400 and 5xx pages nginx serves for the whole host
+  error/                  404, 400, 401, 403 and 5xx pages nginx serves for the whole host
+  docs/                   the product documentation at /docs/ (generated, see "Documentation")
   assets/css/site.css     styles
   assets/js/site.js       behaviour + CONFIG (links, contact form)
   assets/img/             screenshots and images (see "Images to add" below)
@@ -66,13 +67,35 @@ The site root of `consent.ideamart.io` is `/var/www/msisdn-detect` (nginx `root`
 cp index.html terms.html privacy.html robots.txt sitemap.xml llms.txt   /var/www/msisdn-detect/
 cp -r assets                                    /var/www/msisdn-detect/assets
 cp error/*.html                                 /var/www/msisdn-detect/error/
+rm -rf /var/www/msisdn-detect/docs && cp -r docs /var/www/msisdn-detect/docs
 ```
 
 `tools/` and `README.md` are not needed on the server.
 
-The three files in `error/` replace the current error pages in
-`/var/www/msisdn-detect/error/` (same names, so no nginx change). Keep a copy of the old
-ones if you want to switch back.
+## Documentation
+
+`docs/` is the product documentation, served at <https://consent.ideamart.io/docs/>: the
+Consent v2 and MSISDN Detect developer docs, the manager portal user guide and the self-care
+portal user guide, plus `llms.txt` and `llms-full.txt` for AI assistants. It is **generated**:
+the source is the docs site (`docs/site/` in the workspace, MkDocs). Never edit `docs/` here.
+After a change to the docs site, rebuild it from there:
+
+```
+cd ../docs/site
+python tools/publish.py          # checks every page and link, builds into ../../product-site/docs/
+```
+
+Then deploy as above. nginx needs no change: `location /` serves `/docs/` from the root. The
+pages work under the host's strict CSP (no inline script; no font CDN). The page's
+**Integration guide** buttons and the footer link point here; `robots.txt` lists the docs
+sitemap. docs.ideabiz.lk keeps a short Consent V2 and MSISDN Detect page each
+(`docs/site/ideabiz/`) that sends readers here.
+
+The files in `error/` replace the current error pages in
+`/var/www/msisdn-detect/error/`. Keep a copy of the old ones if you want to switch back.
+`401.html` and `403.html` are new: copy them before you deploy the nginx change that uses
+them (`@error401` / `@error403` in `consent.ideamart.io.conf`). Until then a 401 or 403
+would show nginx's plain page.
 
 ## Fits the host's security policy
 
@@ -96,6 +119,14 @@ visitors of this page:
 | `error/404.html` | `@error404`: any path that does not exist | Page not found. Go back and open the link again, check the address, offer links can end. Home and Contact buttons. |
 | `error/400.html` | `@error400`: 400, 413 (upload too large), 414, 494, 495-497 | Request not accepted. Open the link again, try a smaller file. |
 | `error/50x.html` | `@error50x` and `@ext_down`: 500, 502, 503, 504 | Temporarily unavailable. Try again in a minute; if you were paying or subscribing, check with the app first so you are not charged twice. "Try again" reloads the page. |
+| `error/401.html` | `@error401`: the temporary password prompt on `/v2/`, `/s/`, `/v2/manage/`, `/v2/selfcare/` was cancelled or failed | Sign-in required. "Try again" reloads the page and the prompt opens again. The status stays 401. |
+| `error/403.html` | `@error403`: the temporary Sri Lanka-only gate refused the visitor | Not available in your location. Turn off a VPN or proxy, try mobile data. The status stays 403. |
+
+The 401 and 403 pages go only to a browser opening a page (its `Accept` header has
+`text/html`). The JSON APIs (`/v2/manage/api/`, `/v2/selfcare/api/`) and other clients
+keep a short answer: JSON for 401, and the old "This service is available in Sri Lanka
+only." text for 403. An app's own 401 or 403 is not replaced, except an app 401 on the
+`/v2/`, `/s/` and `/v2/selfcare/` pages (those routes send none today).
 
 They are built to work wherever nginx serves them:
 
@@ -106,11 +137,8 @@ They are built to work wherever nginx serves them:
 - the IdeaBiz support email and phone in the footer.
 
 To change a text, edit the `PAGES` dictionary in `tools/make_error_pages.py` and run
-`python tools/make_error_pages.py`. The three pages share one template, so they stay
+`python tools/make_error_pages.py`. All the pages share one template, so they stay
 consistent.
-
-Not covered: a cancelled password prompt (401) on the temporary `/v2/` gate shows
-nginx's plain page, because `401` is not in any `error_page` line.
 
 ## SEO, social sharing and AI assistants
 
@@ -234,5 +262,5 @@ demo cards. Remove that note in `index.html` (`id="demo-note"`) once the gate is
 - Registration steps: <https://docs.ideabiz.lk/> (quick start) and Getting Started pages
 - CAMARA list: <https://docs.ideabiz.lk/APIs/Camara/>
 - Consent v2 and MSISDN Detect features and TMF formats:
-  <https://docs.ideabiz.lk/APIs/Main/ConsentV2/>, <https://docs.ideabiz.lk/APIs/Main/MSISDN_Detect/>
+  <https://consent.ideamart.io/docs/consent-v2/>, <https://consent.ideamart.io/docs/msisdn-detect/>
 - Support phone, email and hours: <https://docs.ideabiz.lk/Support/Contact%20Us/>

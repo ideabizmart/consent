@@ -1,0 +1,3699 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for the HE platform. Integrate MSISDN Detect (header enrichment) and Consent v2 (consent journeys) into your web apps, run your journeys in the manager portal, and manage your own consents on the self-care portal.">
+      
+      
+      
+        <link rel="canonical" href="https://consent.ideamart.io/docs/consent-v2/error-codes/">
+      
+      
+        <link rel="prev" href="../customization/open-times-result-page/">
+      
+      
+        <link rel="next" href="../../tmf/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+    
+    
+      
+        <title>Error codes - HE Platform Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script src="../../assets/javascripts/inline/6684bc928ec7ec98.js"></script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#error-codes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="HE Platform Documentation" class="md-header__button md-logo" aria-label="HE Platform Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            HE Platform Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Error codes
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script src="../../assets/javascripts/inline/0eb10c249dbdb0be.js"></script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="HE Platform Documentation" class="md-nav__button md-logo" aria-label="HE Platform Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    HE Platform Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. MSISDN Detect
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    1. MSISDN Detect
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/how-it-works/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How detection works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/authorize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entry point and request parameters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/response-formats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Response and MSISDN formats (ATEL/STEL/ETEL)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Customization
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Customization
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/customization-number-format/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Number format choice
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/customization-detection-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Detection methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/customization-referral-allowlist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referral URL allowlisting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/customization-other/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Other configurable behavior
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/notifications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notifications and callbacks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../msisdn-detect/error-codes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Error codes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Consent v2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    2. Consent v2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../how-it-works/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How it works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entry-url/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entry URL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../request-parameters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Request parameters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../oauth2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OAuth2 integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../return-to-your-site/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Return to your site
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notifications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notifications (Native and TMF)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lookup-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lookup API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../entry-token/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eligibility token
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../billing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Billing, limits and usage reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../code-examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Code examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../onboarding-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Onboarding checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_14" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_14" id="__nav_3_14_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Customization
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_14">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Customization
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/custom-fields/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Custom fields
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/variants-prefilled-links/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variants and pre-filled links
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/branding-theming/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Branding and theming
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/forms-show-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Multiple forms and show-rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/languages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Languages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/subscription-payment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Subscription and payment options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/add-ons-packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add-ons and packs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/authentication/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Authentication (number and sign-in)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/sign-in-providers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sign-in providers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/shared-core-journeys/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared core app and multiple journeys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../customization/open-times-result-page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open times, result page and QR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Error codes
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Error codes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#success-and-terminal-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success and terminal status
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Success and terminal status">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#status-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        status values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#action_status-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        action_status values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#success-codes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success codes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e1xxx-entry-and-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E1xxx: entry and session
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e2xxx-security-and-captcha" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E2xxx: security and captcha
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="E2xxx: security and captcha">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-your-error-policy-applies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How your error policy applies
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e3xxx-otp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E3xxx: OTP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e4xxx-consent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E4xxx: consent
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e5xxx-subscription-charge-and-payment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E5xxx: subscription, charge and payment
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="E5xxx: subscription, charge and payment">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#subscription" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subscription
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#charge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Charge
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#payment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Payment
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e6xxx-custom-fields-and-links" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E6xxx: custom fields and links
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#oauth2-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OAuth2 errors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="OAuth2 errors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#returned-on-the-redirect-from-v2authorize" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Returned on the redirect from /v2/authorize
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#returned-from-post-v2token" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Returned from POST /v2/token
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#returned-from-get-v2userinfo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Returned from GET /v2/userinfo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lookup-api-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lookup API errors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lookup API errors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tmf-endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TMF endpoints
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sign-in-has-no-customer-facing-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sign-in has no customer-facing code
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tmf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. TM Forum (TMF) reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Manager portal user guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    4. Manager portal user guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview and sign-in
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/create-and-launch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create and launch a journey
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/journey-settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Journey settings, stage by stage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/forms-and-fields/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forms and fields
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/document-uploads/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document uploads manual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/links-and-qr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Links, QR codes and pre-filled links
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/branding-and-wording/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Branding, wording and languages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/results-and-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results and where the data goes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/activity-and-reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Activity and reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/payments-and-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Payments and AI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/billing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Billing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/team-and-approvals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Team, roles and approvals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../manager-portal/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting and help
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Self-care portal user guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    5. Self-care portal user guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../selfcare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../selfcare/sign-in/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sign in
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../selfcare/consents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your consents and subscriptions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../selfcare/profile/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your profile, numbers and emails
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../selfcare/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Messages and help
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#success-and-terminal-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success and terminal status
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Success and terminal status">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#status-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        status values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#action_status-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        action_status values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#success-codes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success codes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e1xxx-entry-and-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E1xxx: entry and session
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e2xxx-security-and-captcha" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E2xxx: security and captcha
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="E2xxx: security and captcha">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-your-error-policy-applies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How your error policy applies
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e3xxx-otp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E3xxx: OTP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e4xxx-consent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E4xxx: consent
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e5xxx-subscription-charge-and-payment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E5xxx: subscription, charge and payment
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="E5xxx: subscription, charge and payment">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#subscription" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subscription
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#charge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Charge
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#payment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Payment
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#e6xxx-custom-fields-and-links" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E6xxx: custom fields and links
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#oauth2-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OAuth2 errors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="OAuth2 errors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#returned-on-the-redirect-from-v2authorize" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Returned on the redirect from /v2/authorize
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#returned-from-post-v2token" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Returned from POST /v2/token
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#returned-from-get-v2userinfo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Returned from GET /v2/userinfo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lookup-api-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lookup API errors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lookup API errors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tmf-endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TMF endpoints
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sign-in-has-no-customer-facing-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sign-in has no customer-facing code
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="error-codes">Error codes<a class="headerlink" href="#error-codes" title="Permanent link">&para;</a></h1>
+<p>The status and error codes you or your customers can see in the redirect, the notification, the lookup API and the journey pages. Each family maps to one area, so a code alone tells you where to look.</p>
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Area</th>
+<th>Seen by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>S1xxx</code></td>
+<td>Success and terminal outcomes</td>
+<td>You (redirect, notification, lookup)</td>
+</tr>
+<tr>
+<td><code>E1xxx</code></td>
+<td>Entry and session lifecycle</td>
+<td>Customer (page), you (redirect)</td>
+</tr>
+<tr>
+<td><code>E2xxx</code></td>
+<td>Security vendor and captcha</td>
+<td>Customer, you</td>
+</tr>
+<tr>
+<td><code>E3xxx</code></td>
+<td>OTP</td>
+<td>Customer</td>
+</tr>
+<tr>
+<td><code>E4xxx</code></td>
+<td>Consent</td>
+<td>Customer</td>
+</tr>
+<tr>
+<td><code>E5xxx</code></td>
+<td>Subscription, charge and payment</td>
+<td>Customer, you</td>
+</tr>
+<tr>
+<td><code>E6xxx</code></td>
+<td>Custom fields and trackable links</td>
+<td>Customer</td>
+</tr>
+<tr>
+<td>OAuth2 identifiers</td>
+<td>OAuth2 entry (<code>invalid_grant</code>, <code>access_denied</code>, ...)</td>
+<td>Your OAuth client</td>
+</tr>
+<tr>
+<td><code>E9xxx</code></td>
+<td>Lookup API and pre-filled link API</td>
+<td>Your backend</td>
+</tr>
+</tbody>
+</table>
+<h2 id="success-and-terminal-status">Success and terminal status<a class="headerlink" href="#success-and-terminal-status" title="Permanent link">&para;</a></h2>
+<h3 id="status-values"><code>status</code> values<a class="headerlink" href="#status-values" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th><code>status</code></th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>COMPLETED</code></td>
+<td>Journey finished. Check <code>action_status</code> for what was done.</td>
+</tr>
+<tr>
+<td><code>ABANDONED</code></td>
+<td>The customer left, or the session expired before a terminal step.</td>
+</tr>
+<tr>
+<td><code>FAILED</code></td>
+<td>An action or payment was attempted and failed.</td>
+</tr>
+<tr>
+<td><code>BLOCKED</code></td>
+<td>Stopped by security or captcha.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="action_status-values"><code>action_status</code> values<a class="headerlink" href="#action_status-values" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>CONSENT_RECORDED</code></td>
+<td>Consent captured, nothing else required.</td>
+</tr>
+<tr>
+<td><code>SUBSCRIBED</code></td>
+<td>New subscription created.</td>
+</tr>
+<tr>
+<td><code>ALREADY_ACTIVE</code></td>
+<td>The subscriber was already subscribed. No new request was made.</td>
+</tr>
+<tr>
+<td><code>CHARGED</code></td>
+<td>One-time charge succeeded.</td>
+</tr>
+<tr>
+<td><code>NONE</code></td>
+<td>No action configured, or the journey ended before the action.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="success-codes">Success codes<a class="headerlink" href="#success-codes" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th><code>status</code></th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>S1000</code></td>
+<td>200</td>
+<td><code>COMPLETED</code></td>
+<td>Journey completed successfully.</td>
+</tr>
+<tr>
+<td><code>S1001</code></td>
+<td>200</td>
+<td><code>COMPLETED</code></td>
+<td>Completed with nothing to do, already subscribed.</td>
+</tr>
+<tr>
+<td><code>S1002</code></td>
+<td>200</td>
+<td><code>ABANDONED</code></td>
+<td>The customer did not finish. Recorded, no action taken.</td>
+</tr>
+<tr>
+<td><code>S1003</code></td>
+<td>200</td>
+<td><code>COMPLETED</code></td>
+<td>Completed but <strong>flagged</strong>. A security validation error was allowed through by your app's policy.</td>
+</tr>
+</tbody>
+</table>
+<p><code>S1003</code> is a genuine success for the customer and a signal for you. The journey completed, but the anti-fraud check could not be confirmed. Treat it as lower confidence than <code>S1000</code> if your risk model cares.</p>
+<h2 id="e1xxx-entry-and-session">E1xxx: entry and session<a class="headerlink" href="#e1xxx-entry-and-session" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+<th>Customer sees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E1001</code></td>
+<td>404</td>
+<td>Slug not found.</td>
+<td>Branded not-found page.</td>
+</tr>
+<tr>
+<td><code>E1002</code></td>
+<td>403</td>
+<td>Journey inactive or not enabled.</td>
+<td>"This offer is not available".</td>
+</tr>
+<tr>
+<td><code>E1003</code></td>
+<td>400</td>
+<td>Session not found.</td>
+<td>"This link is not valid".</td>
+</tr>
+<tr>
+<td><code>E1004</code></td>
+<td>410</td>
+<td>Session expired.</td>
+<td>Expired page with a restart link.</td>
+</tr>
+<tr>
+<td><code>E1005</code></td>
+<td>400</td>
+<td>Step accessed out of order, or replayed.</td>
+<td>"This link has already been used".</td>
+</tr>
+<tr>
+<td><code>E1006</code></td>
+<td>302</td>
+<td>Same as <code>E1005</code>, handled silently.</td>
+<td>Redirected to you with <code>status=ABANDONED</code>, session flagged.</td>
+</tr>
+<tr>
+<td><code>E1007</code></td>
+<td>409</td>
+<td>A desktop tab tried to advance after the phone took over.</td>
+<td>"Continue on your phone".</td>
+</tr>
+<tr>
+<td><code>E1008</code></td>
+<td>400</td>
+<td>A required parameter is missing or malformed on entry.</td>
+<td>Branded error page.</td>
+</tr>
+<tr>
+<td><code>E1011</code></td>
+<td>409 / 410</td>
+<td>A pre-filled link with a submit limit has been used that many times. 410 on entry, 409 if a journey already open on it is submitted.</td>
+<td>"This link has already been used".</td>
+</tr>
+<tr>
+<td><code>E1012</code></td>
+<td>403</td>
+<td>The journey has an open time that has not come yet (Sri Lanka time).</td>
+<td>"Not open yet", with the open time.</td>
+</tr>
+<tr>
+<td><code>E1013</code></td>
+<td>410</td>
+<td>The journey's close time has passed.</td>
+<td>"This has closed".</td>
+</tr>
+<tr>
+<td><code>E1020</code></td>
+<td>403</td>
+<td>The journey needs an <a href="../entry-token/">eligibility token</a> and the link has none.</td>
+<td>"This link needs a ticket", or a redirect to your address with <code>error=E1020</code>.</td>
+</tr>
+<tr>
+<td><code>E1021</code></td>
+<td>403</td>
+<td>The token is not valid (unknown, or made for another journey).</td>
+<td>"This link is not valid", or a redirect with <code>error=E1021</code>.</td>
+</tr>
+<tr>
+<td><code>E1022</code></td>
+<td>410</td>
+<td>The token was already used to start a journey.</td>
+<td>"This link has already been used", or a redirect with <code>error=E1022</code>.</td>
+</tr>
+<tr>
+<td><code>E1023</code></td>
+<td>403</td>
+<td>The token has expired.</td>
+<td>"This link has expired", or a redirect with <code>error=E1023</code>.</td>
+</tr>
+<tr>
+<td><code>E1030</code></td>
+<td>429</td>
+<td>The app's pack has reached its daily or monthly <a href="../billing/">journey limit</a>.</td>
+<td>"This is at its limit for now".</td>
+</tr>
+</tbody>
+</table>
+<p>Reloading the current step, or reloading the outcome page after completion, is allowed and is not an error. Going back to a completed step gives <code>E1005</code> or <code>E1006</code>.</p>
+<h2 id="e2xxx-security-and-captcha">E2xxx: security and captcha<a class="headerlink" href="#e2xxx-security-and-captcha" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E2001</code></td>
+<td>403</td>
+<td>The security vendor returned a <strong>clear failure</strong>.</td>
+<td><strong>Always blocked.</strong></td>
+</tr>
+<tr>
+<td><code>E2002</code></td>
+<td>403</td>
+<td>The vendor errored, timed out or was ambiguous, and your policy is to block.</td>
+<td>Blocked, flagged.</td>
+</tr>
+<tr>
+<td><code>E2003</code></td>
+<td>403</td>
+<td>Captcha verification failed and your policy is to block.</td>
+<td>Blocked, flagged.</td>
+</tr>
+<tr>
+<td><code>E2004</code></td>
+<td>403</td>
+<td>Cloudflare could not be reached and your policy is to block.</td>
+<td>Blocked, flagged.</td>
+</tr>
+<tr>
+<td><code>E2005</code></td>
+<td>400</td>
+<td>A <code>security_ref</code> was required but not supplied.</td>
+<td>Treated as a failure, blocked.</td>
+</tr>
+<tr>
+<td><code>E2010</code></td>
+<td>410</td>
+<td>QR pairing token expired.</td>
+<td>Expired page, new QR offered.</td>
+</tr>
+<tr>
+<td><code>E2011</code></td>
+<td>409</td>
+<td>QR pairing token already used by another device.</td>
+<td>Blocked.</td>
+</tr>
+<tr>
+<td><code>E2020</code></td>
+<td>403</td>
+<td>The journey is limited to some countries or regions, and the visitor is elsewhere or their country is unknown.</td>
+<td>"Not available in your area".</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-your-error-policy-applies">How your error policy applies<a class="headerlink" href="#how-your-error-policy-applies" title="Permanent link">&para;</a></h3>
+<p>Your app has a policy for security checks that cannot be confirmed (<code>CONTINUE</code> or <code>BLOCK</code>). It governs <strong>only</strong> the ambiguous case. An explicit vendor rejection always blocks.</p>
+<table>
+<thead>
+<tr>
+<th>Vendor outcome</th>
+<th>Policy <code>CONTINUE</code></th>
+<th>Policy <code>BLOCK</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clear success</td>
+<td>Proceed.</td>
+<td>Proceed.</td>
+</tr>
+<tr>
+<td><strong>Clear failure</strong></td>
+<td><strong>Blocked, <code>E2001</code>.</strong></td>
+<td><strong>Blocked, <code>E2001</code>.</strong></td>
+</tr>
+<tr>
+<td>Error / timeout / ambiguous</td>
+<td>Proceed, flagged, <code>S1003</code>.</td>
+<td>Blocked, <code>E2002</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="e3xxx-otp">E3xxx: OTP<a class="headerlink" href="#e3xxx-otp" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+<th>Customer sees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E3001</code></td>
+<td>400</td>
+<td>Invalid number format or unsupported operator prefix.</td>
+<td>Inline field message.</td>
+</tr>
+<tr>
+<td><code>E3002</code></td>
+<td>200</td>
+<td>The OTP could not be sent.</td>
+<td>"Please try again later" with a Resend button.</td>
+</tr>
+<tr>
+<td><code>E3003</code></td>
+<td>410</td>
+<td>Code expired.</td>
+<td>"That code has expired" and a request for a new one.</td>
+</tr>
+<tr>
+<td><code>E3004</code></td>
+<td>429</td>
+<td>Verify attempts exhausted.</td>
+<td>"Too many attempts". The journey ends.</td>
+</tr>
+<tr>
+<td><code>E3005</code></td>
+<td>429</td>
+<td>Resend requested too soon.</td>
+<td>Countdown shown, button disabled.</td>
+</tr>
+<tr>
+<td><code>E3006</code></td>
+<td>429</td>
+<td>Resend limit reached.</td>
+<td>Resend hidden.</td>
+</tr>
+<tr>
+<td><code>E3007</code></td>
+<td>400</td>
+<td>Wrong code, attempts remaining.</td>
+<td>Inline message and attempt counter.</td>
+</tr>
+<tr>
+<td><code>E3008</code></td>
+<td>403</td>
+<td>The customer tried to change the number, which your app does not allow.</td>
+<td>Change option not offered.</td>
+</tr>
+</tbody>
+</table>
+<p><code>E3004</code> is terminal for the session. The customer must start a new journey. This is deliberate, since a lockout that could be reset by reloading is not a lockout.</p>
+<h2 id="e4xxx-consent">E4xxx: consent<a class="headerlink" href="#e4xxx-consent" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+<th>Customer sees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E4001</code></td>
+<td>400</td>
+<td>Consent not accepted but required to continue.</td>
+<td>"You need to accept before continuing".</td>
+</tr>
+<tr>
+<td><code>E4002</code></td>
+<td>400</td>
+<td>A mandatory item was submitted as unticked.</td>
+<td>Mandatory items render locked, so this indicates tampering.</td>
+</tr>
+<tr>
+<td><code>E4003</code></td>
+<td>400</td>
+<td>Unknown consent item submitted.</td>
+<td>Rejected, not stored.</td>
+</tr>
+</tbody>
+</table>
+<p>Mandatory items are enforced on our servers, and unknown items are rejected rather than passed into your notification. The record of what a customer agreed to is immutable. Later configuration edits never rewrite it.</p>
+<h2 id="e5xxx-subscription-charge-and-payment">E5xxx: subscription, charge and payment<a class="headerlink" href="#e5xxx-subscription-charge-and-payment" title="Permanent link">&para;</a></h2>
+<h3 id="subscription">Subscription<a class="headerlink" href="#subscription" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E5001</code></td>
+<td>502</td>
+<td>The subscription platform rejected the request or was unreachable.</td>
+</tr>
+<tr>
+<td><code>E5002</code></td>
+<td>400</td>
+<td>The requested pack code is unknown, inactive, or not selectable by URL.</td>
+</tr>
+<tr>
+<td><code>E5003</code></td>
+<td>409</td>
+<td>No default pack configured for this journey.</td>
+</tr>
+<tr>
+<td><code>E5004</code></td>
+<td>502</td>
+<td>The subscription status check failed and could not be assumed safe.</td>
+</tr>
+</tbody>
+</table>
+<p>An already-active subscriber is not an error. It returns <code>S1001</code> with <code>action_status=ALREADY_ACTIVE</code>.</p>
+<h3 id="charge">Charge<a class="headerlink" href="#charge" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E5010</code></td>
+<td>400</td>
+<td>Amount outside the minimum and maximum configured for your app.</td>
+</tr>
+<tr>
+<td><code>E5011</code></td>
+<td>403</td>
+<td>You supplied an amount, but vendor-supplied amounts are not allowed.</td>
+</tr>
+<tr>
+<td><code>E5012</code></td>
+<td>400</td>
+<td>No amount available: none supplied and no default configured.</td>
+</tr>
+<tr>
+<td><code>E5013</code></td>
+<td>502</td>
+<td>The charging service rejected the request or was unreachable.</td>
+</tr>
+</tbody>
+</table>
+<p>Limits are enforced server-side even when you supply the amount, so a tampered URL cannot raise the charge.</p>
+<h3 id="payment">Payment<a class="headerlink" href="#payment" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E5020</code></td>
+<td>400</td>
+<td>No payment method available for this device and configuration.</td>
+</tr>
+<tr>
+<td><code>E5021</code></td>
+<td>402</td>
+<td>The provider declined the payment.</td>
+</tr>
+<tr>
+<td><code>E5022</code></td>
+<td>499</td>
+<td>The customer cancelled at the provider.</td>
+</tr>
+<tr>
+<td><code>E5023</code></td>
+<td>410</td>
+<td>The payment or QR session expired at the provider.</td>
+</tr>
+<tr>
+<td><code>E5024</code></td>
+<td>502</td>
+<td>The provider was unreachable, or the response could not be verified.</td>
+</tr>
+<tr>
+<td><code>E5025</code></td>
+<td>400</td>
+<td>The provider's callback signature was invalid. The response is not trusted.</td>
+</tr>
+<tr>
+<td><code>E5026</code></td>
+<td>409</td>
+<td>A recurring subscription needed a stored card token and none was returned.</td>
+</tr>
+<tr>
+<td><code>E5027</code></td>
+<td>403</td>
+<td>The selected saved card is not eligible for reuse.</td>
+</tr>
+<tr>
+<td><code>E5028</code></td>
+<td>400</td>
+<td>The selected payment provider is not enabled for this journey.</td>
+</tr>
+<tr>
+<td><code>E5030</code></td>
+<td>403</td>
+<td>Add to bill (operator billing or subscription) needs a number confirmed by MSISDN Detect or SMS; this one was verified on WhatsApp.</td>
+</tr>
+</tbody>
+</table>
+<p>A saved card is only offered when the current session is OTP-verified <strong>and</strong> the card was itself stored under OTP verification. The browser return from a provider is never trusted on its own. We confirm the outcome with the provider server-side.</p>
+<h2 id="e6xxx-custom-fields-and-links">E6xxx: custom fields and links<a class="headerlink" href="#e6xxx-custom-fields-and-links" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+<th>Customer sees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E6001</code></td>
+<td>400</td>
+<td>Required field missing.</td>
+<td>Inline "this is required".</td>
+</tr>
+<tr>
+<td><code>E6002</code></td>
+<td>400</td>
+<td>Value did not match the field's pattern.</td>
+<td>The field's own message.</td>
+</tr>
+<tr>
+<td><code>E6003</code></td>
+<td>400</td>
+<td>Value outside the minimum or maximum length.</td>
+<td>Inline length message.</td>
+</tr>
+<tr>
+<td><code>E6004</code></td>
+<td>400</td>
+<td>Submitted option is not one of the configured options.</td>
+<td>Rejected, not stored.</td>
+</tr>
+<tr>
+<td><code>E6005</code></td>
+<td>400</td>
+<td>A required link was never opened.</td>
+<td>Continue stays disabled with an explanation.</td>
+</tr>
+<tr>
+<td><code>E6006</code></td>
+<td>400</td>
+<td>Multiple values submitted for a single-value field.</td>
+<td>Rejected.</td>
+</tr>
+<tr>
+<td><code>E6007</code></td>
+<td>400</td>
+<td>Unknown field submitted.</td>
+<td>Rejected, not stored.</td>
+</tr>
+<tr>
+<td><code>E6008</code></td>
+<td>400</td>
+<td>Number outside the allowed range.</td>
+<td>Inline range message.</td>
+</tr>
+<tr>
+<td><code>E6010</code></td>
+<td>400</td>
+<td>File larger than the field's size limit (hard cap 10 MB).</td>
+<td>"The file is too large".</td>
+</tr>
+<tr>
+<td><code>E6011</code></td>
+<td>400</td>
+<td>Not a readable image, or a PDF with unsafe content.</td>
+<td>Type-specific message.</td>
+</tr>
+<tr>
+<td><code>E6012</code></td>
+<td>400</td>
+<td>Image too small (shortest side under 320 px).</td>
+<td>"Too small or blurry".</td>
+</tr>
+<tr>
+<td><code>E6013</code></td>
+<td>400</td>
+<td>A capture guide needs two photos and only one was sent.</td>
+<td>"Please add every photo: Front, Back".</td>
+</tr>
+<tr>
+<td><code>E6014</code></td>
+<td>400</td>
+<td>File format not allowed for the field.</td>
+<td>Allowed formats listed.</td>
+</tr>
+<tr>
+<td><code>E6015</code></td>
+<td>400</td>
+<td>The file could not be stored.</td>
+<td>"Please try again".</td>
+</tr>
+<tr>
+<td><code>E6016</code></td>
+<td>400</td>
+<td>A pre-filled form was submitted without the "I have checked these details" tick.</td>
+<td>"Please confirm the details".</td>
+</tr>
+<tr>
+<td><code>E6017</code></td>
+<td>400</td>
+<td>An optional AI check said the file is not the requested document, on a field set to reject mismatches.</td>
+<td>"This doesn't look like the document we asked for".</td>
+</tr>
+<tr>
+<td><code>E6018</code></td>
+<td>400</td>
+<td>A location that must come from the device got a searched or typed place, or the device position was not precise enough.</td>
+<td>A message asking the customer to share their device position, or use their phone.</td>
+</tr>
+<tr>
+<td><code>E6021</code></td>
+<td>400</td>
+<td>The customer did not tick that the details the AI read from their document are correct (a photo field set to require it).</td>
+<td>"Please confirm the details before you continue".</td>
+</tr>
+<tr>
+<td><code>E6019</code></td>
+<td>400</td>
+<td>A scanned code limited to retail types (EAN / UPC) is not a valid code of those types.</td>
+<td>"This isn't a valid barcode".</td>
+</tr>
+</tbody>
+</table>
+<p>Validation is enforced <strong>server-side</strong>. The browser-side check is a convenience only. Because unknown fields and options are rejected, the notification you receive can only contain fields and option values you defined.</p>
+<h2 id="oauth2-errors">OAuth2 errors<a class="headerlink" href="#oauth2-errors" title="Permanent link">&para;</a></h2>
+<p>The OAuth2 entry uses standard RFC 6749 and RFC 6750 error identifiers, so an off-the-shelf client library recognises them.</p>
+<h3 id="returned-on-the-redirect-from-v2authorize">Returned on the redirect from <code>/v2/authorize</code><a class="headerlink" href="#returned-on-the-redirect-from-v2authorize" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>https://vendor.com/callback?error=invalid_scope&amp;error_description=...&amp;state=...
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th><code>error</code></th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>invalid_request</code></td>
+<td>Missing or malformed <code>response_type</code>, <code>client_id</code> or <code>redirect_uri</code>.</td>
+</tr>
+<tr>
+<td><code>unauthorized_client</code></td>
+<td><code>client_id</code> unknown or inactive, or OAuth is not enabled for the app.</td>
+</tr>
+<tr>
+<td><code>unsupported_response_type</code></td>
+<td>Anything other than <code>code</code>.</td>
+</tr>
+<tr>
+<td><code>invalid_scope</code></td>
+<td>Requested scope is not allowed for your app.</td>
+</tr>
+<tr>
+<td><code>access_denied</code></td>
+<td>The customer abandoned, or the journey was blocked by security or captcha.</td>
+</tr>
+<tr>
+<td><code>server_error</code></td>
+<td>Internal failure.</td>
+</tr>
+<tr>
+<td><code>temporarily_unavailable</code></td>
+<td>A dependency is unavailable.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>If <code>redirect_uri</code> fails validation, the error is <strong>not</strong> redirected. An unvalidated redirect target would be an open redirector, so the customer sees a branded error page instead.</p>
+</div>
+<h3 id="returned-from-post-v2token">Returned from <code>POST /v2/token</code><a class="headerlink" href="#returned-from-post-v2token" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="p">{</span><span class="w"> </span><span class="nt">"error"</span><span class="p">:</span><span class="w"> </span><span class="s2">"invalid_grant"</span><span class="p">,</span><span class="w"> </span><span class="nt">"error_description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"authorization code already used"</span><span class="w"> </span><span class="p">}</span>
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th><code>error</code></th>
+<th>HTTP</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>invalid_request</code></td>
+<td>400</td>
+<td>Missing <code>grant_type</code>, <code>code</code>, <code>redirect_uri</code>, or <code>code_verifier</code> when PKCE is required.</td>
+</tr>
+<tr>
+<td><code>invalid_grant</code></td>
+<td>400</td>
+<td>Code unknown, expired, already used, or issued to a different <code>redirect_uri</code>.</td>
+</tr>
+<tr>
+<td><code>invalid_client</code></td>
+<td>401</td>
+<td><code>client_id</code> unknown or mismatched.</td>
+</tr>
+<tr>
+<td><code>unsupported_grant_type</code></td>
+<td>400</td>
+<td>Anything other than <code>authorization_code</code>.</td>
+</tr>
+<tr>
+<td><code>invalid_scope</code></td>
+<td>400</td>
+<td>Scope escalation attempted at exchange.</td>
+</tr>
+</tbody>
+</table>
+<p><code>invalid_grant</code> deliberately covers several distinct failures with one identifier, so it does not tell an attacker which one they hit.</p>
+<h3 id="returned-from-get-v2userinfo">Returned from <code>GET /v2/userinfo</code><a class="headerlink" href="#returned-from-get-v2userinfo" title="Permanent link">&para;</a></h3>
+<p>Per RFC 6750, in the <code>WWW-Authenticate</code> header:</p>
+<table>
+<thead>
+<tr>
+<th><code>error</code></th>
+<th>HTTP</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>invalid_token</code></td>
+<td>401</td>
+<td>Token unknown, expired or revoked.</td>
+</tr>
+<tr>
+<td><code>insufficient_scope</code></td>
+<td>403</td>
+<td>Token lacks the scope for the requested data.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="lookup-api-errors">Lookup API errors<a class="headerlink" href="#lookup-api-errors" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E9001</code></td>
+<td>400</td>
+<td>No reference supplied (or, for the pre-filled link API, <code>links</code> is empty or not an array).</td>
+</tr>
+<tr>
+<td><code>E9002</code></td>
+<td>400</td>
+<td>More than one selector supplied, or (pre-filled link API) a malformed link, value, number, date, <code>maxUses</code> or <code>offer</code>, or more than 1000 links. The message names which.</td>
+</tr>
+<tr>
+<td><code>E9003</code></td>
+<td>400</td>
+<td><em>(Pre-filled link API)</em> The body is not a JSON object.</td>
+</tr>
+<tr>
+<td><code>E9010</code></td>
+<td>401</td>
+<td>Missing Bearer token.</td>
+</tr>
+<tr>
+<td><code>E9011</code></td>
+<td>401</td>
+<td>Invalid or expired token.</td>
+</tr>
+<tr>
+<td><code>E9012</code></td>
+<td>403</td>
+<td><em>(Pre-filled link API)</em> The gateway token cannot be tied to one app, so it cannot create links.</td>
+</tr>
+<tr>
+<td><code>E9030</code></td>
+<td>403</td>
+<td>Application not registered, or the journey belongs to another app.</td>
+</tr>
+<tr>
+<td><code>E9050</code></td>
+<td>409</td>
+<td>A token was asked for a journey that does not use an eligibility token.</td>
+</tr>
+<tr>
+<td><code>E9040</code></td>
+<td>404</td>
+<td>No journey found for the given reference. (Pre-filled link API: the <code>slug</code> is not an app of the calling application.)</td>
+</tr>
+<tr>
+<td><code>E9041</code></td>
+<td>409</td>
+<td><em>(Pre-filled link API)</em> Pre-filled links are not enabled for the app.</td>
+</tr>
+<tr>
+<td><code>E9050</code></td>
+<td>500</td>
+<td>Internal error.</td>
+</tr>
+</tbody>
+</table>
+<p>Body shape: <code>{ "status": "SUCCESS|FAILED", "statusCode": "&lt;code&gt;", "message": "..." }</code>.</p>
+<p>Results are scoped to the calling application. One merchant cannot read another's journeys.</p>
+<h3 id="tmf-endpoints">TMF endpoints<a class="headerlink" href="#tmf-endpoints" title="Permanent link">&para;</a></h3>
+<p>The TMF-format endpoints use TMF-style codes past authentication.</p>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ERR-0001</code></td>
+<td>400</td>
+<td>Missing or invalid required parameter.</td>
+</tr>
+<tr>
+<td><code>ERR-0004</code></td>
+<td>404</td>
+<td>Resource not found.</td>
+</tr>
+<tr>
+<td><code>ERR-0005</code></td>
+<td>500</td>
+<td>Internal error.</td>
+</tr>
+</tbody>
+</table>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ERR-0004"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"reason"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Resource not found"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="s2">"No journey found for the given reference"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"404"</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Authentication failures happen before the TMF handler runs, so those responses use the <code>E90xx</code> shape rather than TMF codes.</p>
+<h2 id="sign-in-has-no-customer-facing-code">Sign-in has no customer-facing code<a class="headerlink" href="#sign-in-has-no-customer-facing-code" title="Permanent link">&para;</a></h2>
+<p>A failed or cancelled sign-in returns the customer to the sign-in page with a general message and does not say why. A stale or already-used sign-in link shows a plain "This sign-in link has expired" page (<code>E1003</code>).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script src="../../assets/javascripts/inline/ffcc0f7735fdab43.js"></script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

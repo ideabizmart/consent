@@ -7,6 +7,7 @@ Allow: /$
 Allow: /index.html
 Allow: /assets/
 Allow: /llms.txt
+Allow: /docs/
 Allow: /terms.html
 Allow: /privacy.html
 Allow: /v2/assets/
@@ -25,3 +26,4 @@ Disallow: /v2/pay/
 Disallow: /v2/offer/test-
 
 Sitemap: https://consent.ideamart.io/sitemap.xml
+Sitemap: https://consent.ideamart.io/docs/sitemap.xml

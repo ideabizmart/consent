@@ -1,4 +1,4 @@
-"""Write error/400.html, error/404.html, error/50x.html from one template.
+"""Write error/400.html, 401.html, 403.html, 404.html, 50x.html from one template.
 Run after editing the texts below:   python tools/make_error_pages.py
 Pages are self-contained (inline CSS, no script) because nginx serves them at the URL
 that failed, from any path, and from @ext_down where the assets may not be reachable."""
@@ -33,6 +33,8 @@ ICONS = {
     "search": '<svg class="icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="28" cy="28" r="16" stroke="#4338ca" stroke-width="4"/><path d="M40 40l12 12" stroke="#4338ca" stroke-width="4" stroke-linecap="round"/><path d="M22 28h12" stroke="#a5b4fc" stroke-width="4" stroke-linecap="round"/></svg>',
     "warn": '<svg class="icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 8 58 54H6L32 8Z" stroke="#b45309" stroke-width="4" stroke-linejoin="round" fill="#fef3c7"/><path d="M32 26v14" stroke="#b45309" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="47" r="2.6" fill="#b45309"/></svg>',
     "cloud": '<svg class="icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M20 46h26a11 11 0 0 0 1-22 15 15 0 0 0-29 3 10 10 0 0 0 2 19Z" stroke="#4338ca" stroke-width="4" stroke-linejoin="round" fill="#eef2ff"/><path d="M27 34l10 0M32 29v10" stroke="#be123c" stroke-width="4" stroke-linecap="round" transform="rotate(45 32 34)"/></svg>',
+    "lock": '<svg class="icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M22 28v-7a10 10 0 0 1 20 0v7" stroke="#4338ca" stroke-width="4" stroke-linecap="round"/><rect x="14" y="28" width="36" height="26" rx="5" stroke="#4338ca" stroke-width="4" fill="#eef2ff"/><circle cx="32" cy="39" r="3.5" fill="#4338ca"/><path d="M32 41v6" stroke="#4338ca" stroke-width="4" stroke-linecap="round"/></svg>',
+    "globe": '<svg class="icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="30" cy="30" r="20" stroke="#4338ca" stroke-width="4" fill="#eef2ff"/><path d="M10 30h40M30 10c-6 5-9 12-9 20s3 15 9 20M30 10c6 5 9 12 9 20s-3 15-9 20" stroke="#4338ca" stroke-width="3"/><circle cx="47" cy="47" r="10" fill="#fff" stroke="#be123c" stroke-width="4"/><path d="M40 40l14 14" stroke="#be123c" stroke-width="4" stroke-linecap="round"/></svg>',
 }
 
 PAGES = {
@@ -52,6 +54,24 @@ PAGES = {
         "tips": ["Close this tab and open the link again from where you started.",
                  "If you were uploading a photo or file, try a smaller one.",
                  "If it keeps happening, contact the app or website that sent you here."],
+        "actions": [("/", "Go to the home page", ""), ("/#contact", "Contact us", "ghost")],
+    },
+    "401.html": {
+        "title": "Sign-in required", "code": "401", "icon": "lock",
+        "h1": "Please sign in to continue",
+        "lead": "This page is protected. Sign in with the username and password you were given.",
+        "tips": ["Press Try again to open the sign-in box again.",
+                 "Check that Caps Lock is off and there are no extra spaces.",
+                 "If you don't have a username and password, ask the team that sent you the link."],
+        "actions": [("", "Try again", ""), ("/", "Go to the home page", "ghost")],
+    },
+    "403.html": {
+        "title": "Not available in your location", "code": "403", "icon": "globe",
+        "h1": "This service isn't available here",
+        "lead": "This service is available in Sri Lanka only.",
+        "tips": ["If you are in Sri Lanka, turn off any VPN or proxy and open the link again.",
+                 "On a work or hotel network, try your mobile data instead.",
+                 "If you think this is a mistake, contact the app or website that sent you here."],
         "actions": [("/", "Go to the home page", ""), ("/#contact", "Contact us", "ghost")],
     },
     "50x.html": {
