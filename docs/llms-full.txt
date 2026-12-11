@@ -3297,6 +3297,7 @@ Other pages on this site call it "your account portal". It is the same portal.
 | Collecting ID cards, photos or PDFs | The [Document uploads manual](https://consent.ideamart.io/docs/manager-portal/document-uploads/) |
 | Sharing links and QR codes | [Links, QR codes and pre-filled links](https://consent.ideamart.io/docs/manager-portal/links-and-qr/) |
 | Looking after results | [Results and where the data goes](https://consent.ideamart.io/docs/manager-portal/results-and-data/) and [Activity and reports](https://consent.ideamart.io/docs/manager-portal/activity-and-reports/) |
+| On your phone | [Mobile view](https://consent.ideamart.io/docs/manager-portal/mobile-view/) |
 | The business owner | [Team, roles and approvals](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/) and [Billing](https://consent.ideamart.io/docs/manager-portal/billing/) |
 | A Form filler or Finance user | [What a Form filler or Finance user sees](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/#what-a-form-filler-or-finance-user-sees) |
 | A developer | The [Consent v2 developer documentation](https://consent.ideamart.io/docs/consent-v2/) |
@@ -3326,8 +3327,8 @@ The portal has three parts: the app bar at the top, the menu on the left, and th
 |---|---|
 | **Journeys** | **Applications** (all your journeys), **Journey map**, **Link pages** |
 | **Journey setup** | Appears once an app is chosen. The journey's settings in the order a customer meets them, from 1 to 7 (see below) |
-| **Activity & approvals** | **Transactions**, **OTP Txns**, **Payment Transactions**, **Approvals** |
-| **Subscriptions & billing** | **Subscriptions**, **Billing**, **Businesses & Users** |
+| **Activity & approvals** | **Transactions**, **OTP Txns**, **Payment Transactions**, **Inbox** (requests and approvals) |
+| **Subscriptions & billing** | **Subscriptions**, **Billing**, **Businesses & Users**, **Company browser** |
 | **Shared config** | **Branding & Themes**, **Media**, **Footers** |
 | **System** | **User Guide** (the short guide built into the portal) |
 
@@ -4630,6 +4631,54 @@ More for developers and finance teams: [Billing, limits and usage reports](https
 
 ---
 
+Source: https://consent.ideamart.io/docs/manager-portal/mobile-view/  
+Section: 4. Manager portal user guide
+
+# Mobile view
+The **Mobile view** is a phone-sized version of the portal for the things you do on the move: check activity, watch results arrive, make a pre-filled link, look up a customer and unsubscribe them, and manage your team. It uses the same account and the same permissions as the full portal. Nothing here lets you see more than the full portal does.
+
+Open it from the menu (**System, Mobile view**), or go straight to `/remote` on the portal address. Add it to your phone's home screen for one-tap access.
+
+## What you see depends on your role
+The bottom bar only shows the sections your role may use.
+
+| Section | What it does | Who has it |
+|---|---|---|
+| **Home** | Totals for the journey and shortcuts | Everyone |
+| **Activity** | Journeys customers started, with status filters and search. Tap one for its steps and answers | Owner, Manager, Finance |
+| **Results** | **Summary** charts, **Live** counter (refreshes every 3, 5 or 10 seconds), and **Answers** | Owner, Manager, Finance |
+| **Customers** | Find a customer by number, or list subscribers of a journey | Owner, Manager, Finance |
+| **Links** | Create, share, enable or disable pre-filled links, with a QR code | Owner, Manager, Form filler |
+| **Team** (from Home) | See your team. An owner can add or remove people | Everyone sees it; only an owner changes it |
+
+Pick the journey at the top. Everything below follows it.
+
+## Results
+**Summary** and **Live** show counts and bars for each question. **Answers** lists each response. Personal details (names, numbers, IDs) stay hidden until you tick **Show personal details**. Each time you show them, the portal records it in the audit log.
+
+## Create a pre-filled link
+1. Open **Links** and press **New pre-filled link**.
+2. Fill in the customer or application ID, a reference, and the customer's mobile number if the link should work only for that number.
+3. Fill in any values you want pre-filled. Tick **Customer can't change pre-filled values** or **Works once only** if you need them.
+4. Press **Create link**. Share it, copy it, or show the QR code.
+
+## Find a customer and unsubscribe them
+1. Open **Customers**. Type the customer's mobile number under **Find a number**, or use **Subscribers** to browse the journey's list.
+2. You only ever see customers of journeys that belong to your business. A journey that is not yours behaves as if it does not exist.
+3. Tap a customer to see the pack, the dates and the history.
+4. To end the consent, press **Unsubscribe this customer**, type the customer's **full number** to confirm, add a reason if you like, and press **Unsubscribe**.
+
+Things to know:
+
+- Only an **Owner** or **Manager** can unsubscribe. Finance can look but not change.
+- Typing the full number is required. If it does not match the customer, the portal refuses and nothing changes.
+- The customer is recorded as unsubscribed **by the service**, with your email as the actor.
+- Every search and every unsubscribe is written to the audit log with the number masked.
+- Searching is limited to 30 numbers a minute per person.
+
+
+---
+
 Source: https://consent.ideamart.io/docs/manager-portal/team-and-approvals/  
 Section: 4. Manager portal user guide
 
@@ -4700,7 +4749,7 @@ Some changes are checked before customers see them. Until then the page shows **
 | Pack changes and tier upgrades | IdeaBiz admin |
 | Some requests inside your business | The business owner |
 
-Open **Approvals** (Activity & approvals):
+Open **Inbox** (Activity & approvals), then the **Approvals** tab:
 
 - **My requests** lists what you asked for and the answers, with the reason when something was turned down.
 - **Waiting for you** (owners) lists requests from your business that the owner decides. Nobody can approve their own request.
@@ -4709,7 +4758,7 @@ An approval applies once: an approved image can be reused freely afterwards. If 
 
 ## Requests to and from the IdeaBiz team
 
-Open **Requests** (Activity & approvals). Only the **owners** of a business see its requests and answer them.
+Open **Inbox** (Activity & approvals), then the **Requests** tab. Only the **owners** of a business see its requests and answer them.
 
 - **Ask the team:** press **New request**, choose the business or one of its journeys, write a title and the message, and press **Send**.
 - **When the team asks you:** the request shows on your home page under **Requests for you**, and every message from the team comes by email to the business's owners.
@@ -4717,7 +4766,16 @@ Open **Requests** (Activity & approvals). Only the **owners** of a business see 
 - **Documents:** when the team asks for documents (for example business registration, trademark or diplomatic clearance), each one shows under **Documents** with an **Upload** button. Send a PDF, PNG, JPEG or WebP file of up to 10 MB. **Add another document** appears only when the team allows extra documents.
 - **Reply by:** the team may give a date to answer by. Answer before then.
 - **Sensitive documents:** some documents are kept only by the IdeaBiz team once they have looked at them. After that you see the document's name and size, marked **Kept by the IdeaBiz team**, but you can no longer open it.
+- **Files from the team:** the team may attach a file to a request for you, for example an agreement to sign. Open it under **Documents**.
 - A closed request can't be answered. Send a new one if you need anything else.
+
+## Company browser
+
+Open **Company browser** (Subscriptions & billing) to see one of your businesses in one place: its journeys, users, transactions, requests and files (your branding images, the files customers sent, and the documents on your requests).
+
+- **Browse** on a journey, or **N files** on a transaction, narrows the view to it. The business name at the top goes back.
+- **Open** or **Download** a file. A document the IdeaBiz team keeps shows as *Kept by the IdeaBiz team* and can't be opened.
+- The same view is on your business's page, on each journey's page and on each transaction report, narrowed to that business, journey or transaction.
 
 
 ---

@@ -70,6 +70,7 @@ Every page in full: https://consent.ideamart.io/docs/llms-full.txt
 - [Activity and reports](https://consent.ideamart.io/docs/manager-portal/activity-and-reports/): What your customers did: every journey, every code sent, every payment and every subscription.
 - [Payments and AI](https://consent.ideamart.io/docs/manager-portal/payments-and-ai/): Open Payment methods (Confirm / Subscribe stage), also called App payment config.
 - [Billing](https://consent.ideamart.io/docs/manager-portal/billing/): You see a business's billing only where your role allows it: Owner, Manager or Finance.
+- [Mobile view](https://consent.ideamart.io/docs/manager-portal/mobile-view/): The Mobile view is a phone-sized version of the portal for the things you do on the move: check activity, watch results arrive, make a pre-filled link, look up a customer and unsubscribe them, and manage your team.
 - [Team, roles and approvals](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/): Open Businesses & Users (Subscriptions & billing) to share apps with your team.
 - [Troubleshooting and help](https://consent.ideamart.io/docs/manager-portal/troubleshooting/): These pages come from the platform itself, before the portal loads.
 
