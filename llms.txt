@@ -5,7 +5,7 @@
 Page: https://consent.ideamart.io/  
 Provider: IdeaBiz, IdeaBiz is the digital enablement API platform by Dialog Axiata PLC.  
 Contact: support@ideabiz.lk, +94-767-222-161, Monday to Friday 08:30-17:00 Sri Lanka time  
-Documentation: https://consent.ideamart.io/docs/ (developer docs, manager portal and self-care user guides; as plain text: https://consent.ideamart.io/docs/llms.txt)  
+Documentation: https://docs.ideabiz.lk/consent/ (developer docs, manager portal and self-care user guides; as plain text: https://docs.ideabiz.lk/consent/llms.txt)  
 IdeaBiz platform docs: https://docs.ideabiz.lk/
 
 ## Why Consent v2
@@ -32,7 +32,7 @@ Using the Web Widget today? Consent v2 covers everything it does. Talk to us abo
 
 The whole mobile journey, configured, not coded. Build each journey in the portal with a setup wizard, then launch it when every check is green.
 
-Integration guide: https://consent.ideamart.io/docs/consent-v2/
+Integration guide: https://docs.ideabiz.lk/consent/consent-v2/
 
 - Journey types: Consent and subscription, one-time charge and payment, registration, lead capture, document collection (KYC), form-only and QR forms. Start from a template and pick the link word that fits: /v2/offer, /v2/join, /v2/register, /v2/qrform and more. A form-only journey can open and close at the times you set.
 - 19 custom field types: Text, long text, email, phone, number, date, website, dropdown, single choice, checkboxes, multi-select, photo, PDF, live camera, QR or barcode scan, location, link, signature and voice. Each one can be required, checked, translated and shown by rules.
@@ -166,7 +166,7 @@ Each journey has its own page with its link, QR and status, and the setup wizard
 
 Recognise the subscriber without asking. On mobile data, the network identifies the customer. No typing, no SMS, no prompt, and the whole redirect usually takes under a second.
 
-Integration guide: https://consent.ideamart.io/docs/msisdn-detect/
+Integration guide: https://docs.ideabiz.lk/consent/msisdn-detect/
 
 - Header enrichment: The network adds an encrypted subscriber header on mobile data. We decrypt it on our side and tie it to your session.
 - Private by default: You get a token for the number that is specific to your app. The raw number only by agreement.
@@ -204,7 +204,7 @@ Open on a Dialog phone with mobile data to see number detection. No charge is ma
 1. Access the APIs via IdeaBiz: Follow the IdeaBiz guide to add your application and its callback URL. (https://docs.ideabiz.lk/Getting_Started/Creating_Applications/)
 2. Subscribe to the APIs: Choose MSISDN Detect, Consent v2 or the CAMARA APIs you need, plus the lookup API, and get them approved. (https://docs.ideabiz.lk/Getting_Started/API_config/)
 3. Get an access token: Your backend gets an OAuth 2.0 token through IdeaBiz, and refreshes it, as the guide shows. (https://docs.ideabiz.lk/Getting_Started/Token_Manegment/)
-4. Connect your backend: We POST a notification when a journey ends, and your backend confirms the result with the lookup and status APIs. (https://consent.ideamart.io/docs/consent-v2/)
+4. Connect your backend: We POST a notification when a journey ends, and your backend confirms the result with the lookup and status APIs. (https://docs.ideabiz.lk/consent/consent-v2/)
 5. Set up your journey: Sign in to the Consent portal. Pick your app, choose a link name, and use the setup wizard to add detection, OTP, forms, consent, subscription and where results go. (https://consent.ideamart.io/manage)
 6. Test, then launch: Run the live connection test, try the journey on mobile data and on a computer, then press Launch. You can pause it any time. (https://docs.ideabiz.lk/Go_Live/GoLive/)
 

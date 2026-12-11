@@ -26,4 +26,4 @@ Disallow: /v2/pay/
 Disallow: /v2/offer/test-
 
 Sitemap: https://consent.ideamart.io/sitemap.xml
-Sitemap: https://consent.ideamart.io/docs/sitemap.xml
+Sitemap: https://docs.ideabiz.lk/consent/sitemap.xml

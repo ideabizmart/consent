@@ -74,7 +74,7 @@ rm -rf /var/www/msisdn-detect/docs && cp -r docs /var/www/msisdn-detect/docs
 
 ## Documentation
 
-`docs/` is the product documentation, served at <https://consent.ideamart.io/docs/>: the
+`docs/` is the product documentation, served at <https://docs.ideabiz.lk/consent/>: the
 Consent v2 and MSISDN Detect developer docs, the manager portal user guide and the self-care
 portal user guide, plus `llms.txt` and `llms-full.txt` for AI assistants. It is **generated**:
 the source is the docs site (`docs/site/` in the workspace, MkDocs). Never edit `docs/` here.
@@ -276,5 +276,5 @@ demo cards. Remove that note in `index.html` (`id="demo-note"`) once the gate is
 - Registration steps: <https://docs.ideabiz.lk/> (quick start) and Getting Started pages
 - CAMARA list: <https://docs.ideabiz.lk/APIs/Camara/>
 - Consent v2 and MSISDN Detect features and TMF formats:
-  <https://consent.ideamart.io/docs/consent-v2/>, <https://consent.ideamart.io/docs/msisdn-detect/>
+  <https://docs.ideabiz.lk/consent/consent-v2/>, <https://docs.ideabiz.lk/consent/msisdn-detect/>
 - Support phone, email and hours: <https://docs.ideabiz.lk/Support/Contact%20Us/>

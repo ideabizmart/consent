@@ -7,7 +7,7 @@ Contact: support@ideabiz.lk, +94 767 222 161, Monday to Friday 08:30-17:00 Sri L
 
 ---
 
-Source: https://consent.ideamart.io/docs/  
+Source: https://docs.ideabiz.lk/consent/  
 Section: Home
 
 # HE Platform Documentation
@@ -18,51 +18,51 @@ This site is for developers who integrate their web apps with the HE platform, f
 
 Identify a subscriber's mobile number when they visit your site over mobile data. You send the browser to the `/web/v1/authorize` entry point. The service detects the number and returns the result to your site, as a plain or tokenized MSISDN.
 
-- [Overview](https://consent.ideamart.io/docs/msisdn-detect/)
-- [How detection works](https://consent.ideamart.io/docs/msisdn-detect/how-it-works/)
-- [Entry point and request parameters](https://consent.ideamart.io/docs/msisdn-detect/authorize/)
-- [Response and MSISDN formats](https://consent.ideamart.io/docs/msisdn-detect/response-formats/)
-- [Customization](https://consent.ideamart.io/docs/msisdn-detect/customization-number-format/)
-- [Error codes](https://consent.ideamart.io/docs/msisdn-detect/error-codes/)
+- [Overview](https://docs.ideabiz.lk/consent/msisdn-detect/)
+- [How detection works](https://docs.ideabiz.lk/consent/msisdn-detect/how-it-works/)
+- [Entry point and request parameters](https://docs.ideabiz.lk/consent/msisdn-detect/authorize/)
+- [Response and MSISDN formats](https://docs.ideabiz.lk/consent/msisdn-detect/response-formats/)
+- [Customization](https://docs.ideabiz.lk/consent/msisdn-detect/customization-number-format/)
+- [Error codes](https://docs.ideabiz.lk/consent/msisdn-detect/error-codes/)
 
 ## 2. Consent v2
 
 A configurable consent journey for your app. Send users to the entry URL, they complete the steps you configured (verification, forms, subscription or payment), and they return to your site with the outcome. You are also notified server to server.
 
-- [Overview](https://consent.ideamart.io/docs/consent-v2/)
-- [How it works](https://consent.ideamart.io/docs/consent-v2/how-it-works/)
-- [Entry URL](https://consent.ideamart.io/docs/consent-v2/entry-url/)
-- [Notifications](https://consent.ideamart.io/docs/consent-v2/notifications/)
-- [Lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/)
-- [Customization](https://consent.ideamart.io/docs/consent-v2/customization/)
-- [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/)
+- [Overview](https://docs.ideabiz.lk/consent/consent-v2/)
+- [How it works](https://docs.ideabiz.lk/consent/consent-v2/how-it-works/)
+- [Entry URL](https://docs.ideabiz.lk/consent/consent-v2/entry-url/)
+- [Notifications](https://docs.ideabiz.lk/consent/consent-v2/notifications/)
+- [Lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/)
+- [Customization](https://docs.ideabiz.lk/consent/consent-v2/customization/)
+- [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/)
 
 ## 3. TM Forum (TMF)
 
-Both products have **TMF-ready** APIs next to the native format: TMF681 format with the TMF632 `IndividualIdentification` resource, and Consent v2 payments mapped to TMF676. See the [TMF reference](https://consent.ideamart.io/docs/tmf/) for which API follows which specification.
+Both products have **TMF-ready** APIs next to the native format: TMF681 format with the TMF632 `IndividualIdentification` resource, and Consent v2 payments mapped to TMF676. See the [TMF reference](https://docs.ideabiz.lk/consent/tmf/) for which API follows which specification.
 
 ## 4. Manager portal user guide
 
 For business teams. Build, launch and run your Consent v2 journeys in the Consent Manager at `https://consent.ideamart.io/v2/manage/`: forms, links and QR codes, branding, results, reports, billing and your team.
 
-- [Overview and sign-in](https://consent.ideamart.io/docs/manager-portal/)
-- [Create and launch a journey](https://consent.ideamart.io/docs/manager-portal/create-and-launch/)
-- [Journey settings, stage by stage](https://consent.ideamart.io/docs/manager-portal/journey-settings/)
-- [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/)
-- [Document uploads manual](https://consent.ideamart.io/docs/manager-portal/document-uploads/)
-- [Results and where the data goes](https://consent.ideamart.io/docs/manager-portal/results-and-data/)
-- [Billing](https://consent.ideamart.io/docs/manager-portal/billing/)
-- [Troubleshooting and help](https://consent.ideamart.io/docs/manager-portal/troubleshooting/)
+- [Overview and sign-in](https://docs.ideabiz.lk/consent/manager-portal/)
+- [Create and launch a journey](https://docs.ideabiz.lk/consent/manager-portal/create-and-launch/)
+- [Journey settings, stage by stage](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/)
+- [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/)
+- [Document uploads manual](https://docs.ideabiz.lk/consent/manager-portal/document-uploads/)
+- [Results and where the data goes](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/)
+- [Billing](https://docs.ideabiz.lk/consent/manager-portal/billing/)
+- [Troubleshooting and help](https://docs.ideabiz.lk/consent/manager-portal/troubleshooting/)
 
 ## 5. Self-care portal user guide
 
 For customers. See every consent and subscription on your numbers at `https://consent.ideamart.io/v2/selfcare/`, and withdraw or unsubscribe at any time.
 
-- [Overview](https://consent.ideamart.io/docs/selfcare/)
-- [Sign in](https://consent.ideamart.io/docs/selfcare/sign-in/)
-- [Your consents and subscriptions](https://consent.ideamart.io/docs/selfcare/consents/)
-- [Your profile, numbers and emails](https://consent.ideamart.io/docs/selfcare/profile/)
-- [Messages and help](https://consent.ideamart.io/docs/selfcare/troubleshooting/)
+- [Overview](https://docs.ideabiz.lk/consent/selfcare/)
+- [Sign in](https://docs.ideabiz.lk/consent/selfcare/sign-in/)
+- [Your consents and subscriptions](https://docs.ideabiz.lk/consent/selfcare/consents/)
+- [Your profile, numbers and emails](https://docs.ideabiz.lk/consent/selfcare/profile/)
+- [Messages and help](https://docs.ideabiz.lk/consent/selfcare/troubleshooting/)
 
 ## For AI assistants
 
@@ -70,15 +70,15 @@ The whole site is also published as plain text for AI assistants and support bot
 
 ## Where to start
 
-- Need only the subscriber's number? Start with [MSISDN Detect](https://consent.ideamart.io/docs/msisdn-detect/).
-- Need user consent, forms or subscription? Start with [Consent v2](https://consent.ideamart.io/docs/consent-v2/), then the [onboarding checklist](https://consent.ideamart.io/docs/consent-v2/onboarding-checklist/).
-- Setting up journeys in the portal? Start with the [manager portal user guide](https://consent.ideamart.io/docs/manager-portal/).
-- A customer who wants to stop a subscription? See the [self-care portal user guide](https://consent.ideamart.io/docs/selfcare/).
+- Need only the subscriber's number? Start with [MSISDN Detect](https://docs.ideabiz.lk/consent/msisdn-detect/).
+- Need user consent, forms or subscription? Start with [Consent v2](https://docs.ideabiz.lk/consent/consent-v2/), then the [onboarding checklist](https://docs.ideabiz.lk/consent/consent-v2/onboarding-checklist/).
+- Setting up journeys in the portal? Start with the [manager portal user guide](https://docs.ideabiz.lk/consent/manager-portal/).
+- A customer who wants to stop a subscription? See the [self-care portal user guide](https://docs.ideabiz.lk/consent/selfcare/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/  
 Section: 1. MSISDN Detect
 
 # MSISDN Detect — Overview
@@ -111,7 +111,7 @@ Three things to hold onto:
 
 1. **The redirect is a hint.** It tells you the outcome, but it travels through the browser. Do not deliver value based on it alone.
 2. **The status API is the truth.** Confirm server-side with the `unique_ref` before you act on a number.
-3. **You never receive the raw number by default.** The value you get back is a token specific to your application (see [Response and MSISDN formats](https://consent.ideamart.io/docs/msisdn-detect/response-formats/)).
+3. **You never receive the raw number by default.** The value you get back is a token specific to your application (see [Response and MSISDN formats](https://docs.ideabiz.lk/consent/msisdn-detect/response-formats/)).
 
 ## What you need before you start
 
@@ -120,12 +120,12 @@ Three things to hold onto:
 | `client_id` | Issued to you during onboarding. Identifies your app on the web endpoints. |
 | An application on IdeaBiz API Manager | Used to obtain the Bearer access token for the status API. |
 | One or more redirect (callback) URLs | You provide these during onboarding. We only redirect to registered URLs. |
-| Referral domain(s) | Optional. See [Referral URL allowlisting](https://consent.ideamart.io/docs/msisdn-detect/customization-referral-allowlist/). |
-| Number format | Chosen during onboarding. See [Number format choice](https://consent.ideamart.io/docs/msisdn-detect/customization-number-format/). |
+| Referral domain(s) | Optional. See [Referral URL allowlisting](https://docs.ideabiz.lk/consent/msisdn-detect/customization-referral-allowlist/). |
+| Number format | Chosen during onboarding. See [Number format choice](https://docs.ideabiz.lk/consent/msisdn-detect/customization-number-format/). |
 
 ## Good to know
 
-- Detection by network header works on **mobile data only**. A customer on WiFi is usually reported as `NOT_DETECTED` unless a return-visit method is enabled for your app. See [Detection methods](https://consent.ideamart.io/docs/msisdn-detect/customization-detection-methods/).
+- Detection by network header works on **mobile data only**. A customer on WiFi is usually reported as `NOT_DETECTED` unless a return-visit method is enabled for your app. See [Detection methods](https://docs.ideabiz.lk/consent/msisdn-detect/customization-detection-methods/).
 - The whole redirect chain normally completes in well under a second. The customer sees your page load, nothing in between.
 - The `ref` you send is for your own tracking. We return it unchanged.
 - Always handle both `DETECTED` and `NOT_DETECTED`. The redirect happens either way.
@@ -140,17 +140,17 @@ Three things to hold onto:
 
 ## Where to go next
 
-- [How detection works](https://consent.ideamart.io/docs/msisdn-detect/how-it-works/)
-- [Entry point and request parameters](https://consent.ideamart.io/docs/msisdn-detect/authorize/)
-- [Response and MSISDN formats (ATEL/STEL/ETEL)](https://consent.ideamart.io/docs/msisdn-detect/response-formats/)
-- [Notifications and callbacks](https://consent.ideamart.io/docs/msisdn-detect/notifications/)
-- [Error codes](https://consent.ideamart.io/docs/msisdn-detect/error-codes/)
-- Customization: [number format](https://consent.ideamart.io/docs/msisdn-detect/customization-number-format/), [detection methods](https://consent.ideamart.io/docs/msisdn-detect/customization-detection-methods/), [referral allowlist](https://consent.ideamart.io/docs/msisdn-detect/customization-referral-allowlist/), [other behavior](https://consent.ideamart.io/docs/msisdn-detect/customization-other/)
+- [How detection works](https://docs.ideabiz.lk/consent/msisdn-detect/how-it-works/)
+- [Entry point and request parameters](https://docs.ideabiz.lk/consent/msisdn-detect/authorize/)
+- [Response and MSISDN formats (ATEL/STEL/ETEL)](https://docs.ideabiz.lk/consent/msisdn-detect/response-formats/)
+- [Notifications and callbacks](https://docs.ideabiz.lk/consent/msisdn-detect/notifications/)
+- [Error codes](https://docs.ideabiz.lk/consent/msisdn-detect/error-codes/)
+- Customization: [number format](https://docs.ideabiz.lk/consent/msisdn-detect/customization-number-format/), [detection methods](https://docs.ideabiz.lk/consent/msisdn-detect/customization-detection-methods/), [referral allowlist](https://docs.ideabiz.lk/consent/msisdn-detect/customization-referral-allowlist/), [other behavior](https://docs.ideabiz.lk/consent/msisdn-detect/customization-other/)
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/how-it-works/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/how-it-works/  
 Section: 1. MSISDN Detect
 
 # How detection works
@@ -196,15 +196,15 @@ For the default configuration, the customer sees no page of ours at any point. E
 |--------------------------|---------|
 | `DETECTED` | A number was found. Fetch it with the status API. |
 | `NOT_DETECTED` | No number could be found, for example the customer is on WiFi or the network did not add the header. |
-| `INVALID_STATE` | The link was opened out of order or replayed. See [Error codes](https://consent.ideamart.io/docs/msisdn-detect/error-codes/). |
+| `INVALID_STATE` | The link was opened out of order or replayed. See [Error codes](https://docs.ideabiz.lk/consent/msisdn-detect/error-codes/). |
 
 ## Fallbacks for customers not on mobile data
 
-Network header detection only works on mobile data. Your application can be configured with additional methods so that returning customers on WiFi, or customers whose first attempt did not carry a header, can still be recognized. These add a short page to the flow (a brief "Detecting…" screen you can brand). The options are described in [Detection methods](https://consent.ideamart.io/docs/msisdn-detect/customization-detection-methods/).
+Network header detection only works on mobile data. Your application can be configured with additional methods so that returning customers on WiFi, or customers whose first attempt did not carry a header, can still be recognized. These add a short page to the flow (a brief "Detecting…" screen you can brand). The options are described in [Detection methods](https://docs.ideabiz.lk/consent/msisdn-detect/customization-detection-methods/).
 
 ## Link previews and crawlers
 
-If a non-browser agent opens your authorize URL, for example a chat app generating a link preview or a web crawler, the redirect chain is meaningless for it. By default these requests receive a simple preview page instead of entering the flow. See [Other configurable behavior](https://consent.ideamart.io/docs/msisdn-detect/customization-other/).
+If a non-browser agent opens your authorize URL, for example a chat app generating a link preview or a web crawler, the redirect chain is meaningless for it. By default these requests receive a simple preview page instead of entering the flow. See [Other configurable behavior](https://docs.ideabiz.lk/consent/msisdn-detect/customization-other/).
 
 ## Single-use references
 
@@ -217,7 +217,7 @@ Applications that also use the Consent v2 journeys are handed on to that journey
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/authorize/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/authorize/  
 Section: 1. MSISDN Detect
 
 # Entry point and request parameters
@@ -241,7 +241,7 @@ No access token is needed on this endpoint. Your app is identified by `client_id
 |-----------|----------|-------------|
 | `client_id` | Yes | The identifier issued to you at onboarding. |
 | `ref` | Yes | Your own campaign or session reference. Returned unchanged on the redirect back to you. |
-| `protocol` | No | `http` or `https`. Overrides the protocol of the detection hop. Only honored if your app is set up to allow it; otherwise ignored. See [Other configurable behavior](https://consent.ideamart.io/docs/msisdn-detect/customization-other/). |
+| `protocol` | No | `http` or `https`. Overrides the protocol of the detection hop. Only honored if your app is set up to allow it; otherwise ignored. See [Other configurable behavior](https://docs.ideabiz.lk/consent/msisdn-detect/customization-other/). |
 | `service_code` | No | A code identifying the service on your platform. Maximum 64 characters. Returned on the redirect, the result and the notification. |
 | `service_name` | No | A name for the service on your platform. Maximum 64 characters. Returned like `service_code`. |
 | `p_<key>` | No | Custom parameters. Up to **5** query parameters whose names start with `p_`, for example `p_region=LK&p_tier=gold`. Each value is limited to 100 characters; longer values are truncated. Returned on the redirect (as `p_<key>`), the result and the notification. |
@@ -301,7 +301,7 @@ GET https://ideabiz.lk/apicall/msisdndetect/v1/api/tmf/v1/status?ref={unique_ref
 |--------|----------|-------------|
 | `Authorization` | Yes | `Bearer {access_token}`, obtained for your application from IdeaBiz API Manager. |
 
-Your token identifies your application, and you can only look up transactions that belong to it. Response bodies are described in [Response and MSISDN formats](https://consent.ideamart.io/docs/msisdn-detect/response-formats/).
+Your token identifies your application, and you can only look up transactions that belong to it. Response bodies are described in [Response and MSISDN formats](https://docs.ideabiz.lk/consent/msisdn-detect/response-formats/).
 
 ## Security validation (optional)
 
@@ -383,14 +383,14 @@ if ($status === 'DETECTED') {
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/response-formats/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/response-formats/  
 Section: 1. MSISDN Detect
 
 # Response and MSISDN formats (ATEL/STEL/ETEL)
 
 ## Status API responses
 
-Call the status API with the `unique_ref` from your callback (see [Entry point and request parameters](https://consent.ideamart.io/docs/msisdn-detect/authorize/)). Two response formats are published. Both carry the same information.
+Call the status API with the `unique_ref` from your callback (see [Entry point and request parameters](https://docs.ideabiz.lk/consent/msisdn-detect/authorize/)). Two response formats are published. Both carry the same information.
 
 ### IdeaBiz format
 
@@ -425,7 +425,7 @@ Not detected:
 
 | Field | Description |
 |-------|-------------|
-| `statusCode` | `S1000` detected, `S1001` not detected. Security-validation codes (`S1002`, `S1003`, `E1005`) are covered in [Error codes](https://consent.ideamart.io/docs/msisdn-detect/error-codes/). |
+| `statusCode` | `S1000` detected, `S1001` not detected. Security-validation codes (`S1002`, `S1003`, `E1005`) are covered in [Error codes](https://docs.ideabiz.lk/consent/msisdn-detect/error-codes/). |
 | `msisdn.value` | The tokenized number, in the format chosen for your app. Store and compare this value. |
 | `msisdn.mask` | A masked form of the number, safe to show to the customer, for example `9477*****61`. |
 | `msisdn.format` | The format of `value`: `ATEL`, `STEL` or `ETEL`. |
@@ -439,7 +439,7 @@ The response may also include the subscriber's mobile operator name. Treat any f
 ### TMF681 format
 
 !!! success "TMF-ready"
-    **TMF681** format. The body is the `IndividualIdentification` resource of **TMF632** Party Management. See the [TMF reference](https://consent.ideamart.io/docs/tmf/).
+    **TMF681** format. The body is the `IndividualIdentification` resource of **TMF632** Party Management. See the [TMF reference](https://docs.ideabiz.lk/consent/tmf/).
 
 Detected:
 
@@ -494,7 +494,7 @@ Your application receives the number in **one** format, chosen at onboarding. Th
 - Show the customer the `mask` value if you need to confirm "your number is 9477*****61".
 - Store tokens with the same care as any customer identifier.
 
-To change format, see [Number format choice](https://consent.ideamart.io/docs/msisdn-detect/customization-number-format/).
+To change format, see [Number format choice](https://docs.ideabiz.lk/consent/msisdn-detect/customization-number-format/).
 
 ## Optional extra data
 
@@ -503,7 +503,7 @@ The platform has settings that can add precheck or subscription status to the re
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/customization-number-format/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/customization-number-format/  
 Section: 1. MSISDN Detect
 
 # Number format choice
@@ -518,7 +518,7 @@ The format of the number you receive is set per application. You choose it when 
 | `STEL` | Yes | One service | Several services under one vendor that must not be linkable to each other. |
 | `ETEL` | Not usable as a key | Platform only | You will hand the value back to the platform later and do not need to read it. |
 
-Examples and semantics are in [Response and MSISDN formats](https://consent.ideamart.io/docs/msisdn-detect/response-formats/).
+Examples and semantics are in [Response and MSISDN formats](https://docs.ideabiz.lk/consent/msisdn-detect/response-formats/).
 
 ## Choosing
 
@@ -545,7 +545,7 @@ You cannot change the format per request. To change it, contact your account man
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/customization-detection-methods/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/customization-detection-methods/  
 Section: 1. MSISDN Detect
 
 # Detection methods
@@ -595,7 +595,7 @@ Two further methods exist for network-based resolution, including for customers 
 | Recognize returning customers on WiFi without showing a page | `HE,COOKIE` |
 | Maximum coverage for returning customers | `HE,COOKIE,LOCALSTORAGE` |
 
-If you enable `COOKIE` or `LOCALSTORAGE`, the "Detecting…" page appears in the flow. You can brand it. See [Other configurable behavior](https://consent.ideamart.io/docs/msisdn-detect/customization-other/).
+If you enable `COOKIE` or `LOCALSTORAGE`, the "Detecting…" page appears in the flow. You can brand it. See [Other configurable behavior](https://docs.ideabiz.lk/consent/msisdn-detect/customization-other/).
 
 !!! note "Privacy"
     Remembering a detection in the browser is your decision to enable. Consider whether your own privacy notice covers it.
@@ -603,7 +603,7 @@ If you enable `COOKIE` or `LOCALSTORAGE`, the "Detecting…" page appears in the
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/customization-referral-allowlist/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/customization-referral-allowlist/  
 Section: 1. MSISDN Detect
 
 # Referral URL allowlisting
@@ -647,12 +647,12 @@ Contact your account manager to add or remove domains. Do this before launching 
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/customization-other/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/customization-other/  
 Section: 1. MSISDN Detect
 
 # Other configurable behavior
 
-Besides [number format](https://consent.ideamart.io/docs/msisdn-detect/customization-number-format/), [detection methods](https://consent.ideamart.io/docs/msisdn-detect/customization-detection-methods/) and the [referral allowlist](https://consent.ideamart.io/docs/msisdn-detect/customization-referral-allowlist/), these settings are available per application. All of them are set by us during onboarding or on request. Contact your account manager to change any of them.
+Besides [number format](https://docs.ideabiz.lk/consent/msisdn-detect/customization-number-format/), [detection methods](https://docs.ideabiz.lk/consent/msisdn-detect/customization-detection-methods/) and the [referral allowlist](https://docs.ideabiz.lk/consent/msisdn-detect/customization-referral-allowlist/), these settings are available per application. All of them are set by us during onboarding or on request. Contact your account manager to change any of them.
 
 ## Callback URLs
 
@@ -660,7 +660,7 @@ One or more URLs the customer is returned to after detection. Register every URL
 
 ## Parameter passthrough
 
-Off by default. When on, any extra query parameters on the authorize URL are appended to your callback URL. Without it, only the parameters listed in [Entry point and request parameters](https://consent.ideamart.io/docs/msisdn-detect/authorize/) are returned.
+Off by default. When on, any extra query parameters on the authorize URL are appended to your callback URL. Without it, only the parameters listed in [Entry point and request parameters](https://docs.ideabiz.lk/consent/msisdn-detect/authorize/) are returned.
 
 ## Custom parameters and service identity
 
@@ -668,7 +668,7 @@ You can send `service_code`, `service_name` and up to five `p_<key>` parameters 
 
 ## Server notification URL
 
-An endpoint of yours that receives a server-to-server POST when detection completes. See [Notifications and callbacks](https://consent.ideamart.io/docs/msisdn-detect/notifications/).
+An endpoint of yours that receives a server-to-server POST when detection completes. See [Notifications and callbacks](https://docs.ideabiz.lk/consent/msisdn-detect/notifications/).
 
 ## Detection page branding
 
@@ -745,7 +745,7 @@ When a customer reopens or bookmarks an intermediate link, the platform treats i
 
 ## Security validation
 
-Optional integration with an anti-fraud provider. Available providers, and what each requires, are confirmed during onboarding. Request parameters and results are in [Entry point and request parameters](https://consent.ideamart.io/docs/msisdn-detect/authorize/) and [Error codes](https://consent.ideamart.io/docs/msisdn-detect/error-codes/).
+Optional integration with an anti-fraud provider. Available providers, and what each requires, are confirmed during onboarding. Request parameters and results are in [Entry point and request parameters](https://docs.ideabiz.lk/consent/msisdn-detect/authorize/) and [Error codes](https://docs.ideabiz.lk/consent/msisdn-detect/error-codes/).
 
 ## Flow type
 
@@ -762,7 +762,7 @@ For development, your app can be set to return the result as a JSON page instead
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/notifications/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/notifications/  
 Section: 1. MSISDN Detect
 
 # Notifications and callbacks
@@ -777,7 +777,7 @@ You can learn the outcome of a detection through three channels. Use more than o
 
 ## Redirect callback
 
-See [Entry point and request parameters](https://consent.ideamart.io/docs/msisdn-detect/authorize/#what-comes-back) for the parameters. The redirect can be lost if the customer closes the tab, so do not depend on it alone.
+See [Entry point and request parameters](https://docs.ideabiz.lk/consent/msisdn-detect/authorize/#what-comes-back) for the parameters. The redirect can be lost if the customer closes the tab, so do not depend on it alone.
 
 ## Server notification
 
@@ -838,7 +838,7 @@ If your application is also configured for the Consent v2 journey, the detection
 
 ---
 
-Source: https://consent.ideamart.io/docs/msisdn-detect/error-codes/  
+Source: https://docs.ideabiz.lk/consent/msisdn-detect/error-codes/  
 Section: 1. MSISDN Detect
 
 # Error codes
@@ -853,7 +853,7 @@ Errors appear in three places: the browser (while the customer is in the flow), 
 | 403 | `client_id` is not valid, not registered or inactive | "The provided client_id is not valid or not registered." | Check the value. Contact your account manager if the app should be active. |
 | 500 | Internal error | "Unable to continue the detection flow." | Retry. If it persists, report it with the time and your `ref`. |
 
-If your app has a referral allowlist, a request from an unlisted site is also rejected. See [Referral URL allowlisting](https://consent.ideamart.io/docs/msisdn-detect/customization-referral-allowlist/).
+If your app has a referral allowlist, a request from an unlisted site is also rejected. See [Referral URL allowlisting](https://docs.ideabiz.lk/consent/msisdn-detect/customization-referral-allowlist/).
 
 ## Errors later in the flow
 
@@ -938,7 +938,7 @@ Security results in TMF appear as `verificationResult` plus a `code` and a `secu
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/  
 Section: 2. Consent v2
 
 # Consent v2 — Overview
@@ -978,22 +978,22 @@ Steps that your app does not need are skipped. You choose the combination during
 | A notification endpoint | Optional but recommended. You choose the format and the authentication. |
 | An application on the IdeaBiz API Gateway | Used to get the Bearer token for the lookup API. |
 
-The full list is in the [onboarding checklist](https://consent.ideamart.io/docs/consent-v2/onboarding-checklist/).
+The full list is in the [onboarding checklist](https://docs.ideabiz.lk/consent/consent-v2/onboarding-checklist/).
 
 ## Where to go next
 
-- [How it works](https://consent.ideamart.io/docs/consent-v2/how-it-works/): the model behind a journey.
-- [Entry URL](https://consent.ideamart.io/docs/consent-v2/entry-url/) and [Request parameters](https://consent.ideamart.io/docs/consent-v2/request-parameters/): how to start a journey.
-- [OAuth2 integration](https://consent.ideamart.io/docs/consent-v2/oauth2/): use a standard OAuth2 client library.
-- [Return to your site](https://consent.ideamart.io/docs/consent-v2/return-to-your-site/), [Notifications](https://consent.ideamart.io/docs/consent-v2/notifications/) and [Lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/): how you learn the result.
-- [Code examples](https://consent.ideamart.io/docs/consent-v2/code-examples/): PHP, Node.js and Python.
-- [Customization](https://consent.ideamart.io/docs/consent-v2/customization/): change the flow to fit your service.
-- [Troubleshooting](https://consent.ideamart.io/docs/consent-v2/troubleshooting/) and [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/).
+- [How it works](https://docs.ideabiz.lk/consent/consent-v2/how-it-works/): the model behind a journey.
+- [Entry URL](https://docs.ideabiz.lk/consent/consent-v2/entry-url/) and [Request parameters](https://docs.ideabiz.lk/consent/consent-v2/request-parameters/): how to start a journey.
+- [OAuth2 integration](https://docs.ideabiz.lk/consent/consent-v2/oauth2/): use a standard OAuth2 client library.
+- [Return to your site](https://docs.ideabiz.lk/consent/consent-v2/return-to-your-site/), [Notifications](https://docs.ideabiz.lk/consent/consent-v2/notifications/) and [Lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/): how you learn the result.
+- [Code examples](https://docs.ideabiz.lk/consent/consent-v2/code-examples/): PHP, Node.js and Python.
+- [Customization](https://docs.ideabiz.lk/consent/consent-v2/customization/): change the flow to fit your service.
+- [Troubleshooting](https://docs.ideabiz.lk/consent/consent-v2/troubleshooting/) and [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/how-it-works/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/how-it-works/  
 Section: 2. Consent v2
 
 # How it works
@@ -1030,7 +1030,7 @@ When a customer starts, we build the list of steps for that journey from your ap
 | Step | Included when |
 |------|---------------|
 | Security check | A fraud-prevention vendor is assigned to your app. |
-| Number detection | The mobile number is Required for your app ([Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/)), or Optional with the number pre-filled or "go straight on without a number", and you did not supply a verified one. |
+| Number detection | The mobile number is Required for your app ([Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/)), or Optional with the number pre-filled or "go straight on without a number", and you did not supply a verified one. |
 | Manual number entry | Detection failed, or your app always asks for the number plus an OTP. Has "Continue without a number" when the number is optional. |
 | OTP | A typed number (a detected number needs no PIN). |
 | Phone handoff (QR) | Your app requires mobile data and the customer opened the link on a desktop. |
@@ -1041,7 +1041,7 @@ When a customer starts, we build the list of steps for that journey from your ap
 | Payment | The action needs a payment method beyond operator billing. |
 | Outcome | Always. |
 
-Steps cannot be skipped or replayed by editing the page. If a customer reaches a step out of order, the journey ends safely (see [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/), `E1005` and `E1006`).
+Steps cannot be skipped or replayed by editing the page. If a customer reaches a step out of order, the journey ends safely (see [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/), `E1005` and `E1006`).
 
 ## Features are switched on per app
 
@@ -1063,16 +1063,16 @@ This is why you can pass `theme_id` or `banner_id` in a link, yet cannot select 
 
 ## Journeys, slugs and your core app
 
-A **journey** has its own slug, its own look (theme and banner), and its own consent configuration. One vendor account can run several journeys that share the same underlying registration. See [Shared core app and multiple journeys](https://consent.ideamart.io/docs/consent-v2/customization/shared-core-journeys/).
+A **journey** has its own slug, its own look (theme and banner), and its own consent configuration. One vendor account can run several journeys that share the same underlying registration. See [Shared core app and multiple journeys](https://docs.ideabiz.lk/consent/consent-v2/customization/shared-core-journeys/).
 
 ## Languages
 
-The page language is chosen from, in order of priority: the customer's choice on the page's language switcher, then your `lang` parameter or the customer's remembered preference, then your app default, then English. See [Languages](https://consent.ideamart.io/docs/consent-v2/customization/languages/).
+The page language is chosen from, in order of priority: the customer's choice on the page's language switcher, then your `lang` parameter or the customer's remembered preference, then your app default, then English. See [Languages](https://docs.ideabiz.lk/consent/consent-v2/customization/languages/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/entry-url/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/entry-url/  
 Section: 2. Consent v2
 
 # Entry URL
@@ -1102,29 +1102,29 @@ GET https://consent.ideamart.io/v2/offer/{slug}
 `offer` is the default. Your app can be given another word (`consent`, `accept`, `start`, `join`, `form`, `qrform` or `register`), so the same journey opens at `https://consent.ideamart.io/v2/consent/{slug}`. It only changes the address. The page behaves as the app's settings say, variants and link codes work the same way (`/v2/consent/{slug}/{variant}`), and `/v2/offer/{slug}` keeps working. Any other word in place of `offer` returns "not found". The links the platform gives you (the token API, the pre-filled link API, short links) use the app's word.
 ## 2. Variant sub-URLs
 
-A variant is a second path segment that arrives with choices already made, for example `https://consent.ideamart.io/v2/offer/summer-promo/sports-pack` with the SPORTS pack preselected. What a variant can preset, and when to use one instead of `?pack=` or `?amount=`: [Variants](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/#variants).
+A variant is a second path segment that arrives with choices already made, for example `https://consent.ideamart.io/v2/offer/summer-promo/sports-pack` with the SPORTS pack preselected. What a variant can preset, and when to use one instead of `?pack=` or `?amount=`: [Variants](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/#variants).
 
 ## 3. OAuth2
 
-See [OAuth2 integration](https://consent.ideamart.io/docs/consent-v2/oauth2/).
+See [OAuth2 integration](https://docs.ideabiz.lk/consent/consent-v2/oauth2/).
 
 ## 4. Existing MSISDN Detect link
 
-If you already integrate MSISDN Detect and Consent v2 is switched on for your app, your existing `/web/v1/authorize?client_id=…` link keeps working: it redirects into the Consent v2 journey automatically. With several journeys on one `client_id`, read [The automatic MSISDN Detect handoff](https://consent.ideamart.io/docs/consent-v2/customization/shared-core-journeys/#the-automatic-msisdn-detect-handoff) first.
+If you already integrate MSISDN Detect and Consent v2 is switched on for your app, your existing `/web/v1/authorize?client_id=…` link keeps working: it redirects into the Consent v2 journey automatically. With several journeys on one `client_id`, read [The automatic MSISDN Detect handoff](https://docs.ideabiz.lk/consent/consent-v2/customization/shared-core-journeys/#the-automatic-msisdn-detect-handoff) first.
 
 ## 5. Pre-filled links
 
-Create one link per customer from your own system. A link carries the customer's details, whether they may edit them, an expiry, how many times it may be submitted, and optionally what to offer. The URL itself holds only an opaque code. See [Variants and pre-filled links](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/) for the request, the response and the 8-digit access code.
+Create one link per customer from your own system. A link carries the customer's details, whether they may edit them, an expiry, how many times it may be submitted, and optionally what to offer. The URL itself holds only an opaque code. See [Variants and pre-filled links](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/) for the request, the response and the 8-digit access code.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/request-parameters/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/request-parameters/  
 Section: 2. Consent v2
 
 # Request parameters
 
-Add these to your [offer URL](https://consent.ideamart.io/docs/consent-v2/entry-url/). Anything not listed here is passed through (see the last row).
+Add these to your [offer URL](https://docs.ideabiz.lk/consent/consent-v2/entry-url/). Anything not listed here is passed through (see the last row).
 
 | Parameter | Required | Description |
 |-----------|----------|-------------|
@@ -1134,7 +1134,7 @@ Add these to your [offer URL](https://consent.ideamart.io/docs/consent-v2/entry-
 | `banner_id` | No | Selects one of your **approved** banners. Ignored if unknown or unapproved. |
 | `amount` | Conditional | One-time charge amount. Only honoured when your app allows a vendor-supplied amount, and always limited to the minimum and maximum configured for your app. |
 | `pack` | No | Comma-separated subscription pack codes to pre-select, for example `pack=SPORTS,MUSIC`. Only packs marked as selectable by URL are applied. |
-| `sso` | No | Send the customer straight to a sign-in provider: `google`, `microsoft`, or a third-party provider's code such as `x12`. Ignored unless that provider is approved for your app. The customer can still continue without signing in. See [Sign-in providers](https://consent.ideamart.io/docs/consent-v2/customization/sign-in-providers/). |
+| `sso` | No | Send the customer straight to a sign-in provider: `google`, `microsoft`, or a third-party provider's code such as `x12`. Ignored unless that provider is approved for your app. The customer can still continue without signing in. See [Sign-in providers](https://docs.ideabiz.lk/consent/consent-v2/customization/sign-in-providers/). |
 | `security_ref` | Conditional | Reference from your anti-fraud vendor, when your app is configured to require one. |
 | `security_vendor` | Conditional | Vendor name, for example `evina`. |
 | *(any other)* | No | Extra parameters are echoed back to you (see below). |
@@ -1151,7 +1151,7 @@ https://consent.ideamart.io/v2/offer/summer-promo
 
 ## Extra parameters
 
-Any other query parameters on your entry URL, such as `utm_source`, are carried through the journey. You get them back on the return redirect and in the `passthrough` object of the [native notification](https://consent.ideamart.io/docs/consent-v2/notifications/).
+Any other query parameters on your entry URL, such as `utm_source`, are carried through the journey. You get them back on the return redirect and in the `passthrough` object of the [native notification](https://docs.ideabiz.lk/consent/consent-v2/notifications/).
 
 ## Language behaviour
 
@@ -1159,7 +1159,7 @@ Your `lang` tag overrides the app default. It does **not** override a choice the
 
 When a customer explicitly picks a language, we remember it against their number for future journeys. Whether your `lang` tag or that remembered preference takes precedence is a per-app setting, because the right answer differs between campaign traffic and service portals. Ask during onboarding which you want. Your `lang` tag never overwrites a customer's remembered preference.
 
-More detail is in [Languages](https://consent.ideamart.io/docs/consent-v2/customization/languages/).
+More detail is in [Languages](https://docs.ideabiz.lk/consent/consent-v2/customization/languages/).
 
 ## Parameters are checked on our side
 
@@ -1168,7 +1168,7 @@ Values you pass are only ever applied within what your app permits. An out-of-ra
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/oauth2/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/oauth2/  
 Section: 2. Consent v2
 
 # OAuth2 integration
@@ -1255,7 +1255,7 @@ GET https://consent.ideamart.io/v2/userinfo
 Authorization: Bearer {access_token}
 ```
 
-This returns the same body as the [native notification](https://consent.ideamart.io/docs/consent-v2/notifications/#native-notification-format), so one parser serves the notification, `userinfo` and the [lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/).
+This returns the same body as the [native notification](https://docs.ideabiz.lk/consent/consent-v2/notifications/#native-notification-format), so one parser serves the notification, `userinfo` and the [lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/).
 
 ## Two things to be clear about
 
@@ -1267,12 +1267,12 @@ This returns the same body as the [native notification](https://consent.ideamart
 
 ## OAuth2 errors
 
-Every error identifier is listed in [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/#oauth2-errors).
+Every error identifier is listed in [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/#oauth2-errors).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/return-to-your-site/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/return-to-your-site/  
 Section: 2. Consent v2
 
 # Return to your site
@@ -1294,11 +1294,11 @@ When the journey ends, the customer is redirected to your registered callback UR
 | `ext_ref` | Our journey reference, `EXT-{uuid}`. Use this for lookup. |
 | `status` | Overall outcome. |
 | `action_status` | What actually happened. |
-| `code` | Status code. See [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/). |
+| `code` | Status code. See [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/). |
 
 Any extra parameters you sent on the entry URL are echoed back as well.
 
-Every [`status` value](https://consent.ideamart.io/docs/consent-v2/error-codes/#status-values) and [`action_status` value](https://consent.ideamart.io/docs/consent-v2/error-codes/#action_status-values) is listed on the Error codes page. The redirect always happens, whatever the outcome. Check `status` before acting.
+Every [`status` value](https://docs.ideabiz.lk/consent/consent-v2/error-codes/#status-values) and [`action_status` value](https://docs.ideabiz.lk/consent/consent-v2/error-codes/#action_status-values) is listed on the Error codes page. The redirect always happens, whatever the outcome. Check `status` before acting.
 
 ## What to do for each code
 
@@ -1320,14 +1320,14 @@ Every [`status` value](https://consent.ideamart.io/docs/consent-v2/error-codes/#
 | `E5023` | `FAILED` | `NONE` | Payment or QR session expired. |
 
 !!! warning
-    The redirect is a hint. Confirm with the [lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/) before delivering anything of value.
+    The redirect is a hint. Confirm with the [lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/) before delivering anything of value.
 
-For OAuth2 entries the redirect carries `code` and `state` instead, and failures arrive as standard OAuth2 `error` parameters. See [OAuth2 integration](https://consent.ideamart.io/docs/consent-v2/oauth2/).
+For OAuth2 entries the redirect carries `code` and `state` instead, and failures arrive as standard OAuth2 `error` parameters. See [OAuth2 integration](https://docs.ideabiz.lk/consent/consent-v2/oauth2/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/notifications/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/notifications/  
 Section: 2. Consent v2
 
 # Notifications (Native and TMF)
@@ -1344,7 +1344,7 @@ When the journey reaches a terminal state, we POST the collected data to the end
 | Expected response | Any `2xx`. Anything else is retried. |
 | Target URL | Must be HTTPS. |
 
-If delivery fails after all retries, nothing is lost. The journey stays retrievable through the [lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/), which is the authoritative interface.
+If delivery fails after all retries, nothing is lost. The journey stays retrievable through the [lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/), which is the authoritative interface.
 
 ## HMAC verification
 
@@ -1354,7 +1354,7 @@ If you choose HMAC, we send a hex-encoded SHA-256 HMAC of the **raw request body
 X-Signature: 4f8a2c...  = HMAC_SHA256(shared_secret, raw_body)
 ```
 
-Compute it over the raw bytes before any JSON parsing, and compare using a constant-time comparison. See [Code examples](https://consent.ideamart.io/docs/consent-v2/code-examples/).
+Compute it over the raw bytes before any JSON parsing, and compare using a constant-time comparison. See [Code examples](https://docs.ideabiz.lk/consent/consent-v2/code-examples/).
 
 ## Native notification format
 
@@ -1459,13 +1459,13 @@ Notes:
 - `subscriber.msisdn` is a **tokenised or formatted** value according to the number format chosen for your app, not a raw number. `msisdn_mask` is safe to display. `detected_msisdn_mask` is the number the network detected, and `confirmation` says how the final number came about: `AUTO` (detected, used without asking), `CONFIRMED` (the customer saw it and continued), `CHANGED` (they replaced it, so `msisdn_mask` differs), `TYPED` (nothing was detected), `SKIPPED` (they went on without a number) or `NONE`.
 - Single-value custom fields use `value`. Multi-value fields use `values` as an array.
 - `custom_fields` and `link_events` are omitted if you turn them off in your configuration.
-- `customer` is present only when the customer **signed in** with Google, Microsoft or a third-party provider. `name` is always filled (the customer is asked for it if the provider did not return one). `email_verified` is `true` only when the provider said so. `provider` is `google`, `microsoft`, or the third-party provider's code. See [Sign-in providers](https://consent.ideamart.io/docs/consent-v2/customization/sign-in-providers/).
-- `addons` lists the add-ons the customer ticked, and `pack_code` the pack code they used. **Add-ons are recorded only**: nothing has been subscribed or charged for them. Each carries its own `ideabiz_service_id`. See [Add-ons and packs](https://consent.ideamart.io/docs/consent-v2/customization/add-ons-packs/).
+- `customer` is present only when the customer **signed in** with Google, Microsoft or a third-party provider. `name` is always filled (the customer is asked for it if the provider did not return one). `email_verified` is `true` only when the provider said so. `provider` is `google`, `microsoft`, or the third-party provider's code. See [Sign-in providers](https://docs.ideabiz.lk/consent/consent-v2/customization/sign-in-providers/).
+- `addons` lists the add-ons the customer ticked, and `pack_code` the pack code they used. **Add-ons are recorded only**: nothing has been subscribed or charged for them. Each carries its own `ideabiz_service_id`. See [Add-ons and packs](https://docs.ideabiz.lk/consent/consent-v2/customization/add-ons-packs/).
 - A **location** field's `value` is a JSON string `{"address","lat","lng"}`. A **barcode** field's `value` is the text inside the code. **Photo, PDF and camera** fields appear as `1 file` or `2 files`. The files themselves are **never** sent in a notification. They stay encrypted on the platform and are available to your app's owners in your account portal.
-- `authentication` is always present: your number and sign-in settings, which methods the customer completed, and whether your settings were met. See [Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/).
+- `authentication` is always present: your number and sign-in settings, which methods the customer completed, and whether your settings were met. See [Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/).
 - `customer`, `addons`, `pack_code` and `authentication` are in the **native** format only. The TMF format does not carry them yet.
 - `passthrough` carries any extra query parameters from your entry URL.
-- `contact` is present when the customer typed contact details (a journey with **contact details without verification**). Nothing in it is verified unless `phone_source` is `DETECTED`. In the TMF format the same details are extra `contactMedium` entries (`email` with `emailAddress`, `phone` with `phoneNumber`). See [Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/#contact-details-without-verification).
+- `contact` is present when the customer typed contact details (a journey with **contact details without verification**). Nothing in it is verified unless `phone_source` is `DETECTED`. In the TMF format the same details are extra `contactMedium` entries (`email` with `emailAddress`, `phone` with `phoneNumber`). See [Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/#contact-details-without-verification).
 
 ## Email and SMS
 
@@ -1475,11 +1475,11 @@ Besides your server, a journey's result can be sent by **email** or **SMS**:
 - **To the customer, as a confirmation** ("thank you, your reference is …"): to the email or number they gave on the contact step or in a form field (`email`, `contact`), the email of the account they signed in with, or their verified or detected number. Nothing is sent when they gave none. A customer email carries only your text, never the full result.
 - SMS goes through the IdeaBiz SMS gateway (Sri Lankan numbers only), from the platform sender or an admin-approved sender name.
 
-They are set up in the manager portal ([Where the data goes](https://consent.ideamart.io/docs/manager-portal/results-and-data/#where-the-data-goes-destinations)). They don't replace the [lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/): confirm with it before you grant anything.
+They are set up in the manager portal ([Where the data goes](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/#where-the-data-goes-destinations)). They don't replace the [lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/): confirm with it before you grant anything.
 
 ## Files and results to your storage
 
-A journey's result and its uploaded files can also be pushed to **S3-compatible storage** (Amazon S3, Tencent COS, Huawei OBS, others), an **SFTP server** or an **HTTPS endpoint**. They are set up in the manager portal ([Cloud storage, SFTP and HTTPS file push](https://consent.ideamart.io/docs/manager-portal/results-and-data/#cloud-storage-sftp-and-https-file-push)), checked from our servers before they are used, and approved by an admin before anything is sent.
+A journey's result and its uploaded files can also be pushed to **S3-compatible storage** (Amazon S3, Tencent COS, Huawei OBS, others), an **SFTP server** or an **HTTPS endpoint**. They are set up in the manager portal ([Cloud storage, SFTP and HTTPS file push](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/#cloud-storage-sftp-and-https-file-push)), checked from our servers before they are used, and approved by an admin before anything is sent.
 
 - **Layout**: `folder/journey/yyyy/mm/dd/reference/field-side-number.ext`, plus `result.json` with the journey result.
 - **Credentials** are encrypted and write-only. An SFTP server's key is pinned the first time we sign in; a changed key stops sending.
@@ -1491,7 +1491,7 @@ A journey's result and its uploaded files can also be pushed to **S3-compatible 
 ## TMF notification format
 
 !!! success "TMF-ready"
-    **TMF681** format with the **TMF632** `IndividualIdentification` resource. See the [TMF reference](https://consent.ideamart.io/docs/tmf/).
+    **TMF681** format with the **TMF632** `IndividualIdentification` resource. See the [TMF reference](https://docs.ideabiz.lk/consent/tmf/).
 
 TMF681-flavoured, consistent with the TMF lookup of MSISDN Detect. Journey data that has no natural TMF home is carried in `characteristic` arrays rather than invented top-level fields.
 
@@ -1581,7 +1581,7 @@ Custom fields and link events sit in `attachment` with JSON-encoded `content`, b
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/lookup-api/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/lookup-api/  
 Section: 2. Consent v2
 
 # Lookup API
@@ -1589,7 +1589,7 @@ Section: 2. Consent v2
 The authoritative check. Query by **your** reference or **ours**, in either the native or the TMF format.
 
 !!! success "TMF-ready"
-    The `tmf` endpoints follow **TMF681** format with the **TMF632** `IndividualIdentification` resource. Charges map to **TMF676** `Payment`. See the [TMF reference](https://consent.ideamart.io/docs/tmf/).
+    The `tmf` endpoints follow **TMF681** format with the **TMF632** `IndividualIdentification` resource. Charges map to **TMF676** `Payment`. See the [TMF reference](https://docs.ideabiz.lk/consent/tmf/).
 
 ## Authentication
 
@@ -1632,7 +1632,7 @@ GET /v2/api/status?ref=EXT-3f9a1c4e-7b21-4d0e-9c33-5a1f2b8e4d70
 Authorization: Bearer {access_token}
 ```
 
-Returns the same body as the [native notification](https://consent.ideamart.io/docs/consent-v2/notifications/#native-notification-format), so one parser serves both push and pull.
+Returns the same body as the [native notification](https://docs.ideabiz.lk/consent/consent-v2/notifications/#native-notification-format), so one parser serves both push and pull.
 
 ## By our transaction reference
 
@@ -1677,12 +1677,12 @@ Results are scoped to your application. You cannot read another merchant's journ
 
 ## Errors
 
-Failures return `{ "status": "FAILED", "statusCode": "<code>", "message": "..." }`. The TMF endpoints use `ERR-` codes past authentication. See [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/#lookup-api-errors).
+Failures return `{ "status": "FAILED", "statusCode": "<code>", "message": "..." }`. The TMF endpoints use `ERR-` codes past authentication. See [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/#lookup-api-errors).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/entry-token/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/entry-token/  
 Section: 2. Consent v2
 
 # Eligibility token
@@ -1724,7 +1724,7 @@ The token is shown once. We keep only a hash of it.
 
 ## Who may ask
 
-The same application check as the [status API](https://consent.ideamart.io/docs/consent-v2/lookup-api/). Two ways:
+The same application check as the [status API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/). Two ways:
 
 | Way | How the call is checked |
 |-----|--------------------------|
@@ -1755,16 +1755,16 @@ Every refusal is also written to the server log with the journey and the code.
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/billing/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/billing/  
 Section: 2. Consent v2
 
 # Billing, limits and usage reports
 
-Each Consent v2 app is on a **pack**, billed by month. A **transaction** is a completed journey: that is what billing counts. Packs, invoices, usage reports, trials and tiers are explained for business teams in the manager portal's [Billing](https://consent.ideamart.io/docs/manager-portal/billing/) page. This page covers what billing changes for your integration.
+Each Consent v2 app is on a **pack**, billed by month. A **transaction** is a completed journey: that is what billing counts. Packs, invoices, usage reports, trials and tiers are explained for business teams in the manager portal's [Billing](https://docs.ideabiz.lk/consent/manager-portal/billing/) page. This page covers what billing changes for your integration.
 
 ## What happens at a journey limit
 
-A pack can limit how many journeys an app completes a day and a month. When the app reaches its limit, its journey link shows "This is at its limit for now" (error [`E1030`](https://consent.ideamart.io/docs/consent-v2/error-codes/), HTTP 429) until the next day or month. A journey already under way is never cut off. Only completed journeys count, so several customers starting at the same moment can take the count slightly over the limit. If the limit cannot be checked, journeys are let in.
+A pack can limit how many journeys an app completes a day and a month. When the app reaches its limit, its journey link shows "This is at its limit for now" (error [`E1030`](https://docs.ideabiz.lk/consent/consent-v2/error-codes/), HTTP 429) until the next day or month. A journey already under way is never cut off. Only completed journeys count, so several customers starting at the same moment can take the count slightly over the limit. If the limit cannot be checked, journeys are let in.
 
 ## When AI checks stop
 
@@ -1772,14 +1772,14 @@ An app's AI checks (document checks, document reading, voice to text) stop when 
 
 ## What a tier holds back
 
-Every business has a **tier**. On the **Entry** tier, journeys run with no authentication or with sign-in only: there is no number step, no MSISDN Detect, and no IdeaBiz or IdeaMart subscription. A subscription on a platform the business's tier does not include fails with `E5031`. See [Tiers](https://consent.ideamart.io/docs/manager-portal/billing/#tiers-what-your-business-may-use).
+Every business has a **tier**. On the **Entry** tier, journeys run with no authentication or with sign-in only: there is no number step, no MSISDN Detect, and no IdeaBiz or IdeaMart subscription. A subscription on a platform the business's tier does not include fails with `E5031`. See [Tiers](https://docs.ideabiz.lk/consent/manager-portal/billing/#tiers-what-your-business-may-use).
 
 A **self-serve** journey (made with no MSISDN Detect application) starts with no authentication, on a public pack.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/code-examples/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/code-examples/  
 Section: 2. Consent v2
 
 # Code examples
@@ -1921,12 +1921,12 @@ def confirm(ext_ref: str, token: str) -> dict:
 - Verify the signature over the **raw** body, before parsing.
 - Make the handler idempotent on `ext_ref`.
 - Return a `2xx` quickly and do heavy work afterwards, to avoid timeouts and retries.
-- Never deliver value on the redirect alone. Confirm with the [lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/).
+- Never deliver value on the redirect alone. Confirm with the [lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/onboarding-checklist/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/onboarding-checklist/  
 Section: 2. Consent v2
 
 # Onboarding checklist
@@ -1935,10 +1935,10 @@ Work through this list with your onboarding contact. Items marked "if" apply onl
 
 - [ ] Core app registered and `client_id` issued.
 - [ ] Consent v2 enabled and your **slug** agreed. This becomes your public URL.
-- [ ] Running several campaigns or brands under one `client_id`? Each journey gets its own slug. Say which one (if any) should receive the automatic `/web/v1/authorize` handoff. See [Shared core app and multiple journeys](https://consent.ideamart.io/docs/consent-v2/customization/shared-core-journeys/).
+- [ ] Running several campaigns or brands under one `client_id`? Each journey gets its own slug. Say which one (if any) should receive the automatic `/web/v1/authorize` handoff. See [Shared core app and multiple journeys](https://docs.ideabiz.lk/consent/consent-v2/customization/shared-core-journeys/).
 - [ ] Callback / return URL registered.
 - [ ] Journey agreed: OTP mode, consent type, subscription or charge, payment methods.
-- [ ] Authentication agreed: mobile number and sign-in each Required, Optional or Off, and number AND / OR sign-in when both are required. Subscription and charge need the number Required. See [Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/).
+- [ ] Authentication agreed: mobile number and sign-in each Required, Optional or Off, and number AND / OR sign-in when both are required. Subscription and charge need the number Required. See [Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/).
 - [ ] If the journey verifies nobody (a contact-only form): captcha on, with the shared platform keys or your own Turnstile keys.
 - [ ] If you want the PIN on WhatsApp: your WhatsApp sender set up and approved, and the operators / countries that get it.
 - [ ] If the journey is limited by country: the countries and regions agreed, and checked against real visitor countries first.
@@ -1964,12 +1964,12 @@ Work through this list with your onboarding contact. Items marked "if" apply onl
 1. Run a complete journey for each slug and each variant you plan to publish.
 2. Test failure paths too: abandon halfway, enter a wrong OTP, and cancel a payment.
 3. Confirm your endpoint handles a repeated notification safely.
-4. Confirm that your backend checks the [lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/) before granting anything.
+4. Confirm that your backend checks the [lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/) before granting anything.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/troubleshooting/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/troubleshooting/  
 Section: 2. Consent v2
 
 # Troubleshooting
@@ -1996,17 +1996,17 @@ Section: 2. Consent v2
 | Entry URL says "This offer is not available" | The journey is not active yet (`E1002`). | Confirm with your onboarding contact that it has been activated. |
 | Customer sees "This link is not valid" or an expired page | The session is unknown or has expired (`E1003`, `E1004`). | Start a new journey from your entry URL. |
 
-If you still need help, send your onboarding contact the `ext_ref`, your `ref`, the time of the attempt and the `code` you received. See [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/) for what each code means.
+If you still need help, send your onboarding contact the `ext_ref`, your `ref`, the time of the attempt and the `code` you received. See [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/) for what each code means.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/  
 Section: 2. Consent v2
 
 # Customization overview
 
-Consent v2 is configured, not coded. You describe the journey you want, and we run it. You apply the settings yourself in the manager portal (see the [manager portal user guide](https://consent.ideamart.io/docs/manager-portal/)), or your onboarding contact does. Everything on this page is **opt-in**. An app that turns none of it on runs the basic journey.
+Consent v2 is configured, not coded. You describe the journey you want, and we run it. You apply the settings yourself in the manager portal (see the [manager portal user guide](https://docs.ideabiz.lk/consent/manager-portal/)), or your onboarding contact does. Everything on this page is **opt-in**. An app that turns none of it on runs the basic journey.
 
 These pages describe what each option does for the customer and for your integration. Where to click in the portal is in the manager portal user guide.
 
@@ -2014,41 +2014,41 @@ These pages describe what each option does for the customer and for your integra
 
 | Area | What you can change | Page |
 |------|---------------------|------|
-| What you collect | Text, choices, locations, files, scanned codes and links, with validation. | [Custom fields](https://consent.ideamart.io/docs/consent-v2/customization/custom-fields/) |
-| How you link | Variants with fixed choices, and per-customer pre-filled links. | [Variants and pre-filled links](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/) |
-| How it looks | Colors, logo and banners. | [Branding and theming](https://consent.ideamart.io/docs/consent-v2/customization/branding-theming/) |
-| Form layout | Several forms in a row, with rules for when each shows. | [Multiple forms and show-rules](https://consent.ideamart.io/docs/consent-v2/customization/forms-show-rules/) |
-| Language | Which languages, and which source wins. | [Languages](https://consent.ideamart.io/docs/consent-v2/customization/languages/) |
-| What you sell | Subscription, one-time charge, payment methods. | [Subscription and payment options](https://consent.ideamart.io/docs/consent-v2/customization/subscription-payment/) |
-| Extras | Add-ons and pack codes. | [Add-ons and packs](https://consent.ideamart.io/docs/consent-v2/customization/add-ons-packs/) |
-| Who the customer is | Mobile number and sign-in as authentication methods: required, optional or off. | [Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/) |
-| Identity | Google, Microsoft or third-party sign-in. | [Sign-in providers](https://consent.ideamart.io/docs/consent-v2/customization/sign-in-providers/) |
-| Several brands | Multiple journeys on one registration. | [Shared core app and multiple journeys](https://consent.ideamart.io/docs/consent-v2/customization/shared-core-journeys/) |
-| Posters and events | Journey QR, open and close times, result page buttons, number pre-fill, thank-you email or SMS. | [Open times, result page and QR](https://consent.ideamart.io/docs/consent-v2/customization/open-times-result-page/) |
+| What you collect | Text, choices, locations, files, scanned codes and links, with validation. | [Custom fields](https://docs.ideabiz.lk/consent/consent-v2/customization/custom-fields/) |
+| How you link | Variants with fixed choices, and per-customer pre-filled links. | [Variants and pre-filled links](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/) |
+| How it looks | Colors, logo and banners. | [Branding and theming](https://docs.ideabiz.lk/consent/consent-v2/customization/branding-theming/) |
+| Form layout | Several forms in a row, with rules for when each shows. | [Multiple forms and show-rules](https://docs.ideabiz.lk/consent/consent-v2/customization/forms-show-rules/) |
+| Language | Which languages, and which source wins. | [Languages](https://docs.ideabiz.lk/consent/consent-v2/customization/languages/) |
+| What you sell | Subscription, one-time charge, payment methods. | [Subscription and payment options](https://docs.ideabiz.lk/consent/consent-v2/customization/subscription-payment/) |
+| Extras | Add-ons and pack codes. | [Add-ons and packs](https://docs.ideabiz.lk/consent/consent-v2/customization/add-ons-packs/) |
+| Who the customer is | Mobile number and sign-in as authentication methods: required, optional or off. | [Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/) |
+| Identity | Google, Microsoft or third-party sign-in. | [Sign-in providers](https://docs.ideabiz.lk/consent/consent-v2/customization/sign-in-providers/) |
+| Several brands | Multiple journeys on one registration. | [Shared core app and multiple journeys](https://docs.ideabiz.lk/consent/consent-v2/customization/shared-core-journeys/) |
+| Posters and events | Journey QR, open and close times, result page buttons, number pre-fill, thank-you email or SMS. | [Open times, result page and QR](https://docs.ideabiz.lk/consent/consent-v2/customization/open-times-result-page/) |
 
 ## How settings are applied
 
-A URL parameter wins over your journey's setting, which wins over the platform default, but a link can never select something your app is not approved to use. See [Setting precedence](https://consent.ideamart.io/docs/consent-v2/how-it-works/#setting-precedence).
+A URL parameter wins over your journey's setting, which wins over the platform default, but a link can never select something your app is not approved to use. See [Setting precedence](https://docs.ideabiz.lk/consent/consent-v2/how-it-works/#setting-precedence).
 
 ## Safe by default
 
-- Everything that could expose a journey to a customer starts switched off ([Features are switched on per app](https://consent.ideamart.io/docs/consent-v2/how-it-works/#features-are-switched-on-per-app)). A journey is checked before it goes live.
+- Everything that could expose a journey to a customer starts switched off ([Features are switched on per app](https://docs.ideabiz.lk/consent/consent-v2/how-it-works/#features-are-switched-on-per-app)). A journey is checked before it goes live.
 - Validation always runs on our servers. A customer cannot skip a rule by editing the page.
 - Changing your configuration never affects journeys already in progress, and never rewrites what a customer already agreed to.
 
 ## The onboarding checklist
 
-The [onboarding checklist](https://consent.ideamart.io/docs/consent-v2/onboarding-checklist/) lists what to decide and supply for each of these areas.
+The [onboarding checklist](https://docs.ideabiz.lk/consent/consent-v2/onboarding-checklist/) lists what to decide and supply for each of these areas.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/custom-fields/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/custom-fields/  
 Section: 2. Consent v2
 
 # Custom fields
 
-Beyond the customer's number and consent, a journey can collect extra details. Fields are configured for your app, shown on the page you choose, validated on our servers, and delivered to you in the `custom_fields` part of the [notification](https://consent.ideamart.io/docs/consent-v2/notifications/).
+Beyond the customer's number and consent, a journey can collect extra details. Fields are configured for your app, shown on the page you choose, validated on our servers, and delivered to you in the `custom_fields` part of the [notification](https://docs.ideabiz.lk/consent/consent-v2/notifications/).
 
 ## Where a field can appear
 
@@ -2182,7 +2182,7 @@ The result page lists what the customer entered, in your form's order and the pa
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/  
 Section: 2. Consent v2
 
 # Variants and pre-filled links
@@ -2243,7 +2243,7 @@ https://consent.ideamart.io/v2/offer/{slug}?pf={link_code}   also accepted
 | Expiry (per link) | After this date the link opens a normal journey. |
 | Can be submitted (per link) | Once, a set number of times, or unlimited. A use is a **completed** journey from the link. |
 | Bound mobile (per link) | The 8-digit code then works only for that number. |
-| Offer (per link) | A subscription, add-ons or a pack code to preselect. See [Add-ons and packs](https://consent.ideamart.io/docs/consent-v2/customization/add-ons-packs/). |
+| Offer (per link) | A subscription, add-ons or a pack code to preselect. See [Add-ons and packs](https://docs.ideabiz.lk/consent/consent-v2/customization/add-ons-packs/). |
 | Disabled | The link stops working at once. |
 
 A link that has reached its limit shows "This link has already been used" (`E1011`).
@@ -2305,21 +2305,21 @@ A successful call returns `201`:
                "fullUrl": "https://consent.ideamart.io/v2/offer/summer-promo/K7M3QXR" } ] }
 ```
 
-The `ref` you give on a link comes back to you as `merchant_ref`. Errors use the `E9xxx` family. See [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/#lookup-api-errors).
+The `ref` you give on a link comes back to you as `merchant_ref`. Errors use the `E9xxx` family. See [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/#lookup-api-errors).
 
 ### Creating links in the manager portal
 
-You can also create, list, share and disable links by hand, one at a time or from a CSV or Excel list. See [Pre-filled links](https://consent.ideamart.io/docs/manager-portal/links-and-qr/#pre-filled-links) in the manager portal user guide.
+You can also create, list, share and disable links by hand, one at a time or from a CSV or Excel list. See [Pre-filled links](https://docs.ideabiz.lk/consent/manager-portal/links-and-qr/#pre-filled-links) in the manager portal user guide.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/branding-theming/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/branding-theming/  
 Section: 2. Consent v2
 
 # Branding and theming
 
-Each journey has its own look. You customize colors and logo in the manager portal ([Branding, wording and languages](https://consent.ideamart.io/docs/manager-portal/branding-and-wording/)), or supply the artwork during onboarding.
+Each journey has its own look. You customize colors and logo in the manager portal ([Branding, wording and languages](https://docs.ideabiz.lk/consent/manager-portal/branding-and-wording/)), or supply the artwork during onboarding.
 
 ## What you can brand
 
@@ -2333,7 +2333,7 @@ Each journey has its own look. You customize colors and logo in the manager port
 
 ## Choosing a theme or banner from a link
 
-Pass `theme_id` or `banner_id` on the entry URL (see [Request parameters](https://consent.ideamart.io/docs/consent-v2/request-parameters/)). Without them, your default theme and banner show. A [variant](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/#variants) can also fix a theme or banner for a campaign, and lock it.
+Pass `theme_id` or `banner_id` on the entry URL (see [Request parameters](https://docs.ideabiz.lk/consent/consent-v2/request-parameters/)). Without them, your default theme and banner show. A [variant](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/#variants) can also fix a theme or banner for a campaign, and lock it.
 
 ## Rules to know
 
@@ -2354,7 +2354,7 @@ Pass `theme_id` or `banner_id` on the entry URL (see [Request parameters](https:
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/forms-show-rules/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/forms-show-rules/  
 Section: 2. Consent v2
 
 # Multiple forms and show-rules
@@ -2384,7 +2384,7 @@ Example: show "Business details" only when the answer to "Account type" is `BUSI
 
 ## Showing the customer's details and earlier answers
 
-To help the customer check what they have given, a form can show a small box with what the journey knows about the customer (masked number, typed phone and email, sign-in name and email), and forms 2 and up can show chosen earlier answers as a table. Photos, documents, signatures and links are never shown in it. Both are portal settings with no effect on what you receive: see [Show the customer's details and earlier answers](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#show-the-customers-details-and-earlier-answers).
+To help the customer check what they have given, a form can show a small box with what the journey knows about the customer (masked number, typed phone and email, sign-in name and email), and forms 2 and up can show chosen earlier answers as a table. Photos, documents, signatures and links are never shown in it. Both are portal settings with no effect on what you receive: see [Show the customer's details and earlier answers](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/#show-the-customers-details-and-earlier-answers).
 
 ## Behaviour
 
@@ -2433,7 +2433,7 @@ Write the rules down and try every combination of answers that decides whether a
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/languages/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/languages/  
 Section: 2. Consent v2
 
 # Languages
@@ -2465,7 +2465,7 @@ Ask during onboarding which you want.
 
 ## Translating your content
 
-Labels, help text and placeholders on your custom fields, and wording on the pages, can be translated per language. If a translation is empty, the text you typed is used. See [Custom fields](https://consent.ideamart.io/docs/consent-v2/customization/custom-fields/) and [Branding and theming](https://consent.ideamart.io/docs/consent-v2/customization/branding-theming/).
+Labels, help text and placeholders on your custom fields, and wording on the pages, can be translated per language. If a translation is empty, the text you typed is used. See [Custom fields](https://docs.ideabiz.lk/consent/consent-v2/customization/custom-fields/) and [Branding and theming](https://docs.ideabiz.lk/consent/consent-v2/customization/branding-theming/).
 
 ## What to send during onboarding
 
@@ -2476,7 +2476,7 @@ Labels, help text and placeholders on your custom fields, and wording on the pag
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/subscription-payment/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/subscription-payment/  
 Section: 2. Consent v2
 
 # Subscription and payment options
@@ -2498,12 +2498,12 @@ An already-active subscriber is not an error. They get `ALREADY_ACTIVE` (code `S
 - A subscription journey has one **default pack** and, optionally, additional packs.
 - A pack has a code, a name, a price and a billing period (for example daily, weekly or monthly).
 - Optional packs can be ticked by the customer on the subscription page.
-- To preselect packs from a link, use `?pack=SPORTS,MUSIC`, or a [variant](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/). Only packs marked as selectable by URL are applied. An unknown or non-selectable pack gives `E5002`.
-- Packs you can offer on top of a subscription are described in [Add-ons and packs](https://consent.ideamart.io/docs/consent-v2/customization/add-ons-packs/).
+- To preselect packs from a link, use `?pack=SPORTS,MUSIC`, or a [variant](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/). Only packs marked as selectable by URL are applied. An unknown or non-selectable pack gives `E5002`.
+- Packs you can offer on top of a subscription are described in [Add-ons and packs](https://docs.ideabiz.lk/consent/consent-v2/customization/add-ons-packs/).
 
 ## One-time charge amounts
 
-- The amount comes from your configured default, from a [variant](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/), or (if you enable it) from your `amount` parameter.
+- The amount comes from your configured default, from a [variant](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/), or (if you enable it) from your `amount` parameter.
 - Your app has a minimum and a maximum. An amount outside them is refused or limited. This is enforced on our servers, so a tampered URL cannot raise the charge.
 - `amount` is ignored if vendor-supplied amounts are not enabled for your app.
 
@@ -2542,7 +2542,7 @@ Your app can detect the number and verify it with OTP, always ask for the number
 
 ## Security checks
 
-You can attach a fraud-prevention vendor and a captcha to your journey. For checks that cannot be confirmed, you choose whether to continue (the journey completes with `S1003`) or to block. A clear failure from the vendor always blocks. See [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/#how-your-error-policy-applies).
+You can attach a fraud-prevention vendor and a captcha to your journey. For checks that cannot be confirmed, you choose whether to continue (the journey completes with `S1003`) or to block. A clear failure from the vendor always blocks. See [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/#how-your-error-policy-applies).
 
 ## What to send during onboarding
 
@@ -2555,7 +2555,7 @@ You can attach a fraud-prevention vendor and a captcha to your journey. For chec
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/add-ons-packs/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/add-ons-packs/  
 Section: 2. Consent v2
 
 # Add-ons and packs
@@ -2572,7 +2572,7 @@ An add-on is an extra the customer can take with a subscription.
 - On the subscription page, the customer ticks add-ons under the subscription they chose. An add-on box hides when the customer picks a subscription it does not go with. Anything that does not apply, or does not exist, is dropped on our side.
 
 !!! warning "Add-ons are recorded only"
-    The customer's choice is saved with the journey and reported to you. **Nothing is subscribed or charged for an add-on yet.** Use the `addons` list in the [native notification](https://consent.ideamart.io/docs/consent-v2/notifications/#native-notification-format) to fulfil them yourself. Linking add-ons to the subscription and payment step is planned for later.
+    The customer's choice is saved with the journey and reported to you. **Nothing is subscribed or charged for an add-on yet.** Use the `addons` list in the [native notification](https://docs.ideabiz.lk/consent/consent-v2/notifications/#native-notification-format) to fulfil them yourself. Linking add-ons to the subscription and payment step is planned for later.
 
 ## Packs and pack codes
 
@@ -2592,7 +2592,7 @@ A **pack** is a code that selects a subscription, add-ons, or both.
 ### How a pack reaches a journey
 
 1. **The customer types it.** With **Customers can enter a pack code** switched on for your app, the subscription page shows "Have a pack code?". A good code selects its subscription and add-ons. A wrong, expired or used-up code shows an error. A journey gets 10 tries per hour.
-2. **A pre-filled link carries it.** Use `offer.bundleCode` when you [create the link](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/#creating-links-from-your-own-system). It is applied once, only while the journey has no choice of its own, with the same checks.
+2. **A pre-filled link carries it.** Use `offer.bundleCode` when you [create the link](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/#creating-links-from-your-own-system). It is applied once, only while the journey has no choice of its own, with the same checks.
 3. **A link preselects directly.** A link can also preselect a subscription or add-ons without a pack code.
 
 A pack's subscription is honoured even when the customer is not allowed to change subscription. If the customer then picks a different subscription, the code is dropped. The customer can always change what was preselected.
@@ -2617,7 +2617,7 @@ The reference on a pre-filled link comes back as `merchant_ref`.
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/authentication/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/  
 Section: 2. Consent v2
 
 # Authentication: number and sign-in
@@ -2627,7 +2627,7 @@ Your journey can identify the customer in two ways. Both are **authentication me
 | Method | What happens |
 |--------|--------------|
 | **Mobile number** | We detect the number automatically through the network (HE-Go). If we can't, the customer types it and confirms it with a PIN (OTP). A detected number never needs a PIN. |
-| **Sign-in** | The customer signs in with Google, Microsoft, IdeaMart or a third-party provider your app offers. See [Sign-in providers](https://consent.ideamart.io/docs/consent-v2/customization/sign-in-providers/). |
+| **Sign-in** | The customer signs in with Google, Microsoft, IdeaMart or a third-party provider your app offers. See [Sign-in providers](https://docs.ideabiz.lk/consent/consent-v2/customization/sign-in-providers/). |
 
 ## Settings
 
@@ -2679,7 +2679,7 @@ A typed number gets its PIN by SMS. Your app can also send it on **WhatsApp**, t
 
 For a journey that works as a form, the customer can give an **email address and/or a mobile number without any verification**: no detection required, no PIN. You choose email, mobile number, either one (the customer picks) or both, and whether it is required.
 
-- **Pre-fill with MSISDN Detect** (optional): on mobile data the detected number is filled in. The customer can keep it or type another. The detected number stays recorded on the session either way. This also fills a phone field of your form, without asking for contact details; see [Open times, result page and QR](https://consent.ideamart.io/docs/consent-v2/customization/open-times-result-page/#filling-the-number-in-with-msisdn-detect).
+- **Pre-fill with MSISDN Detect** (optional): on mobile data the detected number is filled in. The customer can keep it or type another. The detected number stays recorded on the session either way. This also fills a phone field of your form, without asking for contact details; see [Open times, result page and QR](https://docs.ideabiz.lk/consent/consent-v2/customization/open-times-result-page/#filling-the-number-in-with-msisdn-detect).
 - A typed number is **not verified**. Don't send it SMS or WhatsApp you rely on; email is fine.
 - Contact details cannot be used to subscribe or charge the mobile bill. Those still need the number Required.
 
@@ -2694,7 +2694,7 @@ A journey can use a **Cloudflare Turnstile** captcha on its landing page. It is 
     - *Cloudflare can't be reached*: a timeout or a Cloudflare API error.
     - *The check fails*: Cloudflare answered and rejected the token, which usually means a bot. With continue, the journey goes on and the session keeps captcha result `FAIL`, so you can filter it later.
 - **Required when nobody is verified.** A journey where neither the number nor sign-in is Required (for example a contact-only form) must have a captcha before it can go live. Only a platform admin can waive this, and it then shows as a warning.
-- When set to block, a failed check stops the journey with `E2003`, and an unreachable Cloudflare with `E2004`. See [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/#e2xxx-security-and-captcha).
+- When set to block, a failed check stops the journey with `E2003`, and an unreachable Cloudflare with `E2004`. See [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/#e2xxx-security-and-captcha).
 
 ## Country and region limits
 
@@ -2746,26 +2746,26 @@ The number itself is still in `subscriber`, and the signed-in account in `custom
 }
 ```
 
-`phone_source` is `TYPED`, `DETECTED` (the customer kept the detected number, so it is network-confirmed) or `DETECTED_CHANGED` (they typed another number; the detected one is still in `subscriber`). See [Notifications](https://consent.ideamart.io/docs/consent-v2/notifications/).
+`phone_source` is `TYPED`, `DETECTED` (the customer kept the detected number, so it is network-confirmed) or `DETECTED_CHANGED` (they typed another number; the detected one is still in `subscriber`). See [Notifications](https://docs.ideabiz.lk/consent/consent-v2/notifications/).
 
 ## Setting it up
 
-Set this in the manager portal, in the **Authentication** step of the setup wizard or **Advanced config → Authentication** (see [Journey settings](https://consent.ideamart.io/docs/manager-portal/journey-settings/#2-identify-who-the-customer-is)), or ask your onboarding contact. If you want sign-in, set up and get a provider approved first ([Sign-in providers](https://consent.ideamart.io/docs/consent-v2/customization/sign-in-providers/)).
+Set this in the manager portal, in the **Authentication** step of the setup wizard or **Advanced config → Authentication** (see [Journey settings](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/#2-identify-who-the-customer-is)), or ask your onboarding contact. If you want sign-in, set up and get a provider approved first ([Sign-in providers](https://docs.ideabiz.lk/consent/consent-v2/customization/sign-in-providers/)).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/sign-in-providers/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/sign-in-providers/  
 Section: 2. Consent v2
 
 # Sign-in providers
 
-A step lets a customer identify themselves with an account, after their mobile number. Sign-in and the number are both authentication methods; you decide whether each is required, optional or off ([Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/)). You then receive the customer's **name and e-mail** with the result, and your app keeps a customer record.
+A step lets a customer identify themselves with an account, after their mobile number. Sign-in and the number are both authentication methods; you decide whether each is required, optional or off ([Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/)). You then receive the customer's **name and e-mail** with the result, and your app keeps a customer record.
 
 ## What the customer sees
 
 - A **Sign in** page after the number steps, with one button per provider your app offers: "Continue with Google", "Continue with Microsoft", or a third-party provider with its own name and icon.
-- By default it is **optional**: "Continue without signing in" skips it, and the step only exists for apps with at least one approved provider. You can make it **required**, or accept **number or sign-in**; see [Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/).
+- By default it is **optional**: "Continue without signing in" skips it, and the step only exists for apps with at least one approved provider. You can make it **required**, or accept **number or sign-in**; see [Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/).
 - **A name is always required.** If the provider returns none, the customer is asked to type it.
 - You can skip the choice by adding `?sso=google`, `?sso=microsoft` or a third-party provider's code (for example `?sso=x12`) to the entry URL. The customer goes straight to that provider, once. If they cancel, the normal choice is shown.
 
@@ -2837,12 +2837,12 @@ The native notification gains a `customer` object, present only when the custome
 2. If you use your own, register the redirect URI above in the provider's console, and supply the client id and secret.
 3. Request approval.
 4. Optionally add `?sso=...` to your entry URLs.
-5. Choose whether sign-in is optional or required ([Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/)).
+5. Choose whether sign-in is optional or required ([Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/)).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/shared-core-journeys/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/shared-core-journeys/  
 Section: 2. Consent v2
 
 # Shared core app and multiple journeys
@@ -2871,7 +2871,7 @@ Typical uses are separate campaigns, separate brands, or separate services under
 |-------|---------|
 | `https://consent.ideamart.io/v2/offer/{slug}` | That journey. Use this for every journey. |
 | `https://consent.ideamart.io/v2/offer/{slug}/{variant}` | That journey, with the variant's choices. |
-| `/v2/authorize?client_id=…&variant=…` | Your OAuth2 client's journey. See [OAuth2 integration](https://consent.ideamart.io/docs/consent-v2/oauth2/). |
+| `/v2/authorize?client_id=…&variant=…` | Your OAuth2 client's journey. See [OAuth2 integration](https://docs.ideabiz.lk/consent/consent-v2/oauth2/). |
 | `/web/v1/authorize?client_id=…` | **The first journey set up** for the `client_id`. |
 
 ## The automatic MSISDN Detect handoff
@@ -2884,8 +2884,8 @@ If it matters to you which journey should receive the automatic handoff, say so 
 
 ## Telling journeys apart in results
 
-- The `slug` field in the [native notification](https://consent.ideamart.io/docs/consent-v2/notifications/#native-notification-format) names the journey.
-- Use your own `ref` value to group journeys by campaign. It is returned unchanged on the redirect, in the notification, and in the [lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/).
+- The `slug` field in the [native notification](https://docs.ideabiz.lk/consent/consent-v2/notifications/#native-notification-format) names the journey.
+- Use your own `ref` value to group journeys by campaign. It is returned unchanged on the redirect, in the notification, and in the [lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/).
 - Lookup results are scoped to your application, so you can look up a journey with your reference whichever of your slugs it ran on.
 
 ## Setting it up
@@ -2895,12 +2895,12 @@ If it matters to you which journey should receive the automatic handoff, say so 
 3. Say which journey, if any, should own the automatic `/web/v1/authorize` handoff.
 4. Test each slug end to end, on mobile data and on desktop.
 
-See the [onboarding checklist](https://consent.ideamart.io/docs/consent-v2/onboarding-checklist/).
+See the [onboarding checklist](https://docs.ideabiz.lk/consent/consent-v2/onboarding-checklist/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/customization/open-times-result-page/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/customization/open-times-result-page/  
 Section: 2. Consent v2
 
 # Open times, result page and QR
@@ -2909,7 +2909,7 @@ These journey settings suit a form you share on a poster, a stand or a printed Q
 
 ## Journey QR code
 
-Every journey has a QR code of its link, `https://consent.ideamart.io/v2/offer/{slug}`. Your account portal shows it under **Integrations**, with a PNG download for printing. Pre-filled links have their own QR codes; see [Variants and pre-filled links](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/).
+Every journey has a QR code of its link, `https://consent.ideamart.io/v2/offer/{slug}`. Your account portal shows it under **Integrations**, with a PNG download for printing. Pre-filled links have their own QR codes; see [Variants and pre-filled links](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/).
 
 ## Open and close times
 
@@ -2952,12 +2952,12 @@ An Email or SMS destination with the recipient set to **the customer** sends a c
 - **Email:** the contact step, else the signed-in email, else a form field of type Email (or key `email`, `email_address`, `e_mail`).
 - **SMS:** the contact step, else the detected or verified number, else a phone field. SMS goes to Sri Lankan numbers only.
 
-See [Notifications](https://consent.ideamart.io/docs/consent-v2/notifications/) for templates.
+See [Notifications](https://docs.ideabiz.lk/consent/consent-v2/notifications/) for templates.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/consent-v2/error-codes/  
+Source: https://docs.ideabiz.lk/consent/consent-v2/error-codes/  
 Section: 2. Consent v2
 
 # Error codes
@@ -3023,11 +3023,11 @@ The status and error codes you or your customers can see in the redirect, the no
 | `E1011` | 409 / 410 | A pre-filled link with a submit limit has been used that many times. 410 on entry, 409 if a journey already open on it is submitted. | "This link has already been used". |
 | `E1012` | 403 | The journey has an open time that has not come yet (Sri Lanka time). | "Not open yet", with the open time. |
 | `E1013` | 410 | The journey's close time has passed. | "This has closed". |
-| `E1020` | 403 | The journey needs an [eligibility token](https://consent.ideamart.io/docs/consent-v2/entry-token/) and the link has none. | "This link needs a ticket", or a redirect to your address with `error=E1020`. |
+| `E1020` | 403 | The journey needs an [eligibility token](https://docs.ideabiz.lk/consent/consent-v2/entry-token/) and the link has none. | "This link needs a ticket", or a redirect to your address with `error=E1020`. |
 | `E1021` | 403 | The token is not valid (unknown, or made for another journey). | "This link is not valid", or a redirect with `error=E1021`. |
 | `E1022` | 410 | The token was already used to start a journey. | "This link has already been used", or a redirect with `error=E1022`. |
 | `E1023` | 403 | The token has expired. | "This link has expired", or a redirect with `error=E1023`. |
-| `E1030` | 429 | The app's pack has reached its daily or monthly [journey limit](https://consent.ideamart.io/docs/consent-v2/billing/). | "This is at its limit for now". |
+| `E1030` | 429 | The app's pack has reached its daily or monthly [journey limit](https://docs.ideabiz.lk/consent/consent-v2/billing/). | "This is at its limit for now". |
 
 Reloading the current step, or reloading the outcome page after completion, is allowed and is not an error. Going back to a completed step gives `E1005` or `E1006`.
 
@@ -3242,7 +3242,7 @@ A failed or cancelled sign-in returns the customer to the sign-in page with a ge
 
 ---
 
-Source: https://consent.ideamart.io/docs/tmf/  
+Source: https://docs.ideabiz.lk/consent/tmf/  
 Section: Home
 
 # TM Forum (TMF) reference
@@ -3270,14 +3270,14 @@ migrate.
 
 - Your stack already uses TM Forum Open APIs: use the TMF-ready endpoints.
 - Otherwise use the native format. It is flatter and carries every field, including some
-  that the TMF format does not carry yet (see [Notifications](https://consent.ideamart.io/docs/consent-v2/notifications/)).
+  that the TMF format does not carry yet (see [Notifications](https://docs.ideabiz.lk/consent/consent-v2/notifications/)).
 - Authentication errors on the TMF endpoints use the native error shape, because they are
   returned before the TMF handler runs.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/  
 Section: 4. Manager portal user guide
 
 # Manager portal user guide
@@ -3292,15 +3292,15 @@ Other pages on this site call it "your account portal". It is the same portal.
 
 | You are | Start with |
 |---|---|
-| New to the portal | This page, then [Create and launch a journey](https://consent.ideamart.io/docs/manager-portal/create-and-launch/) |
-| Setting up what customers are asked | [Journey settings](https://consent.ideamart.io/docs/manager-portal/journey-settings/) and [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/) |
-| Collecting ID cards, photos or PDFs | The [Document uploads manual](https://consent.ideamart.io/docs/manager-portal/document-uploads/) |
-| Sharing links and QR codes | [Links, QR codes and pre-filled links](https://consent.ideamart.io/docs/manager-portal/links-and-qr/) |
-| Looking after results | [Results and where the data goes](https://consent.ideamart.io/docs/manager-portal/results-and-data/) and [Activity and reports](https://consent.ideamart.io/docs/manager-portal/activity-and-reports/) |
-| On your phone | [Mobile view](https://consent.ideamart.io/docs/manager-portal/mobile-view/) |
-| The business owner | [Team, roles and approvals](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/) and [Billing](https://consent.ideamart.io/docs/manager-portal/billing/) |
-| A Form filler or Finance user | [What a Form filler or Finance user sees](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/#what-a-form-filler-or-finance-user-sees) |
-| A developer | The [Consent v2 developer documentation](https://consent.ideamart.io/docs/consent-v2/) |
+| New to the portal | This page, then [Create and launch a journey](https://docs.ideabiz.lk/consent/manager-portal/create-and-launch/) |
+| Setting up what customers are asked | [Journey settings](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/) and [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/) |
+| Collecting ID cards, photos or PDFs | The [Document uploads manual](https://docs.ideabiz.lk/consent/manager-portal/document-uploads/) |
+| Sharing links and QR codes | [Links, QR codes and pre-filled links](https://docs.ideabiz.lk/consent/manager-portal/links-and-qr/) |
+| Looking after results | [Results and where the data goes](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/) and [Activity and reports](https://docs.ideabiz.lk/consent/manager-portal/activity-and-reports/) |
+| On your phone | [Mobile view](https://docs.ideabiz.lk/consent/manager-portal/mobile-view/) |
+| The business owner | [Team, roles and approvals](https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/) and [Billing](https://docs.ideabiz.lk/consent/manager-portal/billing/) |
+| A Form filler or Finance user | [What a Form filler or Finance user sees](https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/#what-a-form-filler-or-finance-user-sees) |
+| A developer | The [Consent v2 developer documentation](https://docs.ideabiz.lk/consent/consent-v2/) |
 
 ## Sign in
 
@@ -3308,12 +3308,12 @@ Other pages on this site call it "your account portal". It is the same portal.
 2. Press **Sign in with Ideamart SSO** and sign in with your IdeaBiz or Ideamart account.
 3. The first time, the portal opens on **Applications**. If you have no journey yet, the page shows how to create your first one.
 
-**Company sign-in.** If your business has turned on company sign-in, your owner gives you a sign-in link of its own. It opens the same page with your company's Microsoft or Google button. Your directory groups decide your role, and they are checked every time you sign in. See [Company sign-in](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/#company-sign-in-microsoft-or-google).
+**Company sign-in.** If your business has turned on company sign-in, your owner gives you a sign-in link of its own. It opens the same page with your company's Microsoft or Google button. Your directory groups decide your role, and they are checked every time you sign in. See [Company sign-in](https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/#company-sign-in-microsoft-or-google).
 
 **Sign-in did not complete.** The message under the button says why, for example a cancelled sign-in or an account without access. Try again. If your company sign-in refuses you, ask your business owner to check which groups are mapped to a role.
 
 !!! note "Access during the pilot"
-    While the platform is in its pilot phase, the portal may be available from Sri Lanka only, and your browser may ask for an extra access password before the sign-in page. If you see a page called **This service isn't available here** or **Please sign in to continue**, see [Troubleshooting](https://consent.ideamart.io/docs/manager-portal/troubleshooting/#pages-you-may-see-instead-of-the-portal).
+    While the platform is in its pilot phase, the portal may be available from Sri Lanka only, and your browser may ask for an extra access password before the sign-in page. If you see a page called **This service isn't available here** or **Please sign in to continue**, see [Troubleshooting](https://docs.ideabiz.lk/consent/manager-portal/troubleshooting/#pages-you-may-see-instead-of-the-portal).
 
 ## The screen
 
@@ -3375,32 +3375,32 @@ Use the arrow keys and **Enter**, or click. A setting opens its page for the jou
 | **Business** | Your company in the portal. It holds your apps, your team and your billing |
 | **Transaction** | One customer's run through a journey. A *completed* transaction is what billing counts |
 | **Destination** | A place a journey's result is sent: your API, a sheet, an email, cloud storage and others |
-| **Pack** | Either the billing plan your app is on ([Billing](https://consent.ideamart.io/docs/manager-portal/billing/)), or a bundle a customer picks with a pack code ([Add-ons and packs](https://consent.ideamart.io/docs/manager-portal/journey-settings/#add-ons-and-packs)) |
+| **Pack** | Either the billing plan your app is on ([Billing](https://docs.ideabiz.lk/consent/manager-portal/billing/)), or a bundle a customer picks with a pack code ([Add-ons and packs](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/#add-ons-and-packs)) |
 | **Approval** | Some changes wait for an IdeaBiz admin, or your business owner, before customers see them |
 
 ## In this guide
 
-1. [Create and launch a journey](https://consent.ideamart.io/docs/manager-portal/create-and-launch/)
-2. [Journey settings, stage by stage](https://consent.ideamart.io/docs/manager-portal/journey-settings/)
-3. [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/)
-4. [Document uploads manual](https://consent.ideamart.io/docs/manager-portal/document-uploads/)
-5. [Links, QR codes and pre-filled links](https://consent.ideamart.io/docs/manager-portal/links-and-qr/)
-6. [Branding, wording and languages](https://consent.ideamart.io/docs/manager-portal/branding-and-wording/)
-7. [Results and where the data goes](https://consent.ideamart.io/docs/manager-portal/results-and-data/)
-8. [Activity and reports](https://consent.ideamart.io/docs/manager-portal/activity-and-reports/)
-9. [Payments and AI](https://consent.ideamart.io/docs/manager-portal/payments-and-ai/)
-10. [Billing](https://consent.ideamart.io/docs/manager-portal/billing/)
-11. [Team, roles and approvals](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/)
-12. [Troubleshooting and help](https://consent.ideamart.io/docs/manager-portal/troubleshooting/)
+1. [Create and launch a journey](https://docs.ideabiz.lk/consent/manager-portal/create-and-launch/)
+2. [Journey settings, stage by stage](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/)
+3. [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/)
+4. [Document uploads manual](https://docs.ideabiz.lk/consent/manager-portal/document-uploads/)
+5. [Links, QR codes and pre-filled links](https://docs.ideabiz.lk/consent/manager-portal/links-and-qr/)
+6. [Branding, wording and languages](https://docs.ideabiz.lk/consent/manager-portal/branding-and-wording/)
+7. [Results and where the data goes](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/)
+8. [Activity and reports](https://docs.ideabiz.lk/consent/manager-portal/activity-and-reports/)
+9. [Payments and AI](https://docs.ideabiz.lk/consent/manager-portal/payments-and-ai/)
+10. [Billing](https://docs.ideabiz.lk/consent/manager-portal/billing/)
+11. [Team, roles and approvals](https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/)
+12. [Troubleshooting and help](https://docs.ideabiz.lk/consent/manager-portal/troubleshooting/)
 
 ## Getting help
 
-**User Guide** in the portal menu has this guide too. For support, see [Getting help](https://consent.ideamart.io/docs/manager-portal/troubleshooting/#getting-help). Your customers manage their own consents on the [self-care portal](https://consent.ideamart.io/docs/selfcare/).
+**User Guide** in the portal menu has this guide too. For support, see [Getting help](https://docs.ideabiz.lk/consent/manager-portal/troubleshooting/#getting-help). Your customers manage their own consents on the [self-care portal](https://docs.ideabiz.lk/consent/selfcare/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/create-and-launch/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/create-and-launch/  
 Section: 4. Manager portal user guide
 
 # Create and launch a journey
@@ -3433,7 +3433,7 @@ The application whose IdeaBiz identity sends codes by SMS, subscribes and charge
 | **One of my applications** | An IdeaBiz application that already has header enrichment set up for you |
 | **New application** | Ask an admin to set up your IdeaBiz application. The page sends a request instead of creating the journey |
 
-If your business's tier does not include MSISDN Detect, you are offered only self-serve, with a note and a way to ask for an upgrade. See [Tiers](https://consent.ideamart.io/docs/manager-portal/billing/#tiers-what-your-business-may-use).
+If your business's tier does not include MSISDN Detect, you are offered only self-serve, with a note and a way to ask for an upgrade. See [Tiers](https://docs.ideabiz.lk/consent/manager-portal/billing/#tiers-what-your-business-may-use).
 
 ### 2. Describe it (optional)
 
@@ -3481,7 +3481,7 @@ Each step ends with a **Checks** card: what is fine, what needs attention and wh
 | **Result & delivery** | Where the customer returns, where the results go, and optional visit measurement (analytics) |
 | **Review & launch** | The final check, the link and QR, and the **Launch** button |
 
-Each step is explained in [Journey settings](https://consent.ideamart.io/docs/manager-portal/journey-settings/) and [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/).
+Each step is explained in [Journey settings](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/) and [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/).
 
 ## Review & launch
 
@@ -3497,12 +3497,12 @@ It also shows your **link and QR**, ready to share once you launch.
 
 **Settings review** checks that settings that depend on each other fit together, for example files set to be removed after sending but no destination that sends them, an email to the customer when the journey never asks for an email, a destination still waiting for approval, or an AI photo check with no AI budget. Each finding says what is wrong and which setting to change. Findings are advice; only blockers stop a launch.
 
-**Ask the AI for suggestions** adds a few more findings written by an AI from the same settings ([What the AI is sent](https://consent.ideamart.io/docs/manager-portal/payments-and-ai/#what-the-ai-is-sent)). It can be wrong, so check each suggestion before you act on it. The button is hidden when AI is not available.
+**Ask the AI for suggestions** adds a few more findings written by an AI from the same settings ([What the AI is sent](https://docs.ideabiz.lk/consent/manager-portal/payments-and-ai/#what-the-ai-is-sent)). It can be wrong, so check each suggestion before you act on it. The button is hidden when AI is not available.
 
 **Launch** asks you to confirm: *Customers can use its link straight away.* **Pause** asks too: *Customers on its link see it as unavailable until you launch it again.*
 
 !!! tip "Test before you share"
-    Open the link on a phone, on mobile data and on Wi-Fi, and go through the journey as a customer. Check the result arrives where you expect ([Results and where the data goes](https://consent.ideamart.io/docs/manager-portal/results-and-data/)). Then share it.
+    Open the link on a phone, on mobile data and on Wi-Fi, and go through the journey as a customer. Check the result arrives where you expect ([Results and where the data goes](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/)). Then share it.
 
 ## Advanced config
 
@@ -3538,11 +3538,11 @@ Give each journey its own **return (redirect) URL**. Otherwise its customers ret
 
 **Update the app's redirect URLs** fixes the list there and then. It changes the application for every journey on it.
 
-Only the first journey of an application gets the automatic link from your existing integrations; share every other journey with its own link. Why, and how results tell journeys apart: [Shared core app and multiple journeys](https://consent.ideamart.io/docs/consent-v2/customization/shared-core-journeys/).
+Only the first journey of an application gets the automatic link from your existing integrations; share every other journey with its own link. Why, and how results tell journeys apart: [Shared core app and multiple journeys](https://docs.ideabiz.lk/consent/consent-v2/customization/shared-core-journeys/).
 
 ## Changing a live journey
 
-Most changes apply as soon as they are saved. Some wait for approval before customers see them, such as a new sign-in provider, branding images, some wording, payment configs and file destinations. The page shows **Waiting for approval** on those. See [Approvals](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/#approvals).
+Most changes apply as soon as they are saved. Some wait for approval before customers see them, such as a new sign-in provider, branding images, some wording, payment configs and file destinations. The page shows **Waiting for approval** on those. See [Approvals](https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/#approvals).
 
 To stop new customers while you change something big, **Pause** the journey on Review & launch, then launch it again.
 
@@ -3559,12 +3559,12 @@ To stop new customers while you change something big, **Pause** the journey on R
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/journey-settings/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/journey-settings/  
 Section: 4. Manager portal user guide
 
 # Journey settings, stage by stage
 
-The **Journey setup** menu and the setup wizard list a journey's settings in the order a customer meets them. This page goes through each stage. Forms have their own page: [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/).
+The **Journey setup** menu and the setup wizard list a journey's settings in the order a customer meets them. This page goes through each stage. Forms have their own page: [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/).
 
 Choose the journey in the **app bar** first. Every page below works on that journey.
 
@@ -3584,11 +3584,11 @@ Choose the journey in the **app bar** first. Every page below works on that jour
 
 ### Landing page
 
-- **Theme**: the colours, layout and images of every page of the journey. Fine-tune it in [Branding & Themes](https://consent.ideamart.io/docs/manager-portal/branding-and-wording/).
-- **Search & sharing text**: the page title and description that search engines and shared links show. The full set, with the share image, is on **SEO & sharing** ([Branding, wording and languages](https://consent.ideamart.io/docs/manager-portal/branding-and-wording/#seo-and-sharing)).
-- **Intro screen**: an image or a video before the journey starts. See [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#intro-screen).
+- **Theme**: the colours, layout and images of every page of the journey. Fine-tune it in [Branding & Themes](https://docs.ideabiz.lk/consent/manager-portal/branding-and-wording/).
+- **Search & sharing text**: the page title and description that search engines and shared links show. The full set, with the share image, is on **SEO & sharing** ([Branding, wording and languages](https://docs.ideabiz.lk/consent/manager-portal/branding-and-wording/#seo-and-sharing)).
+- **Intro screen**: an image or a video before the journey starts. See [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/#intro-screen).
 
-**Pre-filled links** belong to this stage too: see [Links, QR codes and pre-filled links](https://consent.ideamart.io/docs/manager-portal/links-and-qr/).
+**Pre-filled links** belong to this stage too: see [Links, QR codes and pre-filled links](https://docs.ideabiz.lk/consent/manager-portal/links-and-qr/).
 
 ## 2. Identify: who the customer is
 
@@ -3598,9 +3598,9 @@ A journey can identify a customer by their **mobile number** (found automaticall
 
 - The default is number **Required** and sign-in **Optional**.
 - A journey that **subscribes or charges** the customer needs the number **Required**.
-- Your business's **tier** decides whether codes by SMS and number detection are available at all. On the Entry tier the number stays **Off**. See [Tiers](https://consent.ideamart.io/docs/manager-portal/billing/#tiers-what-your-business-may-use).
+- Your business's **tier** decides whether codes by SMS and number detection are available at all. On the Entry tier the number stays **Off**. See [Tiers](https://docs.ideabiz.lk/consent/manager-portal/billing/#tiers-what-your-business-may-use).
 
-What each choice means for the customer, common set-ups, and the checks before launch: [Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/).
+What each choice means for the customer, common set-ups, and the checks before launch: [Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/).
 
 ### Showing the detected number
 
@@ -3619,7 +3619,7 @@ For a journey that works as a simple form, set the number and sign-in to **Off**
 - the journey **must have a captcha** before it can go live;
 - contact details can't be used to subscribe or charge.
 
-Details: [Contact details without verification](https://consent.ideamart.io/docs/consent-v2/customization/authentication/#contact-details-without-verification).
+Details: [Contact details without verification](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/#contact-details-without-verification).
 
 ### How the code is sent: SMS or WhatsApp
 
@@ -3627,7 +3627,7 @@ Open **WhatsApp OTP & countries** (Identify stage).
 
 **WhatsApp senders.** Your business can bring its own WhatsApp sender: **Meta (WhatsApp Cloud API)** or **Twilio**. Choose **Who can use it**: every journey of the business, or only this journey. Use an approved WhatsApp template whose variable `{{1}}` is the code. **Test** sends a code to a number you type. Every sender waits for an admin's approval; until then codes go by SMS.
 
-**How the code is sent** (per journey): **SMS only**, **WhatsApp, SMS if WhatsApp fails**, or **WhatsApp only**. Then tick which **Sri Lankan operators** get the code on WhatsApp (none ticked means all), and list **other countries whose numbers are accepted** as two-letter codes such as `IN`, `GB`, `AE`. What each choice does, and why a WhatsApp-confirmed number can't be charged to the mobile bill: [Sending the PIN by WhatsApp](https://consent.ideamart.io/docs/consent-v2/customization/authentication/#sending-the-pin-by-whatsapp).
+**How the code is sent** (per journey): **SMS only**, **WhatsApp, SMS if WhatsApp fails**, or **WhatsApp only**. Then tick which **Sri Lankan operators** get the code on WhatsApp (none ticked means all), and list **other countries whose numbers are accepted** as two-letter codes such as `IN`, `GB`, `AE`. What each choice does, and why a WhatsApp-confirmed number can't be charged to the mobile bill: [Sending the PIN by WhatsApp](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/#sending-the-pin-by-whatsapp).
 
 ### Sign-in providers (SSO)
 
@@ -3642,11 +3642,11 @@ Open **Sign-in (SSO)**. When sign-in is on, the customer sees a sign-in step and
 - **Customers**: each journey has its own customer list, shown on the sign-in page. A returning customer is recognised by their provider account.
 - A custom provider's addresses must be `https` on the normal port and on the public internet. Icons must be uploaded to the portal; a web address for an icon is not accepted.
 
-More detail for developers: [Authentication](https://consent.ideamart.io/docs/consent-v2/customization/authentication/) and [Sign-in providers](https://consent.ideamart.io/docs/consent-v2/customization/sign-in-providers/).
+More detail for developers: [Authentication](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/) and [Sign-in providers](https://docs.ideabiz.lk/consent/consent-v2/customization/sign-in-providers/).
 
 ## 3. Form: what you ask for
 
-See [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/): form pages, form codes, every field type, files and photos, AI checks, capture guides, and what is kept of each answer. Wording is on [Branding, wording and languages](https://consent.ideamart.io/docs/manager-portal/branding-and-wording/#wording).
+See [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/): form pages, form codes, every field type, files and photos, AI checks, capture guides, and what is kept of each answer. Wording is on [Branding, wording and languages](https://docs.ideabiz.lk/consent/manager-portal/branding-and-wording/#wording).
 
 ## 4. Confirm / Subscribe: consent, subscription, payment
 
@@ -3654,7 +3654,7 @@ See [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and
 
 The **Consent** step holds what the customer reads and agrees to: your consent text in each language, with links to your terms. The customer agrees with an explicit tick, and the consent is recorded with the journey. The kind of consent follows what the journey does: an **agreement** only, a **subscription**, or a **one-time charge**.
 
-Customers can later see and withdraw their consents on the [self-care portal](https://consent.ideamart.io/docs/selfcare/). A withdrawn subscription is unsubscribed on the platform.
+Customers can later see and withdraw their consents on the [self-care portal](https://docs.ideabiz.lk/consent/selfcare/). A withdrawn subscription is unsubscribed on the platform.
 
 ### Subscribe or pay
 
@@ -3673,9 +3673,9 @@ Open **Payment methods** (App payment config). You can:
 - enter **your own merchant details** for a payment gateway, or
 - ask to use a **shared config** an admin made.
 
-Both wait for approval. Secrets are encrypted and never shown again after saving. The app page card shows how many configs you have and how many are waiting. More in [Payments and AI](https://consent.ideamart.io/docs/manager-portal/payments-and-ai/#payments).
+Both wait for approval. Secrets are encrypted and never shown again after saving. The app page card shows how many configs you have and how many are waiting. More in [Payments and AI](https://docs.ideabiz.lk/consent/manager-portal/payments-and-ai/#payments).
 
-The methods (mobile bill, card or bank, LankaQR) and which ones a customer sees on mobile data or Wi-Fi: [Payment methods](https://consent.ideamart.io/docs/consent-v2/customization/subscription-payment/#payment-methods).
+The methods (mobile bill, card or bank, LankaQR) and which ones a customer sees on mobile data or Wi-Fi: [Payment methods](https://docs.ideabiz.lk/consent/consent-v2/customization/subscription-payment/#payment-methods).
 
 ### Add-ons and packs
 
@@ -3685,7 +3685,7 @@ Open **Add-ons & packs**.
 - Add a **pack** with its code, what it picks, an expiry date and how many completed journeys may use it.
 - Turn on **accept pack codes**, and the subscription step shows **Have a pack code?**
 
-How add-ons and packs behave, and what you receive: [Add-ons and packs](https://consent.ideamart.io/docs/consent-v2/customization/add-ons-packs/).
+How add-ons and packs behave, and what you receive: [Add-ons and packs](https://docs.ideabiz.lk/consent/consent-v2/customization/add-ons-packs/).
 
 ## 5. Security (optional): who may get in
 
@@ -3699,7 +3699,7 @@ Tick **Enabled**, then choose:
 - **Mode**: **HIDDEN** (invisible, recommended) or **MANAGED** (the customer sees the box);
 - **If Cloudflare can't be reached** and **If the check fails**: block the customer, or continue.
 
-What each failure choice does and the error codes: [Captcha](https://consent.ideamart.io/docs/consent-v2/customization/authentication/#captcha). A journey that verifies nobody needs a captcha before it can go live; only an admin can waive this.
+What each failure choice does and the error codes: [Captcha](https://docs.ideabiz.lk/consent/consent-v2/customization/authentication/#captcha). A journey that verifies nobody needs a captcha before it can go live; only an admin can waive this.
 
 ### Fraud protection
 
@@ -3719,7 +3719,7 @@ In **Journey settings**, **Open from** and **Close at** (Sri Lanka time; empty m
 
 ### Eligibility token (one link, one journey)
 
-Require a one-time token to start the journey: your system asks for a token, then sends the customer to the link with `?token=`, and the token is used up by one journey. Choose what the customer sees when the token is missing, not valid, already used or expired: an **error page**, or a **redirect to your https address**. The key for direct calls is shown once when you make it. How your system gets a token, and the codes: [Eligibility token](https://consent.ideamart.io/docs/consent-v2/entry-token/).
+Require a one-time token to start the journey: your system asks for a token, then sends the customer to the link with `?token=`, and the token is used up by one journey. Choose what the customer sees when the token is missing, not valid, already used or expired: an **error page**, or a **redirect to your https address**. The key for direct calls is shown once when you make it. How your system gets a token, and the codes: [Eligibility token](https://docs.ideabiz.lk/consent/consent-v2/entry-token/).
 
 ## 6. Delivery (optional): where the result goes
 
@@ -3733,7 +3733,7 @@ In **Result & delivery**, or **Advanced config → Journey settings**:
 
 ### Where the data goes
 
-Destinations, files and the live results screen: see [Results and where the data goes](https://consent.ideamart.io/docs/manager-portal/results-and-data/).
+Destinations, files and the live results screen: see [Results and where the data goes](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/).
 
 ### Measure visits
 
@@ -3741,12 +3741,12 @@ Destinations, files and the live results screen: see [Results and where the data
 
 ## 7. Review & launch
 
-See [Review & launch](https://consent.ideamart.io/docs/manager-portal/create-and-launch/#review-launch).
+See [Review & launch](https://docs.ideabiz.lk/consent/manager-portal/create-and-launch/#review-launch).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/forms-and-fields/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/  
 Section: 4. Manager portal user guide
 
 # Forms and fields
@@ -3761,7 +3761,7 @@ Fields can be split over several pages. Customers move with **Continue** and **B
 
 Give a form a **form code** (letters, numbers, `-` and `_`), and `?form=CODE` on the journey link opens the journey at that form. Each form also has **In the normal flow** (*Yes, by its show rule* or *No, only when the link has its code*) and **After this form** (*Go to the next form that is shown* or *End the forms here*).
 
-For a separate form on the same journey, for example one campaign's own questions: give it a code, take it out of the normal flow, and end the forms after it. How show rules and form codes behave, with common set-ups: [Multiple forms and show-rules](https://consent.ideamart.io/docs/consent-v2/customization/forms-show-rules/).
+For a separate form on the same journey, for example one campaign's own questions: give it a code, take it out of the normal flow, and end the forms after it. How show rules and form codes behave, with common set-ups: [Multiple forms and show-rules](https://docs.ideabiz.lk/consent/consent-v2/customization/forms-show-rules/).
 
 ### Show the customer's details and earlier answers
 
@@ -3796,7 +3796,7 @@ A box the customer signs in with a finger or a mouse. It has a "Sign here" line;
 
 ### Voice recording
 
-The customer records their voice in the browser, and the recording can be played in the journey's report. Choose who writes the text (nobody, the browser, or the AI, which uses the journey's AI budget), the languages (English, Sinhala, Tamil) and the longest recording (5 to 300 seconds, 60 by default). What each choice does and what the answer looks like: [Voice recording](https://consent.ideamart.io/docs/consent-v2/customization/custom-fields/#voice-recording).
+The customer records their voice in the browser, and the recording can be played in the journey's report. Choose who writes the text (nobody, the browser, or the AI, which uses the journey's AI budget), the languages (English, Sinhala, Tamil) and the longest recording (5 to 300 seconds, 60 by default). What each choice does and what the answer looks like: [Voice recording](https://docs.ideabiz.lk/consent/consent-v2/customization/custom-fields/#voice-recording).
 
 ### Fill a field from the link
 
@@ -3807,11 +3807,11 @@ Tick **Fill this field from the link** and choose a parameter name, for example 
 - If the link has no value, the field works as normal.
 - Photo, signature, location, QR and link fields can't be filled this way.
 
-For many customers at once, use [pre-filled links](https://consent.ideamart.io/docs/manager-portal/links-and-qr/#pre-filled-links) instead.
+For many customers at once, use [pre-filled links](https://docs.ideabiz.lk/consent/manager-portal/links-and-qr/#pre-filled-links) instead.
 
 ### Photos, documents and camera
 
-Photo, PDF and live camera fields, capture guides, AI checks, reading details from a document, **Use your phone**, and where the files go: see the [Document uploads manual](https://consent.ideamart.io/docs/manager-portal/document-uploads/).
+Photo, PDF and live camera fields, capture guides, AI checks, reading details from a document, **Use your phone**, and where the files go: see the [Document uploads manual](https://docs.ideabiz.lk/consent/manager-portal/document-uploads/).
 
 ### Location
 
@@ -3840,7 +3840,7 @@ Under each text, number, date, email, web address or choice field, **What we kee
 
 Your destinations still receive the **real** answer. Only the copy kept here changes, once sending has finished, or after 24 hours if a destination is down. A rule applies from the moment an answer is given: changing it later never changes answers already captured. Results and reports show the kept form; a removed answer shows as empty, with its length.
 
-Photos and files have their own setting: see [Keeping the files here or not](https://consent.ideamart.io/docs/manager-portal/results-and-data/#keeping-the-files-here-or-not).
+Photos and files have their own setting: see [Keeping the files here or not](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/#keeping-the-files-here-or-not).
 
 ## Intro screen
 
@@ -3859,12 +3859,12 @@ When you upload an image (share image, intro image, example photos, logos), a cr
 
 ## Developer reference
 
-How answers arrive in notifications and the lookup API: [Custom fields](https://consent.ideamart.io/docs/consent-v2/customization/custom-fields/) and [Multiple forms and show-rules](https://consent.ideamart.io/docs/consent-v2/customization/forms-show-rules/).
+How answers arrive in notifications and the lookup API: [Custom fields](https://docs.ideabiz.lk/consent/consent-v2/customization/custom-fields/) and [Multiple forms and show-rules](https://docs.ideabiz.lk/consent/consent-v2/customization/forms-show-rules/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/document-uploads/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/document-uploads/  
 Section: 4. Manager portal user guide
 
 # Document uploads manual
@@ -3945,7 +3945,7 @@ The AI fills only empty fields, and every value still goes through that field's 
 
 ### Budget
 
-AI checks run only when AI is on for the journey and it has a monthly budget, which IdeaBiz sets. Use, cost and recent checks are on **AI usage**. See [Payments and AI](https://consent.ideamart.io/docs/manager-portal/payments-and-ai/#ai).
+AI checks run only when AI is on for the journey and it has a monthly budget, which IdeaBiz sets. Use, cost and recent checks are on **AI usage**. See [Payments and AI](https://docs.ideabiz.lk/consent/manager-portal/payments-and-ai/#ai).
 
 ## 4. Let the customer use their phone
 
@@ -3985,14 +3985,14 @@ Every upload is checked on our servers, whatever the AI setting:
 | *Please confirm the details before you continue* | The details read from the document must be confirmed | Tick that they are correct |
 | *We couldn't save your file* | A problem on our side | Try again a little later |
 
-The codes behind these (`E6010` to `E6021`) are in [Error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/).
+The codes behind these (`E6010` to `E6021`) are in [Error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/).
 
 ## 7. Where the files are kept
 
 - Files are stored **encrypted**, in a folder for your journey only, under random names. The customer's own file name is kept only as a label.
 - Files are **never** sent inside a notification or callback. A notification says how many files a field has, for example `2 files`.
-- To send the files themselves somewhere, add a **File push** destination: a **Google Drive**, **OneDrive** or **Dropbox folder**, **Cloud storage**, an **SFTP server** or **HTTPS push**. Tick the file fields to send. A new cloud storage, SFTP or HTTPS push destination waits for an admin's approval. A Google Sheet, Excel table or CSV gets the data only. See [Google Drive, OneDrive and Dropbox folders](https://consent.ideamart.io/docs/manager-portal/results-and-data/#google-drive-onedrive-and-dropbox-folders) and [Cloud storage, SFTP and HTTPS file push](https://consent.ideamart.io/docs/manager-portal/results-and-data/#cloud-storage-sftp-and-https-file-push).
-- Choose whether we keep a copy after sending: **Keep them here** (default), **Keep them only if sending fails**, or **Do not keep them (strict)**. See [Keeping the files here or not](https://consent.ideamart.io/docs/manager-portal/results-and-data/#keeping-the-files-here-or-not).
+- To send the files themselves somewhere, add a **File push** destination: a **Google Drive**, **OneDrive** or **Dropbox folder**, **Cloud storage**, an **SFTP server** or **HTTPS push**. Tick the file fields to send. A new cloud storage, SFTP or HTTPS push destination waits for an admin's approval. A Google Sheet, Excel table or CSV gets the data only. See [Google Drive, OneDrive and Dropbox folders](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/#google-drive-onedrive-and-dropbox-folders) and [Cloud storage, SFTP and HTTPS file push](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/#cloud-storage-sftp-and-https-file-push).
+- Choose whether we keep a copy after sending: **Keep them here** (default), **Keep them only if sending fails**, or **Do not keep them (strict)**. See [Keeping the files here or not](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/#keeping-the-files-here-or-not).
 
 ## 8. Finding the files afterwards
 
@@ -4015,13 +4015,13 @@ The codes behind these (`E6010` to `E6021`) are in [Error codes](https://consent
 
 ## Related
 
-- [Forms and fields](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/): every other field type, and what is kept of each answer.
-- [Custom fields](https://consent.ideamart.io/docs/consent-v2/customization/custom-fields/#photos-pdfs-and-camera): the same rules, for developers, with what arrives in the notification.
+- [Forms and fields](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/): every other field type, and what is kept of each answer.
+- [Custom fields](https://docs.ideabiz.lk/consent/consent-v2/customization/custom-fields/#photos-pdfs-and-camera): the same rules, for developers, with what arrives in the notification.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/links-and-qr/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/links-and-qr/  
 Section: 4. Manager portal user guide
 
 # Links, QR codes and pre-filled links
@@ -4036,7 +4036,7 @@ The link is on the journey card of the app page, with **Copy**, and in the wizar
 https://consent.ideamart.io/v2/offer/<link name>
 ```
 
-The word `offer` can be another word you choose (see [The word in your link](https://consent.ideamart.io/docs/manager-portal/journey-settings/#basics-link)).
+The word `offer` can be another word you choose (see [The word in your link](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/#basics-link)).
 
 ### Options you can add to the link
 
@@ -4045,11 +4045,11 @@ The word `offer` can be another word you choose (see [The word in your link](htt
 | Add | Does |
 |---|---|
 | `?theme_code=CODE` | Opens with one of your custom themes (`?theme=sub` the alternate theme) |
-| `?form=CODE` | Starts at the form with that [form code](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#form-codes) |
+| `?form=CODE` | Starts at the form with that [form code](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/#form-codes) |
 | `?code=1` | Opens straight to the **Have a link code?** box |
-| `?<parameter>=value` | Fills a field set to [fill from the link](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#fill-a-field-from-the-link) |
+| `?<parameter>=value` | Fills a field set to [fill from the link](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/#fill-a-field-from-the-link) |
 
-Every other parameter, and how values are checked: [Request parameters](https://consent.ideamart.io/docs/consent-v2/request-parameters/).
+Every other parameter, and how values are checked: [Request parameters](https://docs.ideabiz.lk/consent/consent-v2/request-parameters/).
 
 ### The Integrations page
 
@@ -4077,13 +4077,13 @@ You can:
 
 Each link has a full link (`.../v2/offer/<link name>/K7M3QXR`), a short link (`https://consent.ideamart.io/s/K7M3QXR`), its link code and an 8-digit access code. The link carries only the code: the values, the lock and the offer stay on our side, so editing the link can't change them.
 
-**Form filler** users in your team work only here. See [Roles](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/#roles).
+**Form filler** users in your team work only here. See [Roles](https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/#roles).
 
-What the customer sees, which fields are never pre-filled, and the API for creating links from your own system: [Variants and pre-filled links](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/#pre-filled-links).
+What the customer sees, which fields are never pre-filled, and the API for creating links from your own system: [Variants and pre-filled links](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/#pre-filled-links).
 
 ### How a customer uses a code
 
-A customer who has a code but not the link can type it: a **link code** on the landing page (**Have a link code?**, or send them `.../v2/offer/<link name>?code=1`), an **8-digit access code** on the form step, or a **pack code** on the subscription step when the journey accepts pack codes. When code entry is offered, and how it is protected against guessing: [Entering a code by hand](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/#entering-a-code-by-hand).
+A customer who has a code but not the link can type it: a **link code** on the landing page (**Have a link code?**, or send them `.../v2/offer/<link name>?code=1`), an **8-digit access code** on the form step, or a **pack code** on the subscription step when the journey accepts pack codes. When code entry is offered, and how it is protected against guessing: [Entering a code by hand](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/#entering-a-code-by-hand).
 
 ## Link pages
 
@@ -4104,12 +4104,12 @@ Open **Link pages** (under Journeys), or your business on **Businesses & Users**
 
 ## Variants
 
-A **variant** is a second part of the link, for example `/v2/offer/summer-promo/sports-pack`, that presets packs, the charge amount, the theme, the banner, the language or field defaults for a campaign. Variants are set up with IdeaBiz during onboarding. See [Variants and pre-filled links](https://consent.ideamart.io/docs/consent-v2/customization/variants-prefilled-links/).
+A **variant** is a second part of the link, for example `/v2/offer/summer-promo/sports-pack`, that presets packs, the charge amount, the theme, the banner, the language or field defaults for a campaign. Variants are set up with IdeaBiz during onboarding. See [Variants and pre-filled links](https://docs.ideabiz.lk/consent/consent-v2/customization/variants-prefilled-links/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/branding-and-wording/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/branding-and-wording/  
 Section: 4. Manager portal user guide
 
 # Branding, wording and languages
@@ -4131,7 +4131,7 @@ Each journey has **one default theme**, which every customer sees, plus **custom
 
 On the **App** tab you can also:
 
-- **Upload images** for each theme: logo, background and banners. Sizes are checked against the layout; a wrong size shows a warning but is not blocked. A crop window opens first (see [Cropping images](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#cropping-images)).
+- **Upload images** for each theme: logo, background and banners. Sizes are checked against the layout; a wrong size shows a warning but is not blocked. A crop window opens first (see [Cropping images](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/#cropping-images)).
 - **Override the theme's colours** for this journey only. Leave a colour blank to keep the theme's.
 - **Pick the journey's footer.** Footers are kept on the **Footers** page. One footer can be the default for every journey that has none of its own.
 
@@ -4158,7 +4158,7 @@ Open **Wording** (Form stage) to change the text customers see, per language. Le
 - A link can choose a language with `?lang=si`, `ta` or `en`. A choice the customer makes on the page wins for the rest of the journey.
 - Text you write (consent text, fields, options) is translated on the **Wording** page. The checklist shows what is still untranslated.
 
-Developer detail: [Languages](https://consent.ideamart.io/docs/consent-v2/customization/languages/).
+Developer detail: [Languages](https://docs.ideabiz.lk/consent/consent-v2/customization/languages/).
 
 ## SEO and sharing
 
@@ -4186,7 +4186,7 @@ Journey links can appear in search results, because many businesses want that. I
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/results-and-data/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/results-and-data/  
 Section: 4. Manager portal user guide
 
 # Results and where the data goes
@@ -4254,9 +4254,9 @@ The data file is **JSON** (`result.json`, every detail) or **CSV** (`result.csv`
 3. Choose how we sign in to your server: nothing, a bearer token, basic user and password, or a signed body (HMAC). Secrets are saved once and never shown again.
 4. Press **Send test** to see whether your server answers.
 
-The message format: [Notifications](https://consent.ideamart.io/docs/consent-v2/notifications/). Always confirm a result with the [lookup API](https://consent.ideamart.io/docs/consent-v2/lookup-api/) before you give the customer anything of value.
+The message format: [Notifications](https://docs.ideabiz.lk/consent/consent-v2/notifications/). Always confirm a result with the [lookup API](https://docs.ideabiz.lk/consent/consent-v2/lookup-api/) before you give the customer anything of value.
 
-**Native or TMF format.** Pick **Callback URL** for the native format (flat, every field), or **Callback URL (TMF format)** for systems that already use TM Forum Open APIs. You can add both while you move over; each gets its own copy. For the lookup API in TMF format, your developers subscribe to it on the IdeaBiz store. Which TMF specification covers what: [TM Forum (TMF) reference](https://consent.ideamart.io/docs/tmf/).
+**Native or TMF format.** Pick **Callback URL** for the native format (flat, every field), or **Callback URL (TMF format)** for systems that already use TM Forum Open APIs. You can add both while you move over; each gets its own copy. For the lookup API in TMF format, your developers subscribe to it on the IdeaBiz store. Which TMF specification covers what: [TM Forum (TMF) reference](https://docs.ideabiz.lk/consent/tmf/).
 
 ### Google Sheet
 
@@ -4323,7 +4323,7 @@ These send the **data file** (`result.json` or `result.csv`), the **files** cust
 5. If a check fails you see the reason. When our servers time out or are refused, a firewall opening may be needed: contact IdeaBiz support.
 6. Press **Save**. A new destination, or a change to its address, bucket, folder or keys, **waits for an admin's approval**. Nothing is sent until it is approved.
 
-Each file's delivery is recorded, and a retry sends only what failed. The folder layout and the format your server receives: [Files and results to your storage](https://consent.ideamart.io/docs/consent-v2/notifications/#files-and-results-to-your-storage).
+Each file's delivery is recorded, and a retry sends only what failed. The folder layout and the format your server receives: [Files and results to your storage](https://docs.ideabiz.lk/consent/consent-v2/notifications/#files-and-results-to-your-storage).
 
 ### Keeping the files here or not
 
@@ -4337,7 +4337,7 @@ In **Advanced config → Journey settings → Customer files after they are sent
 
 The second and third need a file push destination that sends files (a Drive, OneDrive or Dropbox folder, cloud storage, SFTP or HTTPS push). While the customer is in the journey, the file is held here encrypted, and for up to 24 hours more while sending is retried. If a journey has no such destination, nothing is deleted. The record of each file's delivery is always kept.
 
-For answers to questions, see [What we keep of an answer](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#what-we-keep-of-an-answer).
+For answers to questions, see [What we keep of an answer](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/#what-we-keep-of-an-answer).
 
 ### Good to know
 
@@ -4374,7 +4374,7 @@ It has a dark or light background, and the controls fade when the mouse is still
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/activity-and-reports/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/activity-and-reports/  
 Section: 4. Manager portal user guide
 
 # Activity and reports
@@ -4413,16 +4413,16 @@ Each transaction has a reference (`EXT-...`). Your own `ref` from the link is sh
 
 ## Results and live view
 
-Answers as cards, tables, charts and a live presenter screen: see [Results and live view](https://consent.ideamart.io/docs/manager-portal/results-and-data/#results-and-live-view).
+Answers as cards, tables, charts and a live presenter screen: see [Results and live view](https://docs.ideabiz.lk/consent/manager-portal/results-and-data/#results-and-live-view).
 
 ## Printable summary
 
-**Summary / Print** on the app page ([The app page](https://consent.ideamart.io/docs/manager-portal/create-and-launch/#the-app-page)) puts every setting on one page. Use it to review a journey with someone who has no portal access.
+**Summary / Print** on the app page ([The app page](https://docs.ideabiz.lk/consent/manager-portal/create-and-launch/#the-app-page)) puts every setting on one page. Use it to review a journey with someone who has no portal access.
 
 ## Privacy in reports
 
 - Mobile numbers are always masked, for example `9477*****67`.
-- Answers follow your [What we keep of an answer](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#what-we-keep-of-an-answer) choice.
+- Answers follow your [What we keep of an answer](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/#what-we-keep-of-an-answer) choice.
 - Showing personal details on the results screen is recorded in the audit log.
 - A Finance user sees transactions, payments, statistics and results, read only, and not customers' uploaded files.
 
@@ -4432,17 +4432,17 @@ Answers as cards, tables, charts and a live presenter screen: see [Results and l
 |---|---|
 | "I never got the code" | **OTP Txns**: was it sent, did it fail, did they ask too often? |
 | "I paid but nothing happened" | **Payment Transactions**, then the journey report's events |
-| "I want to stop my subscription" | Point them to the [self-care portal](https://consent.ideamart.io/docs/selfcare/), where they can unsubscribe themselves |
-| "The link doesn't open" | Is the journey live? Its open times? See [Troubleshooting](https://consent.ideamart.io/docs/manager-portal/troubleshooting/) |
+| "I want to stop my subscription" | Point them to the [self-care portal](https://docs.ideabiz.lk/consent/selfcare/), where they can unsubscribe themselves |
+| "The link doesn't open" | Is the journey live? Its open times? See [Troubleshooting](https://docs.ideabiz.lk/consent/manager-portal/troubleshooting/) |
 
 ## Subscribers
 
-**Subscribers** (in the menu under Transactions) lists the customers who gave consent on a journey. Pick a journey, filter by state, or find one number. Click a row to see the pack, dates and history. An Owner or Manager can unsubscribe a customer by typing their full number. You only see journeys of your business, and every search and unsubscribe is recorded in the audit log. The [Mobile view](https://consent.ideamart.io/docs/manager-portal/mobile-view/) has the same feature for phones.
+**Subscribers** (in the menu under Transactions) lists the customers who gave consent on a journey. Pick a journey, filter by state, or find one number. Click a row to see the pack, dates and history. An Owner or Manager can unsubscribe a customer by typing their full number. You only see journeys of your business, and every search and unsubscribe is recorded in the audit log. The [Mobile view](https://docs.ideabiz.lk/consent/manager-portal/mobile-view/) has the same feature for phones.
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/payments-and-ai/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/payments-and-ai/  
 Section: 4. Manager portal user guide
 
 # Payments and AI
@@ -4460,9 +4460,9 @@ Open **Payment methods** (Confirm / Subscribe stage), also called **App payment 
 
 The app page card shows how many payment configs the journey has and how many are waiting.
 
-Operator billing (charging the customer's mobile bill) and subscriptions run under your IdeaBiz application and are set in the **Subscribe or pay** step. Which methods a customer sees depends on their connection and on what is on for your journey: see [Payment methods](https://consent.ideamart.io/docs/manager-portal/journey-settings/#payment-methods).
+Operator billing (charging the customer's mobile bill) and subscriptions run under your IdeaBiz application and are set in the **Subscribe or pay** step. Which methods a customer sees depends on their connection and on what is on for your journey: see [Payment methods](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/#payment-methods).
 
-Every payment result is confirmed with the provider on our servers. The customer's browser coming back is never trusted on its own. See **Payment Transactions** in [Activity and reports](https://consent.ideamart.io/docs/manager-portal/activity-and-reports/#payment-transactions).
+Every payment result is confirmed with the provider on our servers. The customer's browser coming back is never trusted on its own. See **Payment Transactions** in [Activity and reports](https://docs.ideabiz.lk/consent/manager-portal/activity-and-reports/#payment-transactions).
 
 ## AI
 
@@ -4470,7 +4470,7 @@ AI helps in several places. Each one is optional.
 
 | Where | What the AI does |
 |---|---|
-| Photo, PDF and camera fields | Checks the file against your rule, and reads details into other fields ([Document uploads manual](https://consent.ideamart.io/docs/manager-portal/document-uploads/#3-check-the-document-with-ai-optional)) |
+| Photo, PDF and camera fields | Checks the file against your rule, and reads details into other fields ([Document uploads manual](https://docs.ideabiz.lk/consent/manager-portal/document-uploads/#3-check-the-document-with-ai-optional)) |
 | Voice recording fields | Writes the text of the recording |
 | New journey | Suggests a form and consent text from your description |
 | SEO & sharing | Writes the title, description, keywords and share texts |
@@ -4499,7 +4499,7 @@ Open **AI usage** (Form stage: *AI checks & budget*).
 - **What a credit counts**: either the tokens a check really used, or one document (the same file checked again is free).
 - The page shows this month's credits: billed, included (free), charged (pay as you go), and actual. When the month's ceiling is reached, new checks stop, and files are still accepted.
 
-Charged AI credits appear on your invoice as their own line. See [Billing](https://consent.ideamart.io/docs/manager-portal/billing/).
+Charged AI credits appear on your invoice as their own line. See [Billing](https://docs.ideabiz.lk/consent/manager-portal/billing/).
 
 ### Bring your own AI account
 
@@ -4516,7 +4516,7 @@ The AI can be wrong. Customers confirm what it read, and you should check its su
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/billing/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/billing/  
 Section: 4. Manager portal user guide
 
 # Billing
@@ -4546,7 +4546,7 @@ The invoice line keeps the app's real number of completed journeys and says how 
 
 A pack can also have a **one-time charge**, billed once on the invoice for the month the app's pack starts, as its own line.
 
-AI credits charged as pay as you go (see [Payments and AI](https://consent.ideamart.io/docs/manager-portal/payments-and-ai/#models-and-credits)) can be charged a price each. Rental, journeys and AI credits are separate lines on an invoice.
+AI credits charged as pay as you go (see [Payments and AI](https://docs.ideabiz.lk/consent/manager-portal/payments-and-ai/#models-and-credits)) can be charged a price each. Rental, journeys and AI credits are separate lines on an invoice.
 
 ### Journey limits
 
@@ -4624,18 +4624,18 @@ The same limits apply while customers are in a journey, so a lower tier holds th
 
 ## Journeys without an application (self-serve)
 
-On **New journey**, choose **Self-serve**: no IdeaBiz application is needed. Pick a business, a name, where customers return to and a **public pack**. The journey is made switched off, with no authentication. You set it up and launch it in the wizard as usual. See [Create and launch a journey](https://consent.ideamart.io/docs/manager-portal/create-and-launch/#new-journey).
+On **New journey**, choose **Self-serve**: no IdeaBiz application is needed. Pick a business, a name, where customers return to and a **public pack**. The journey is made switched off, with no authentication. You set it up and launch it in the wizard as usual. See [Create and launch a journey](https://docs.ideabiz.lk/consent/manager-portal/create-and-launch/#new-journey).
 
 ## What IdeaBiz does
 
 Working out and issuing invoices, marking them paid, tax profiles and invoice looks, attaching or ending packs, trials, AI limits and tiers are done by IdeaBiz billing staff and admins. Ask IdeaBiz support about any invoice.
 
-More for developers and finance teams: [Billing, limits and usage reports](https://consent.ideamart.io/docs/consent-v2/billing/).
+More for developers and finance teams: [Billing, limits and usage reports](https://docs.ideabiz.lk/consent/consent-v2/billing/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/mobile-view/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/mobile-view/  
 Section: 4. Manager portal user guide
 
 # Mobile view
@@ -4683,7 +4683,7 @@ Things to know:
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/team-and-approvals/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/  
 Section: 4. Manager portal user guide
 
 # Team, roles and approvals
@@ -4695,7 +4695,7 @@ Open **Businesses & Users** (Subscriptions & billing) to share apps with your te
 - Every user has a **default business**, which holds the apps they create.
 - The business **owner** adds people by email, gives each a role, and moves apps in or out of the business.
 - A person can belong to several businesses, with a different role in each.
-- Each business page also has its **link pages** ([Link pages](https://consent.ideamart.io/docs/manager-portal/links-and-qr/#link-pages)) and **company sign-in** (below).
+- Each business page also has its **link pages** ([Link pages](https://docs.ideabiz.lk/consent/manager-portal/links-and-qr/#link-pages)) and **company sign-in** (below).
 
 ## Roles
 
@@ -4784,7 +4784,7 @@ Open **Company browser** (Subscriptions & billing) to see one of your businesses
 
 ---
 
-Source: https://consent.ideamart.io/docs/manager-portal/troubleshooting/  
+Source: https://docs.ideabiz.lk/consent/manager-portal/troubleshooting/  
 Section: 4. Manager portal user guide
 
 # Troubleshooting and help
@@ -4815,8 +4815,8 @@ These pages come from the platform itself, before the portal loads. Your custome
 | Problem | What to do |
 |---|---|
 | **Launch** is greyed out | Fix every blocker on **Review & launch**. Each one has a **Fix** link |
-| The number step is missing | Your tier may not include codes by SMS or MSISDN Detect. See [Tiers](https://consent.ideamart.io/docs/manager-portal/billing/#tiers-what-your-business-may-use) |
-| A setting says **Waiting for approval** | An admin, or your business owner, must approve it. See [Approvals](https://consent.ideamart.io/docs/manager-portal/team-and-approvals/#approvals) |
+| The number step is missing | Your tier may not include codes by SMS or MSISDN Detect. See [Tiers](https://docs.ideabiz.lk/consent/manager-portal/billing/#tiers-what-your-business-may-use) |
+| A setting says **Waiting for approval** | An admin, or your business owner, must approve it. See [Approvals](https://docs.ideabiz.lk/consent/manager-portal/team-and-approvals/#approvals) |
 | A Connect button is greyed out | The Google, Microsoft or Dropbox connection is not set up on the platform yet. Ask IdeaBiz support |
 | The preview doesn't show my change | Save, then **Reload** the preview |
 | A captcha is demanded | A journey that verifies nobody needs a captcha before it can go live |
@@ -4828,22 +4828,22 @@ These pages come from the platform itself, before the portal loads. Your custome
 | The journey is not available | The journey is off or paused | Launch it on **Review & launch** |
 | *Not open yet* (`E1012`) | Before the journey's open time | Check **Open from** in Journey settings |
 | *This has closed* (`E1013`) | After the close time | Check **Close at** |
-| *Limit reached* (`E1030`) | The app reached its pack's daily or monthly journey limit | Wait for the next day or month, or [ask for a pack change](https://consent.ideamart.io/docs/manager-portal/billing/#asking-for-a-pack-change) |
+| *Limit reached* (`E1030`) | The app reached its pack's daily or monthly journey limit | Wait for the next day or month, or [ask for a pack change](https://docs.ideabiz.lk/consent/manager-portal/billing/#asking-for-a-pack-change) |
 | *This link has already been used* (`E1011`) | A pre-filled link reached its number of uses | Make a new link, or raise its uses |
-| *This service isn't available here* | Outside the countries the journey or the platform allows | See [Countries and regions](https://consent.ideamart.io/docs/manager-portal/journey-settings/#countries-and-regions) |
+| *This service isn't available here* | Outside the countries the journey or the platform allows | See [Countries and regions](https://docs.ideabiz.lk/consent/manager-portal/journey-settings/#countries-and-regions) |
 | The number is not found automatically | Detection works only on Sri Lankan mobile data, not on Wi-Fi | The customer types the number and gets a code |
 | No code arrives | See **OTP Txns** for the send result. Codes have resend limits and cooldowns | Check the number, wait, then resend |
 
-Every journey error code: [Consent v2 error codes](https://consent.ideamart.io/docs/consent-v2/error-codes/).
+Every journey error code: [Consent v2 error codes](https://docs.ideabiz.lk/consent/consent-v2/error-codes/).
 
 ## Results
 
 | Problem | What to do |
 |---|---|
 | Nothing arrives at my destination | Is it approved, connected and switched on? Press **Send test**. For cloud storage or SFTP, run **Check connection** and **Validate sign-in** |
-| My server says the message is invalid | Check the format you picked (native or TMF) and your sign-in method. See [Notifications](https://consent.ideamart.io/docs/consent-v2/notifications/) |
-| An answer is empty in reports | The field keeps a masked, hashed or no copy of the answer. Your destinations still got the real one. See [What we keep of an answer](https://consent.ideamart.io/docs/manager-portal/forms-and-fields/#what-we-keep-of-an-answer) |
-| AI checks don't run | AI is off for the journey, or its budget is used up. Files are still accepted. See [AI usage and budget](https://consent.ideamart.io/docs/manager-portal/payments-and-ai/#ai-usage-and-budget) |
+| My server says the message is invalid | Check the format you picked (native or TMF) and your sign-in method. See [Notifications](https://docs.ideabiz.lk/consent/consent-v2/notifications/) |
+| An answer is empty in reports | The field keeps a masked, hashed or no copy of the answer. Your destinations still got the real one. See [What we keep of an answer](https://docs.ideabiz.lk/consent/manager-portal/forms-and-fields/#what-we-keep-of-an-answer) |
+| AI checks don't run | AI is off for the journey, or its budget is used up. Files are still accepted. See [AI usage and budget](https://docs.ideabiz.lk/consent/manager-portal/payments-and-ai/#ai-usage-and-budget) |
 
 ## Getting help
 
@@ -4860,7 +4860,7 @@ Never send a customer's full mobile number, an ID document or a password by emai
 
 ---
 
-Source: https://consent.ideamart.io/docs/selfcare/  
+Source: https://docs.ideabiz.lk/consent/selfcare/  
 Section: 5. Self-care portal user guide
 
 # Self-care portal user guide
@@ -4901,16 +4901,16 @@ After you sign in you see four tabs:
 
 ## In this guide
 
-1. [Sign in](https://consent.ideamart.io/docs/selfcare/sign-in/)
-2. [Your consents and subscriptions](https://consent.ideamart.io/docs/selfcare/consents/)
-3. [Your profile, numbers and emails](https://consent.ideamart.io/docs/selfcare/profile/)
-4. [Messages and help](https://consent.ideamart.io/docs/selfcare/troubleshooting/)
+1. [Sign in](https://docs.ideabiz.lk/consent/selfcare/sign-in/)
+2. [Your consents and subscriptions](https://docs.ideabiz.lk/consent/selfcare/consents/)
+3. [Your profile, numbers and emails](https://docs.ideabiz.lk/consent/selfcare/profile/)
+4. [Messages and help](https://docs.ideabiz.lk/consent/selfcare/troubleshooting/)
 
 ## Your privacy and safety
 
 - Your numbers and emails are stored encrypted. The page shows numbers masked, for example `9477*****67`.
 - You are signed out after 30 minutes without activity, and after 12 hours at the most.
-- Codes expire quickly, and only a few wrong tries are allowed. See [Sign in](https://consent.ideamart.io/docs/selfcare/sign-in/#codes-and-limits).
+- Codes expire quickly, and only a few wrong tries are allowed. See [Sign in](https://docs.ideabiz.lk/consent/selfcare/sign-in/#codes-and-limits).
 - A number or email belongs to one profile only.
 - IdeaBiz customer care can help you with your profile. Anything they do on it shows in your **Recent activity**.
 
@@ -4919,14 +4919,14 @@ After you sign in you see four tabs:
 
 ## Getting help
 
-How to reach IdeaBiz customer care is on [Messages and help](https://consent.ideamart.io/docs/selfcare/troubleshooting/#contact). For a question about a service itself (what it offers, a refund, a charge you don't recognise), contact the company that runs it. Its name is on the consent.
+How to reach IdeaBiz customer care is on [Messages and help](https://docs.ideabiz.lk/consent/selfcare/troubleshooting/#contact). For a question about a service itself (what it offers, a refund, a charge you don't recognise), contact the company that runs it. Its name is on the consent.
 
-Businesses that run journeys: see the [manager portal user guide](https://consent.ideamart.io/docs/manager-portal/).
+Businesses that run journeys: see the [manager portal user guide](https://docs.ideabiz.lk/consent/manager-portal/).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/selfcare/sign-in/  
+Source: https://docs.ideabiz.lk/consent/selfcare/sign-in/  
 Section: 5. Self-care portal user guide
 
 # Sign in
@@ -4958,7 +4958,7 @@ Didn't get the SMS? Wait a moment, then press **Resend code**.
 
 Check your spam or junk folder if the email doesn't arrive.
 
-An email-only profile can sign in, but shows no consents until you [add a mobile number](https://consent.ideamart.io/docs/selfcare/profile/#mobile-numbers). Consents are found by number.
+An email-only profile can sign in, but shows no consents until you [add a mobile number](https://docs.ideabiz.lk/consent/selfcare/profile/#mobile-numbers). Consents are found by number.
 
 ## With Ideamart SSO
 
@@ -4981,18 +4981,18 @@ There is also a limit on codes from one network each hour. If you reach a limit,
 
 - You stay signed in for up to **12 hours**, and are signed out after **30 minutes** without activity. You then see *Your session has ended. Sign in again.*
 - **Sign out** (top of the page) ends your session on this device.
-- To sign out another device, use **Sign-in activity** on your [Profile](https://consent.ideamart.io/docs/selfcare/profile/#sign-in-activity).
+- To sign out another device, use **Sign-in activity** on your [Profile](https://docs.ideabiz.lk/consent/selfcare/profile/#sign-in-activity).
 
 Sign-in needs cookies. If you see *Your code was accepted, but this browser did not keep you signed in*, allow cookies for `consent.ideamart.io`, then try again. Private or incognito windows sign you out when you close them.
 
 ## If sign-in doesn't work
 
-See [Messages and help](https://consent.ideamart.io/docs/selfcare/troubleshooting/#sign-in-messages).
+See [Messages and help](https://docs.ideabiz.lk/consent/selfcare/troubleshooting/#sign-in-messages).
 
 
 ---
 
-Source: https://consent.ideamart.io/docs/selfcare/consents/  
+Source: https://docs.ideabiz.lk/consent/selfcare/consents/  
 Section: 5. Self-care portal user guide
 
 # Your consents and subscriptions
@@ -5085,7 +5085,7 @@ The newest are first. Use the page buttons to see older ones.
 
 | You see | Why | What to do |
 |---|---|---|
-| *Add your mobile number in Profile to see the consents given from it.* | Your profile has no mobile number | [Add a mobile number](https://consent.ideamart.io/docs/selfcare/profile/#mobile-numbers) |
+| *Add your mobile number in Profile to see the consents given from it.* | Your profile has no mobile number | [Add a mobile number](https://docs.ideabiz.lk/consent/selfcare/profile/#mobile-numbers) |
 | *Your numbers need a new code. Verify a number again in Profile to see its consents.* | Numbers are reassigned over time, so a number confirmed more than 180 days ago must be confirmed again | Confirm the number again on Profile |
 | *No consents yet* | Nothing was found on the numbers on your profile | Check that the right number is on your profile. The consent may be on another number |
 | *We couldn't load your consents* | The service did not answer | Try again in a few minutes |
@@ -5095,7 +5095,7 @@ Because mobile numbers are passed on to new owners over time, consents are shown
 
 ---
 
-Source: https://consent.ideamart.io/docs/selfcare/profile/  
+Source: https://docs.ideabiz.lk/consent/selfcare/profile/  
 Section: 5. Self-care portal user guide
 
 # Your profile, numbers and emails
@@ -5124,7 +5124,7 @@ Open the **Profile** tab.
 - A number can be on **one profile only**.
 - Each number shows when it was **Verified**. A number confirmed more than **180 days** ago shows **Needs a new code**, and its consents are hidden until you confirm it again, because numbers are passed on to new owners over time. Press **Verify** on its row, type the number again, and enter the new code.
 
-**Remove a number:** press **Remove** on its row and confirm. You can no longer sign in with it, and its consents are no longer shown here. The consents themselves are not withdrawn: [withdraw them first](https://consent.ideamart.io/docs/selfcare/consents/#withdraw-a-consent-or-unsubscribe) if you want them to end.
+**Remove a number:** press **Remove** on its row and confirm. You can no longer sign in with it, and its consents are no longer shown here. The consents themselves are not withdrawn: [withdraw them first](https://docs.ideabiz.lk/consent/selfcare/consents/#withdraw-a-consent-or-unsubscribe) if you want them to end.
 
 ## Emails
 
@@ -5187,7 +5187,7 @@ A locked profile can't sign in: you see *This profile is locked. Contact custome
 
 ---
 
-Source: https://consent.ideamart.io/docs/selfcare/troubleshooting/  
+Source: https://docs.ideabiz.lk/consent/selfcare/troubleshooting/  
 Section: 5. Self-care portal user guide
 
 # Messages and help
@@ -5246,7 +5246,7 @@ When an error shows a code, for example `E1503`, and a reference, give both to c
 ## Questions
 
 **I don't see a subscription I'm paying for.**
-Check that the number it is on is on your [profile](https://consent.ideamart.io/docs/selfcare/profile/#mobile-numbers), and that the number was confirmed in the last 180 days. Only consents given through IdeaBiz and Ideamart consent journeys are shown here. For other subscriptions, contact the company or Dialog.
+Check that the number it is on is on your [profile](https://docs.ideabiz.lk/consent/selfcare/profile/#mobile-numbers), and that the number was confirmed in the last 180 days. Only consents given through IdeaBiz and Ideamart consent journeys are shown here. For other subscriptions, contact the company or Dialog.
 
 **I unsubscribed. Why does it still say Ending?**
 You already paid for the current period, so the subscription keeps running until it ends. You are not charged again.
