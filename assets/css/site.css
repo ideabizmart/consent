@@ -441,3 +441,8 @@ details { border: 0; box-shadow: var(--ring); padding: 6px 22px; }
 .legal th { background: var(--bg-alt); color: var(--ink); }
 .legal .table-wrap { overflow-x: auto; }
 .legal a { overflow-wrap: anywhere; }
+
+/* Calls to action: Register now is the main one, Get started is as large, Demo is smaller. */
+.btn-lg { padding: .95em 2.1em; font-size: 1.12rem; }
+.cta-row { align-items: center; }
+.cta-row .btn-sm { padding: .5em 1.1em; font-size: .95rem; }
