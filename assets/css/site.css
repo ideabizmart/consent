@@ -446,3 +446,5 @@ details { border: 0; box-shadow: var(--ring); padding: 6px 22px; }
 .btn-lg { padding: .95em 2.1em; font-size: 1.12rem; }
 .cta-row { align-items: center; }
 .cta-row .btn-sm { padding: .5em 1.1em; font-size: .95rem; }
+.nav a.btn { background: var(--brand); border-color: var(--brand); }
+.nav a.btn:hover { background: #1d4ed8; border-color: #1d4ed8; }
