@@ -480,9 +480,9 @@
         data, verifies it with an OTP when it has to, collects the details you need, records consent, and subscribes
         or charges. Your site gets the customer back with a reference and the result.</p>
       <div class="cta-row">
-        <a class="btn btn-lg" href="/manage" data-cfg-href="portalUrl">Register now</a>
-        <a class="btn btn-lg btn-ghost" href="#start">Get started</a>
-        <a class="btn btn-sm btn-ghost" href="#demo">Demo</a>
+        <a class="btn btn-lg btn-cta" href="/manage" data-cfg-href="portalUrl">Register now <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-lg btn-ghost btn-cta2" href="#start">Get started</a>
+        <a class="btn btn-sm btn-ghost btn-demo" href="#demo"><span class="play" aria-hidden="true">▶</span> Demo</a>
       </div>
       <ul class="hero-points" aria-label="Highlights">
         <li>The new version of the Web Widget</li>
@@ -1157,3 +1157,13 @@ your callback?ref=…&amp;unique_ref=HE-…
 </footer>
 </body>
 </html>
+/* Hero buttons */
+.hero .cta-row { gap: 14px; justify-content: center; }
+.btn-cta { background: linear-gradient(135deg, #2563eb, #1d4ed8); border-color: #1d4ed8; box-shadow: 0 8px 22px rgba(37, 99, 235, .32); }
+.btn-cta:hover { background: linear-gradient(135deg, #3b82f6, #2563eb); box-shadow: 0 10px 26px rgba(37, 99, 235, .4); transform: translateY(-1px); }
+.btn-cta .arr { transition: transform .15s; }
+.btn-cta:hover .arr { transform: translateX(4px); }
+.btn-cta2 { border: 2px solid #2563eb; color: #1d4ed8; background: #fff; }
+.btn-cta2:hover { background: #eff6ff; border-color: #1d4ed8; }
+.btn-demo { border-color: #cbd5e1; color: var(--ink-2); gap: .5em; }
+.btn-demo .play { font-size: .65em; color: #2563eb; }
